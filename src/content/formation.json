@@ -1,17 +1,15 @@
 {
   "hero": {
-    "badge": "Formation présentiel · Partout en France · Qualiopi via POLLEN",
-    "title": "Avec l'IA, faites dix fois plus vite.",
-    "subtitle": "Et surtout : faites ce que vous pensiez impossible.",
-    "description": "La formation qui vous rend autonome avec l'IA — sans jargon, sans prestataire, sans dépendre de personne. Finançable.",
-    "cta1": "Trouver mon financement →",
-    "cta2": "Voir les formations",
+    "badge": "Qualiopi via POLLEN · Finançable selon votre statut",
+    "title": "Formations IA en présentiel, de la demi-journée à 3 jours.",
+    "description": "Pour indépendants, TPE et équipes : apprendre à confier du vrai travail à l'IA, sans jargon. Dès 470 € par personne, finançable OPCO, FIFPL ou AGEFICE.",
+    "cta1": "Voir les formations et les prix ↓",
+    "cta2": "Trouver mon financement",
     "badges": [
       "Financement possible selon votre statut",
       "De la demi-journée à 3 jours · 6 participants max en atelier",
       "Chez vous partout en France, ou en Ardèche"
     ],
-    "temoignage": "Depuis que j'ai intégré l'IA dans mon quotidien, je travaille dix fois plus vite, avec une charge mentale allégée, et je fais des choses que je n'aurais jamais pensé pouvoir faire.",
     "imageAlt": "Petit groupe en formation autour d'une table en bois, dans une pièce en pierre avec poutres apparentes, un formateur debout pointant un écran, lumière naturelle de jour"
   },
   "probleme": {
@@ -22,8 +20,7 @@
     "stat1_texte": "des TPE-PME utilisent l'IA — 14 points de plus en un an",
     "stat2_valeur": "11 %",
     "stat2_texte": "seulement automatisent réellement une tâche",
-    "source": "Baromètre France Num 2026, Direction générale des Entreprises (enquête auprès de plus de 9 000 entreprises, publiée le 28 septembre 2026).",
-    "chute": "Et une chose que presque personne ne sait : ce budget, vous le payez déjà."
+    "source": "Baromètre France Num 2026, Direction générale des Entreprises (enquête auprès de plus de 9 000 entreprises, publiée le 28 septembre 2026)."
   },
   "promesse": {
     "titre": "Quelques jours pour passer de « je teste » à « je délègue ».",
@@ -76,11 +73,6 @@
         "texte": "Vous êtes des deux côtés du dossier en même temps. Vous n'avez personne à convaincre."
       }
     ],
-    "cpf": {
-      "titre": "Le CPF, dès l'ouverture des inscriptions",
-      "texte": "Le financement CPF de la certification RS7344 arrive bientôt. Laissez votre email pour être prévenu en priorité.",
-      "cta": "Voir la certification →"
-    },
     "reserve": {
       "titre": "Et si je ne suis éligible à rien ?",
       "texte": "Réserve honnête : les plafonds et taux horaires varient selon votre OPCO, votre profession ou votre cotisation. Ils peuvent couvrir tout ou partie du prix affiché, et certains budgets se ferment en cours d'année. Un micro-entrepreneur qui n'a jamais déclaré de chiffre d'affaires n'a pas de droits ouverts. Je ne peux promettre ni montant ni acceptation. Ce qui est certain : je produis les trois pièces du dossier (programme, devis, convention).",
@@ -154,7 +146,6 @@
         "offre": "P2",
         "titre": "Parcours 2 — Reprendre la main",
         "prix": "870 € net",
-        "badge": "Session pilote",
         "texte": "2 jours en présentiel · par personne. Où vivent vos données, ce que vous voulez en faire, et ce qu'il reste à construire : vous repartez avec le point de départ de votre base documentaire durable et le plan de votre système IA souverain. Prix net, exonéré de TVA · 435 €/jour.",
         "points": [
           {
@@ -167,7 +158,7 @@
           }
         ],
         "infos": "Prérequis : Parcours 1 ou pratique équivalente. · Financement : OPCO, FIFPL ou AGEFICE. · En intra : 2 700 € le groupe (2 jours), jusqu'à 6 personnes. · La mise en place de votre système par mes soins est une prestation distincte, sur devis.",
-        "cta": "Rejoindre la liste de la session pilote"
+        "cta": "Réserver ma place →"
       },
       {
         "id": "P3",
@@ -250,7 +241,7 @@
     "titre": "Intra ou inter : à vous de choisir.",
     "intra": {
       "titre": "En intra",
-      "texte": "Votre entreprise, vos collaborateurs, formés ensemble. Dans vos locaux ou en Ardèche. Programme adapté à votre secteur."
+      "texte": "Votre entreprise, vos collaborateurs, formés ensemble. Dans vos locaux, partout en France, ou en Ardèche. Programme adapté à votre secteur."
     },
     "inter": {
       "titre": "En inter",
@@ -259,62 +250,10 @@
     "calcul": {
       "titre": "Le calcul est vite fait",
       "texte": "À partir de 4 personnes, l'intra revient moins cher que l'inter.",
-      "lignes": [
-        [
-          "Initiation · ½ journée",
-          "—",
-          "850 € le groupe"
-        ],
-        [
-          "Parcours 1 · 2 jours",
-          "870 € / pers.",
-          "2 700 € le groupe"
-        ],
-        [
-          "Parcours 2 · 2 jours",
-          "870 € / pers.",
-          "2 700 € le groupe"
-        ],
-        [
-          "Parcours 3 · 1 jour",
-          "470 € / pers.",
-          "1 500 € le groupe"
-        ],
-        [
-          "Parcours 4 · 3 jours",
-          "1 270 € / pers.",
-          "4 000 € le groupe"
-        ],
-        [
-          "Parcours 5 · 1 jour",
-          "470 € / pers.",
-          "1 500 € le groupe"
-        ],
-        [
-          "Parcours 1 + 2 · 4 jours",
-          "1 740 € / pers.",
-          "sur devis"
-        ],
-        [
-          "Parcours 1 + 3 · 3 jours",
-          "1 340 € / pers.",
-          "sur devis"
-        ],
-        [
-          "Parcours 2 + 4 · 5 jours",
-          "2 140 € / pers.",
-          "sur devis"
-        ]
-      ],
       "note": "Jusqu'à 6 participants pour les ateliers sur ordinateur, jusqu'à 12 pour l'Initiation. Prix nets, exonérés de TVA (art. 261-4-4°a du CGI)."
     },
     "cta1": "Réserver ma place en inter",
     "cta2": "Demander un devis intra"
-  },
-  "lieu": {
-    "titre": "Chez vous, ou en Ardèche.",
-    "texte": "En intra, je me déplace partout en France. En inter, les sessions se tiennent en Ardèche méridionale.",
-    "cta": "Me contacter →"
   },
   "faq": [
     {
@@ -344,5 +283,66 @@
     "ctaMail": "Réserver ma place",
     "ctaTel": "Appeler le 06 46 24 61 99",
     "mentions": "6 places maximum par session · Financement possible selon votre statut"
+  },
+  "menu": {
+    "titre": "Ce que je propose, en un coup d'œil.",
+    "texte": "Prix nets, exonérés de TVA. Inter : en Ardèche, par personne. Intra : chez vous, partout en France, prix pour le groupe.",
+    "lignes": [
+      {
+        "ancre": "initiation",
+        "nom": "Initiation à l'IA",
+        "duree": "½ journée",
+        "pourQui": "Toute l'équipe, jusqu'à 12, sans ordinateur : comprendre l'IA et décider quoi en faire.",
+        "inter": "—",
+        "intra": "850 €"
+      },
+      {
+        "ancre": "P1",
+        "nom": "Parcours 1 — Découvrir et déléguer",
+        "duree": "2 jours",
+        "pourQui": "Débutants : obtenir de vrais résultats et confier du travail à l'IA.",
+        "inter": "870 €",
+        "intra": "2 700 €"
+      },
+      {
+        "ancre": "P2",
+        "nom": "Parcours 2 — Reprendre la main",
+        "duree": "2 jours",
+        "pourQui": "Ranger vos documents pour que l'IA s'en serve, sans dépendre d'un fournisseur.",
+        "inter": "870 €",
+        "intra": "2 700 €"
+      },
+      {
+        "ancre": "P3",
+        "nom": "Parcours 3 — Claude Code en production",
+        "duree": "1 jour",
+        "pourQui": "Brancher l'IA sur vos outils : messagerie, documents, base clients.",
+        "inter": "470 €",
+        "intra": "1 500 €",
+        "pilote": true
+      },
+      {
+        "ancre": "P4",
+        "nom": "Parcours 4 — Monter son système souverain",
+        "duree": "3 jours",
+        "pourQui": "Installer votre serveur, votre base et vos automatisations, et savoir les réparer.",
+        "inter": "1 270 €",
+        "intra": "4 000 €",
+        "pilote": true
+      },
+      {
+        "ancre": "P5",
+        "nom": "Parcours 5 — Sécuriser l'IA dans votre entreprise",
+        "duree": "1 jour",
+        "pourQui": "Dirigeants, RH : données, deepfakes, RGPD, AI Act, charte d'usage.",
+        "inter": "470 €",
+        "intra": "1 500 €"
+      }
+    ],
+    "note": "Deux parcours enchaînés : la somme des deux prix. Session pilote : inscription sur liste, dates fixées dès qu'un groupe est complet.",
+    "colInter": "Inter / pers.",
+    "colIntra": "Intra / groupe",
+    "etiquettePilote": "Pilote",
+    "certification": "Vous visez un titre reconnu ? Voir la certification RS7344 →"
   }
 }
