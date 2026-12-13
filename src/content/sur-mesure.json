@@ -1,63 +1,103 @@
 {
   "hero": {
-    "badge": "TPE, PME et associations · Sur devis",
-    "title": "Vous passez trop de temps à faire tourner la boutique.",
-    "sousTitre": "Ressaisir les mêmes informations, chercher un document, mettre à jour quatre tableurs qui se contredisent. Je commence par un diagnostic, je mets en place la piste qui rapporte, et je vous la laisse en main.",
-    "cta": "Réserver un diagnostic →"
-  },
-  "constat": {
-    "titre": "Ce que ça vous coûte, en vrai.",
-    "texte": "Une heure par jour de ressaisie, c'est plus de six semaines de travail par an. Un devis qu'on ne retrouve pas, c'est un client qui attend. Un tableur que personne ne met à jour, c'est une décision prise sur des chiffres faux. L'IA ne règle pas ça en discutant : elle le règle en faisant.",
-    "note": "Si vous préférez apprendre à le faire vous-même plutôt que me le confier, c'est l'objet de l'étape 3."
+    "badge": "TPE, PME et associations · Ardèche et à distance",
+    "title": "Je mets en place les outils qui font le travail répétitif à votre place.",
+    "sousTitre": "Automatisations, agents IA, fichier clients, tableaux de bord, outils métier : à partir de 400 € HT. On commence par un diagnostic, pour viser ce qui vous fera vraiment gagner du temps.",
+    "cta1": "Voir ce que je peux faire ↓",
+    "cta2": "Réserver un diagnostic"
   },
   "offres": {
-    "titre": "Ce que je peux mettre en place (étape 2).",
+    "titre": "Ce que je peux mettre en place.",
+    "intro": "Chaque carte : ce que c'est, un exemple tiré du quotidien, et ce que j'ai déjà construit dans ce domaine.",
+    "libelleExemple": "Par exemple",
+    "libellePreuve": "Déjà en place",
     "cartes": [
       {
-        "titre": "Vous refaites les mêmes saisies à la main ?",
-        "texte": "Saisie, relances, publication, facturation : je construis la chaîne qui s'en charge. Elle est documentée et je vous la laisse en main : vous n'avez pas besoin de moi pour la faire tourner.",
-        "etiquette": "Automatiser"
+        "icone": "auto",
+        "etiquette": "Automatisations",
+        "titre": "Les tâches répétitives, faites toutes seules.",
+        "exemple": "Quelqu'un paie en ligne : son inscription est enregistrée, la confirmation part, le rappel arrive la veille. Vous ne touchez à rien.",
+        "preuve": "La billetterie d'une association ; les inscriptions aux ateliers avec places limitées, liste d'attente et rappels.",
+        "prix": "À partir de 400 € HT"
       },
       {
-        "titre": "Il vous manque un outil qui n'existe pas ?",
-        "texte": "Je construis une application ou un outil sur mesure pour votre activité. Vivahop, l'agenda des sorties du Sud-Ardèche, est né comme ça et tourne en production.",
-        "etiquette": "Construire"
+        "icone": "agent",
+        "etiquette": "Agents IA",
+        "titre": "Ils lisent, trient, répondent et relancent à votre place.",
+        "exemple": "Vous photographiez une carte de visite : le contact est lu, rangé dans votre fichier, et un mail de suivi est préparé pour vous.",
+        "preuve": "Le scanner de cartes de visite que j'utilise pour mes propres contacts.",
+        "prix": "À partir de 400 € HT"
       },
       {
-        "titre": "Vos informations sont éparpillées ?",
-        "texte": "Fichiers, chiffres, notes, décisions : je remets tout au même endroit, dans une base partagée. En option, une « base documentaire durable » où tout se retrouve en trois secondes, et que l'IA sait lire.",
-        "etiquette": "Rassembler"
+        "icone": "crm",
+        "etiquette": "Fichier clients sur mesure",
+        "sousEtiquette": "CRM",
+        "titre": "Le suivi de vos clients, adapté à votre façon de travailler.",
+        "exemple": "Chaque demande reçue arrive au même endroit, avec son état : à rappeler, devis envoyé, signé. Plus rien ne se perd dans une boîte mail.",
+        "preuve": "Le fichier des demandes d'opentek, alimenté directement par les formulaires de ce site.",
+        "prix": "À partir de 400 € HT"
+      },
+      {
+        "icone": "tableau",
+        "etiquette": "Tableaux de bord",
+        "titre": "Tous vos chiffres au même endroit, à jour sans ressaisie.",
+        "exemple": "Inscrits, paiements, commissions : une seule page, qui se met à jour toute seule, au lieu de quatre tableurs qui se contredisent.",
+        "preuve": "Le tableau de bord des apporteurs d'affaires d'opentek.",
+        "prix": "À partir de 400 € HT"
+      },
+      {
+        "icone": "outil",
+        "etiquette": "Outil métier sur mesure",
+        "titre": "Construit pour votre activité, quand rien d'existant ne convient.",
+        "exemple": "Une application que vos clients ou vos équipes utilisent tous les jours, pensée pour votre métier et pas pour tout le monde.",
+        "preuve": "Vivahop, l'agenda des sorties du Sud-Ardèche ; un répétiteur de chant en ligne livré à une chorale.",
+        "prix": "À partir de 400 € HT"
+      },
+      {
+        "icone": "site",
+        "etiquette": "Site internet",
+        "titre": "Être trouvé sur internet, avec des prix affichés.",
+        "exemple": "Une page unique, un site vitrine, ou la reprise d'un site existant devenu impossible à modifier.",
+        "prix": "Dès 470 € HT",
+        "lien": "/site-internet/",
+        "cta": "Voir les offres de site →"
       }
     ],
-    "note": "Ces missions se chiffrent sur devis : une automatisation de facturation, une application et une base documentaire durable n'ont ni le même périmètre ni la même durée. C'est justement ce que le diagnostic permet de fixer."
+    "aide": {
+      "titre": "Vous ne savez pas dans quelle case vous êtes ?",
+      "texte": "C'est normal, et c'est exactement à ça que sert le diagnostic : on part de ce qui vous coûte du temps, pas des outils.",
+      "cta": "Réserver un diagnostic →"
+    },
+    "note": "Ces réalisations sont les miennes, pas des références clients. C'est volontaire : je ne vends que ce que j'ai déjà construit et que je fais tourner tous les jours."
   },
-  "methode": {
-    "titre": "Une mise en œuvre, concrètement.",
+  "depart": {
+    "titre": "Comment ça se passe.",
+    "intro": "Deux étapes. Vous pouvez vous arrêter après la première : le diagnostic vous reste, même si vous ne donnez pas suite.",
     "etapes": [
-      "Une proposition écrite : ce que je fais, ce que ça coûte, en combien de temps.",
-      "Je construis, vous testez à chaque étape plutôt qu'à la fin.",
-      "Une séance de prise en main : l'outil doit continuer à tourner sans moi."
-    ],
-    "note": "Je privilégie les outils que vous pouvez héberger vous-même. Un système que vous ne contrôlez pas est un système qui peut vous être retiré."
-  },
-  "preuve": {
-    "titre": "Ce qui tourne déjà.",
-    "items": [
-      "Vivahop — l'agenda des sorties du Sud-Ardèche : une application complète, en production, utilisée par les habitants et les visiteurs.",
-      "La billetterie d'une association — paiement en ligne, inscription enregistrée et confirmation envoyée, enchaînés sans intervention.",
-      "Ce site — contenu, mise en ligne et contrôles de cohérence pilotés depuis ma propre base documentaire durable."
-    ],
-    "note": "Ces trois chantiers sont les miens, pas des références clients. C'est volontaire : je préfère ne vendre que ce que j'ai déjà construit et que je maintiens tous les jours."
-  },
-  "site": {
-    "titre": "Vous cherchez simplement un site internet ?",
-    "texte": "C'est ma seule offre à prix affichés : page unique, site vitrine, ou reprise d'un site existant.",
-    "cta": "Voir les offres de site internet →"
+      {
+        "etiquette": "Étape 1",
+        "titre": "Diagnostic IA",
+        "prix": "247 € HT",
+        "texte": "2 à 3 heures chez vous ou en visio, puis un rapport de 2 pages : où vous perdez du temps, trois pistes chiffrées, et laquelle commencer. Il arrive que la conclusion soit de ne rien automatiser.",
+        "note": "147 € HT pour les premiers diagnostics. Déplacement en plus, selon la distance. Déduit de la mise en œuvre si vous la lancez."
+      },
+      {
+        "etiquette": "Étape 2",
+        "titre": "Mise en œuvre",
+        "prix": "À partir de 400 € HT",
+        "texte": "Une proposition écrite d'abord : ce que je fais, ce que ça coûte, en combien de temps. Je construis, vous testez à chaque étape plutôt qu'à la fin. Puis une séance de prise en main : l'outil doit continuer à tourner sans moi.",
+        "note": "Je privilégie les outils que vous pouvez héberger vous-même. Un système que vous ne contrôlez pas est un système qui peut vous être retiré."
+      }
+    ]
   },
   "faq": [
     {
-      "question": "Est-ce finançable par mon OPCO ?",
-      "reponse": "Les étapes 1 et 2 (diagnostic et mise en œuvre) ne le sont pas : l'OPCO, le FIFPL et l'AGEFICE financent de la formation, pas des prestations. L'étape 3, les parcours 1 à 5 portés par POLLEN, l'est."
+      "question": "Automatisation, agent IA : quelle différence ?",
+      "reponse": "Une automatisation suit toujours le même chemin : quand ceci arrive, faire cela (un paiement arrive, on envoie la confirmation). Un agent IA lit et comprend avant d'agir : il trie un mail selon son contenu, résume une demande, prépare une réponse. Souvent, on combine les deux. Pour les construire, j'utilise notamment n8n, un outil que vous pouvez héberger vous-même."
+    },
+    {
+      "question": "Pourquoi « à partir de 400 € » ?",
+      "reponse": "C'est le prix d'un premier outil simple : une automatisation, un tableau de bord, un fichier clients de départ. Le prix réel dépend du nombre d'outils à relier et de ce qu'il faut construire ; il est fixé dans la proposition écrite, avant que vous vous engagiez."
     },
     {
       "question": "Combien de temps dure une mission ?",
@@ -70,37 +110,17 @@
     {
       "question": "Et si l'outil tombe en panne dans six mois ?",
       "reponse": "Tout ce que je livre est documenté, et la dernière étape de chaque mission est une séance de prise en main. L'objectif est que vous puissiez intervenir sans moi — et si vous préférez un suivi, il se contractualise à part."
+    },
+    {
+      "question": "Est-ce finançable par mon OPCO ?",
+      "reponse": "Non : l'OPCO, le FIFPL et l'AGEFICE financent de la formation, pas des prestations. Si vous voulez plutôt apprendre à faire vous-même, c'est l'objet de la page Formation."
     }
   ],
   "ctaFinal": {
     "titre": "Dites-moi ce qui vous coûte du temps.",
     "sousTitre": "Vingt minutes au téléphone suffisent pour savoir si un diagnostic a du sens chez vous.",
     "ctaMail": "Décrire mon besoin",
-    "ctaTel": "Appeler le 06 46 24 61 99"
-  },
-  "depart": {
-    "titre": "Trois étapes. Vous choisissez jusqu'où aller.",
-    "intro": "Vous pouvez vous arrêter après la première : le diagnostic vous reste, même si vous ne donnez pas suite.",
-    "etapes": [
-      {
-        "etiquette": "Étape 1",
-        "titre": "Diagnostic IA",
-        "prix": "247 € HT",
-        "texte": "2 à 3 heures chez vous ou en visio, puis un rapport de 2 pages : où vous perdez du temps, trois pistes chiffrées, et laquelle commencer. Il arrive que la conclusion soit de ne rien automatiser.",
-        "note": "147 € HT pour les premiers diagnostics. Déplacement en plus, selon la distance. Déduit de la mise en œuvre si vous la lancez."
-      },
-      {
-        "etiquette": "Étape 2",
-        "titre": "Mise en œuvre",
-        "prix": "Sur devis",
-        "texte": "Je réalise la piste que vous avez choisie dans le rapport, vous testez à chaque étape, puis une séance de prise en main avec les personnes concernées. L'outil doit continuer à tourner sans moi."
-      },
-      {
-        "etiquette": "Étape 3",
-        "titre": "Monter en compétences",
-        "prix": "Finançable OPCO",
-        "texte": "Pour que vos équipes aillent plus loin seules, les parcours de la page Formation (parcours 1 à 5) sont portés par POLLEN, organisme certifié Qualiopi."
-      }
-    ]
+    "ctaTel": "Appeler le 06 46 24 61 99",
+    "lienFormation": "Vous préférez apprendre à le faire vous-même ? Voir les formations →"
   }
 }
