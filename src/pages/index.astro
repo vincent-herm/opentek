@@ -6,7 +6,7 @@ import imageHero from '../assets/accueil/mains-clavier-ardeche.png';
 import imageBio from '../assets/accueil/table-atelier.jpg';
 ---
 
-<Layout title="Accueil — Formation IA & Prestations numériques" description="Formations IA, certification RS7344 et prestations numériques par Vincent Hermitant, formateur en Ardèche — pour indépendants, TPE et petites structures.">
+<Layout title="Accueil — L'IA au service des TPE en Sud-Ardèche" description="Gagner du temps sur les devis, les mails et la paperasse grâce à l'IA : appel gratuit, diagnostic sur place, initiation d'équipe dès 3 personnes. Vincent Hermitant, Sud-Ardèche.">
   <section class="section-hero">
     <div class="wrap grid grid-cols-1 md:grid-cols-[1.4fr_1fr] gap-10 items-center">
       <div>
@@ -14,17 +14,20 @@ import imageBio from '../assets/accueil/table-atelier.jpg';
           {content.hero.badge}
         </span>
         <h1 class="titre-page">
-          {content.hero.title} {content.hero.subtitle}
+          {content.hero.title}
         </h1>
         <p class="chapo mt-6">
+          {content.hero.subtitle}
+        </p>
+        <p class="mt-4 text-texte/80">
           {content.hero.description}
         </p>
         <div class="flex flex-wrap gap-3 mt-8">
-          <a href="/formation/" class="btn btn-or">
-            {content.hero.ctaFormation}
+          <a href="tel:+33646246199" class="btn btn-or">
+            {content.hero.ctaAppel}
           </a>
-          <a href="#aiguillage" class="btn btn-ligne">
-            {content.hero.ctaPrestations}
+          <a href="#commencer" class="btn btn-ligne">
+            {content.hero.ctaMarches}
           </a>
         </div>
       </div>
@@ -40,11 +43,39 @@ import imageBio from '../assets/accueil/table-atelier.jpg';
     </div>
   </section>
 
-  <section id="aiguillage" class="section bg-sauge-clair/50 scroll-mt-24">
+  <section id="commencer" class="section bg-sauge-clair/50 scroll-mt-24">
     <div class="wrap">
-      <h2 class="titre-section text-center mb-12">
+      <h2 class="titre-section text-center mb-2">
+        {content.marches.titre}
+      </h2>
+      <p class="chapo text-center mx-auto mb-10">{content.marches.intro}</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        {content.marches.cartes.map(carte => (
+          <div class="bg-white border border-sauge-clair rounded-xl p-6 flex flex-col">
+            <span class="block w-8 h-0.5 bg-dore mb-4"></span>
+            <p class="text-xs uppercase tracking-wide text-sauge-fonce font-medium">Étape {carte.etape}</p>
+            <h3 class="titre-carte mt-1">{carte.titre}</h3>
+            <p class="titre-mini mt-2">{carte.prix}</p>
+            {carte.etape === '2' && carte.note && <p class="legende">{carte.note}</p>}
+            <p class="texte-secondaire mt-3 leading-relaxed">{carte.texte}</p>
+            {carte.etape === '3' && carte.note && <p class="texte-secondaire mt-3 pt-3 border-t border-sauge-clair text-sauge-fonce">{carte.note}</p>}
+            <div class="mt-auto pt-5">
+              <a href={carte.lien} class={`btn ${carte.etape === '1' ? 'btn-or' : 'btn-ligne'}`}>
+                {carte.cta}
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section id="aiguillage" class="section scroll-mt-24">
+    <div class="wrap">
+      <h2 class="titre-section text-center mb-2">
         {content.aiguillage.titre}
       </h2>
+      <p class="chapo text-center mx-auto mb-10">{content.aiguillage.intro}</p>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
         {content.aiguillage.cartes.map(carte => (
           <a href={carte.lien} class="bg-white border border-sauge-clair rounded-xl p-6 transition-all hover:border-sauge hover:-translate-y-0.5">
@@ -58,7 +89,7 @@ import imageBio from '../assets/accueil/table-atelier.jpg';
     </div>
   </section>
 
-  <section class="section">
+  <section class="section bg-sauge-clair/50">
     <div class="wrap grid grid-cols-1 md:grid-cols-[1fr_1.4fr] gap-10 items-center">
       <Image
         src={imageBio}

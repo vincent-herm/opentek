@@ -1,22 +1,43 @@
 {
   "hero": {
-    "badge": "Vincent Hermitant · Ardèche",
-    "title": "Arrêtez d'entendre parler de l'IA.",
-    "subtitle": "Commencez à vous en servir.",
-    "description": "La formation qui vous rend autonome avec l'IA — sans jargon, sans dépendre de personne. Pour indépendants, TPE et petites structures. Pour qui préfère se faire certifier ou déléguer : une certification professionnelle (RS7344), du sur-mesure et des sites clé en main.",
-    "ctaFormation": "Voir les formations →",
-    "ctaPrestations": "Voir les autres offres →"
+    "badge": "Vincent Hermitant · Sud-Ardèche",
+    "title": "Devis, mails, relances, paperasse : combien d'heures par semaine ?",
+    "subtitle": "Voyons ensemble ce que l'IA peut en reprendre, concrètement, chez vous.",
+    "description": "Pour artisans, commerçants, indépendants et petites équipes. Sans jargon, sans abonnement imposé, avec des outils dont vous gardez la maîtrise.",
+    "ctaAppel": "Appeler 20 min, c'est gratuit",
+    "ctaMarches": "Par où commencer ↓"
   },
   "aiguillage": {
-    "titre": "Que cherchez-vous ?",
+    "titre": "Pour aller plus loin.",
     "cartes": [
-      { "titre": "Formation IA", "texte": "De l'initiation à l'autonomie : cinq parcours, en inter ou intra, finançable OPCO/FIFPL/AGEFICE.", "critere": "Pour vous si vous voulez maîtriser les outils et gagner du temps dès le lendemain.", "lien": "/formation/" },
-      { "titre": "Certification IA", "texte": "RS7344 — une formation qui prépare à une certification professionnelle, financement CPF bientôt.", "critere": "Pour vous si vous voulez conduire un projet d'intégration dans votre entreprise, et le faire reconnaître.", "lien": "/certification/" },
-      { "titre": "Sur mesure", "texte": "Automatisation, application, données, base documentaire durable, diagnostic — sur devis, pour les TPE, PME et associations.", "critere": "Pour vous si vous avez un problème à résoudre, pas un produit à acheter.", "lien": "/sur-mesure/" },
-      { "titre": "Site internet", "texte": "Page unique, site vitrine, reprise d'un site existant — prix affichés dès 470 € HT.", "critere": "Pour vous si on vous cherche sur internet sans vous trouver.", "lien": "/site-internet/" }
-    ]
+      {
+        "titre": "Formation IA",
+        "texte": "De l'initiation à l'autonomie : cinq parcours, en inter ou intra, finançable OPCO/FIFPL/AGEFICE.",
+        "critere": "Pour vous si vous voulez maîtriser les outils et gagner du temps dès le lendemain.",
+        "lien": "/formation/"
+      },
+      {
+        "titre": "Certification IA",
+        "texte": "RS7344 — une formation qui prépare à une certification professionnelle, financement CPF bientôt.",
+        "critere": "Pour vous si vous voulez conduire un projet d'intégration dans votre entreprise, et le faire reconnaître.",
+        "lien": "/certification/"
+      },
+      {
+        "titre": "Sur mesure",
+        "texte": "Automatisations, agents IA, fichier clients, tableaux de bord, outils métier : à partir de 400 € HT, après un diagnostic.",
+        "critere": "Pour vous si vous avez un problème à résoudre, pas un produit à acheter.",
+        "lien": "/sur-mesure/"
+      },
+      {
+        "titre": "Site internet",
+        "texte": "Page unique, site vitrine, reprise d'un site existant — prix affichés dès 470 € HT.",
+        "critere": "Pour vous si on vous cherche sur internet sans vous trouver.",
+        "lien": "/site-internet/"
+      }
+    ],
+    "intro": "Toutes les formations existent en intra, dans vos locaux, dès 3 personnes."
   },
-  "bio": "Ingénieur généraliste (ENI Metz), 25 ans d'enseignement à l'université. Aujourd'hui en Sud-Ardèche, j'accompagne celles et ceux qui veulent passer à l'action avec l'IA.",
+  "bio": "Ingénieur et formateur en intelligence artificielle, installé en Sud-Ardèche. Vingt-cinq ans d'enseignement, et aujourd'hui des formations en entreprise, des ateliers au fablab et des outils mis en service pour de petites structures. Je fais avec vous, pas à votre place, et je vous laisse autonome.",
   "ctaBio": "En savoir plus →",
   "ctaFinal": {
     "titre": "Vous ne savez pas par où commencer ?",
@@ -24,7 +45,43 @@
     "cta": "Appeler le 06 46 24 61 99"
   },
   "images": {
-    "hero": { "alt": "Mains tapant sur le clavier d'un ordinateur portable posé sur une table en bois, en extérieur, face aux collines boisées du Sud-Ardèche au coucher du soleil" },
-    "bio": { "alt": "Table de travail en bois vue de dessus : plusieurs personnes, ordinateurs, carnets et cartes électroniques, dans la lumière du jour" }
+    "hero": {
+      "alt": "Mains tapant sur le clavier d'un ordinateur portable posé sur une table en bois, en extérieur, face aux collines boisées du Sud-Ardèche au coucher du soleil"
+    },
+    "bio": {
+      "alt": "Table de travail en bois vue de dessus : plusieurs personnes, ordinateurs, carnets et cartes électroniques, dans la lumière du jour"
+    }
+  },
+  "marches": {
+    "titre": "Trois façons de commencer.",
+    "intro": "Aucune ne vous engage sur la suivante.",
+    "cartes": [
+      {
+        "etape": "1",
+        "titre": "Un appel",
+        "prix": "Gratuit · 20 min",
+        "texte": "Vous me dites ce qui vous prend du temps. Je vous dis honnêtement si l'IA peut y faire quelque chose, ou pas.",
+        "cta": "Appeler le 06 46 24 61 99",
+        "lien": "tel:+33646246199"
+      },
+      {
+        "etape": "2",
+        "titre": "Le diagnostic",
+        "prix": "147 € HT",
+        "note": "au lieu de 247 €, pour les premiers diagnostics",
+        "texte": "2 à 3 heures chez vous, sur vos vrais fichiers. Vous repartez avec un rapport de 2 pages : où part votre temps, trois pistes chiffrées, par laquelle commencer. Il arrive que la conclusion soit de ne rien automatiser.",
+        "cta": "Réserver un diagnostic →",
+        "lien": "/sur-mesure/#diagnostic"
+      },
+      {
+        "etape": "3",
+        "titre": "L'initiation d'équipe",
+        "prix": "850 € net le groupe",
+        "texte": "Une demi-journée pour toute l'équipe, dès 3 personnes (jusqu'à 12) : les mêmes repères, les bons usages, les pièges à éviter. Aucun ordinateur requis.",
+        "note": "Finançable par votre OPCO, en partie ou en totalité selon votre secteur et la taille du groupe : je vous aide à faire la demande.",
+        "cta": "Réserver pour l'équipe →",
+        "lien": "/formation/#initiation"
+      }
+    ]
   }
 }
