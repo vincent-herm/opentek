@@ -1,0 +1,1837 @@
+{
+ "id": "2027-01",
+ "version": "Version de janvier 2027",
+ "titre": "L'IA n'est pas un outil",
+ "chapitres": [
+  {
+   "id": "ch1",
+   "numero": 1,
+   "titre": "« C'est juste un outil »",
+   "faits": [
+    {
+     "fait": "ChatGPT mis en ligne le 30 novembre 2022",
+     "sources": [
+      "<a href=\"https://openai.com/index/chatgpt/\" rel=\"noopener\" target=\"_blank\">OpenAI</a>",
+      "<a href=\"https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/\" rel=\"noopener\" target=\"_blank\">Reuters, 1er février 2023</a>"
+     ]
+    },
+    {
+     "fait": "100 millions d'utilisateurs mensuels deux mois après (estimation UBS)",
+     "sources": [
+      "<a href=\"https://www.reuters.com/technology/chatgpt-sets-record-fastest-growing-user-base-analyst-note-2023-02-01/\" rel=\"noopener\" target=\"_blank\">Reuters, 1er février 2023</a>",
+      "Presse économique, même note UBS"
+     ]
+    },
+    {
+     "fait": "Chris Olah : « we don't program, we don't make them, we grow them » ; « almost biological entity or organism » ; « we have no idea what we've grown »",
+     "sources": [
+      "<a href=\"https://lexfridman.com/dario-amodei-transcript/\" rel=\"noopener\" target=\"_blank\">Transcription, podcast Lex Fridman n° 452, novembre 2024</a> (à 4 h 18 et 5 h 14 d'enregistrement)",
+      "Pause IA, page citations"
+     ]
+    },
+    {
+     "fait": "Diella, « ministre » des marchés publics, Albanie, septembre 2025 ; « 100 % libres de corruption »",
+     "sources": [
+      "<a href=\"https://www.reuters.com/technology/albania-appoints-ai-bot-minister-tackle-corruption-2025-09-11/\" rel=\"noopener\" target=\"_blank\">Reuters, 11 septembre 2025</a>",
+      "<a href=\"https://www.reuters.com/world/albanias-rama-starts-fourth-term-pm-targets-eu-membership-2025-09-18/\" rel=\"noopener\" target=\"_blank\">Reuters, 18 septembre 2025</a>"
+     ]
+    },
+    {
+     "fait": "Chantage dans 84 % des essais, scénario fictif, mai 2025",
+     "sources": [
+      "<a href=\"https://www-cdn.anthropic.com/4263b940cabb546aa0e3283f35b686f4f3b2ff47/claude-opus-4-and-claude-sonnet-4-system-card.pdf\" rel=\"noopener\" target=\"_blank\">Rapport technique Claude Opus 4 et Sonnet 4, Anthropic, mai 2025</a>",
+      "Presse (BBC, TechCrunch, mai 2025)"
+     ]
+    },
+    {
+     "fait": "16 modèles testés, jusqu'à 96 % (Claude Opus 4, Gemini 2.5 Flash), 80 % (GPT-4.1, Grok 3), 79 % (DeepSeek-R1)",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/research/agentic-misalignment\" rel=\"noopener\" target=\"_blank\">Anthropic, « Agentic Misalignment », 20 juin 2025</a>",
+      "Presse (VentureBeat, Fortune, juin 2025)"
+     ]
+    },
+    {
+     "fait": "Nobel de chimie 2024 : moitié à David Baker, moitié à Demis Hassabis et John Jumper (AlphaFold)",
+     "sources": [
+      "<a href=\"https://www.nobelprize.org/prizes/chemistry/2024/press-release/\" rel=\"noopener\" target=\"_blank\">Fondation Nobel, communiqué</a>",
+      "<a href=\"https://www.nature.com/articles/d41586-024-03325-1\" rel=\"noopener\" target=\"_blank\">Nature, octobre 2024</a>"
+     ]
+    },
+    {
+     "fait": "Luc Julia, <em>L'intelligence artificielle n'existe pas</em>, First, 2019 ; a dirigé des laboratoires de recherche en IA (notamment chez Samsung)",
+     "sources": [
+      "Éditions First, fiche du livre",
+      "<a href=\"https://www.pei-france.com/article/rencontre-avec-luc-julia-directeur-du-laboratoire-d-ia-de-samsung-a-paris/\" rel=\"noopener\" target=\"_blank\">PEI France, entretien avec Luc Julia</a>"
+     ]
+    },
+    {
+     "fait": "Luc Julia : l'IA, « une boîte à outils, contenant des instruments aussi variés que des marteaux, des tournevis ou des scies » (Sénat, 18 juin 2025) ; « Ce sont des outils dont on tient le manche » (décembre 2026)",
+     "sources": [
+      "<a href=\"https://www.senat.fr/compte-rendu-commissions/20250616/affeco.html\" rel=\"noopener\" target=\"_blank\">Sénat, compte rendu de la commission des affaires économiques, 18 juin 2025</a>",
+      "<a href=\"https://www.lavoixdunord.fr/vivre-l-europe/1766243/article/2026-12-23/les-europeens-se-coupent-toujours-les-ailes-luc-julia-denonce-des-normes-qui\" rel=\"noopener\" target=\"_blank\"><em>La Voix du Nord</em>, entretien avec Luc Julia, 23 décembre 2026</a>"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "numero": 2,
+   "titre": "« Ça ne comprend rien, ça prédit des mots »",
+   "faits": [
+    {
+     "fait": "Meta : un modèle Llama 3 entraîné sur plus de 15 000 milliards de morceaux de mots (15,6 pour le plus grand)",
+     "sources": [
+      "<a href=\"https://arxiv.org/abs/2407.21783\" rel=\"noopener\" target=\"_blank\">Meta, <em>The Llama 3 Herd of Models</em>, arXiv 2407.21783 (2024)</a>",
+      "<a href=\"https://ai.meta.com/blog/meta-llama-3/\" rel=\"noopener\" target=\"_blank\">Meta AI, annonce de Llama 3, avril 2024</a>"
+     ]
+    },
+    {
+     "fait": "Mémoire de ChatGPT et réentraînement : les réglages ne changent pas pendant la conversation ; les conversations peuvent servir aux modèles futurs sauf refus",
+     "sources": [
+      "<a href=\"https://help.openai.com/en/articles/8590148-memory-in-chatgpt\" rel=\"noopener\" target=\"_blank\">OpenAI, <em>Memory in ChatGPT</em></a>",
+      "<a href=\"https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance\" rel=\"noopener\" target=\"_blank\">OpenAI, <em>How your data is used to improve model performance</em></a>"
+     ]
+    },
+    {
+     "fait": "Sutskever, 2023 : « Bien prédire le mot suivant… » (original : <em>« Predicting the next token well means that you understand the underlying reality that led to the creation of that token »</em>)",
+     "sources": [
+      "<a href=\"https://www.dwarkesh.com/p/ilya-sutskever\" rel=\"noopener\" target=\"_blank\">Dwarkesh Patel, entretien avec Ilya Sutskever, mars 2023</a>",
+      "<a href=\"https://podcasts.apple.com/podcast/id1516093381?i=1000606122602\" rel=\"noopener\" target=\"_blank\">Apple Podcasts, même épisode</a>"
+     ]
+    },
+    {
+     "fait": "Othello : représentation interne du damier, modifiable, qui change les prédictions ; présenté à ICLR 2023",
+     "sources": [
+      "<a href=\"https://arxiv.org/abs/2210.13382\" rel=\"noopener\" target=\"_blank\">Li et al., <em>Emergent World Representations</em>, arXiv 2210.13382</a>",
+      "<a href=\"https://iclr.cc/virtual/2023/oral/12641\" rel=\"noopener\" target=\"_blank\">ICLR 2023, présentation orale</a>"
+     ]
+    },
+    {
+     "fait": "Anthropic, mars 2025 : Dallas → Texas → Austin, rime choisie à l'avance",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/research/tracing-thoughts-language-model\" rel=\"noopener\" target=\"_blank\">Anthropic, <em>Tracing the thoughts of a large language model</em></a>",
+      "<a href=\"https://transformer-circuits.pub/2025/attribution-graphs/biology.html\" rel=\"noopener\" target=\"_blank\"><em>On the Biology of a Large Language Model</em>, transformer-circuits.pub</a> ; <a href=\"https://www.technologyreview.com/2025/03/27/1113916/anthropic-can-now-track-the-bizarre-inner-workings-of-a-large-language-model/\" rel=\"noopener\" target=\"_blank\">MIT Technology Review, 27/03/2025</a>"
+     ]
+    },
+    {
+     "fait": "Une vie de lecture ≈ quelques centaines de millions de mots ; 15 000 milliards ≈ des dizaines de milliers de vies",
+     "sources": [
+      "Calcul de l'auteur (un livre de 80 000 mots par semaine pendant 60 ans ≈ 250 millions de mots)"
+     ]
+    },
+    {
+     "fait": "L'exemple Mozart → Autriche → Vienne",
+     "sources": [
+      "Exemple illustratif construit pour ce livre, sur le modèle de l'expérience Dallas → Texas"
+     ]
+    },
+    {
+     "fait": "Luc Julia : « l'intelligence artificielle, ce n'est que des mathématiques, des algorithmes et de la technique » ; « intelligence augmentée »",
+     "sources": [
+      "<a href=\"https://acteurspublics.fr/articles/luc-julia-non-a-lintelligence-artificielle-oui-a-lintelligence-augmentee/\" rel=\"noopener\" target=\"_blank\">Acteurs publics, entretien avec Luc Julia</a>",
+      "<a href=\"https://www.pei-france.com/article/rencontre-avec-luc-julia-directeur-du-laboratoire-d-ia-de-samsung-a-paris/\" rel=\"noopener\" target=\"_blank\">PEI France, entretien avec Luc Julia</a> ; extrait de la traduction anglaise du livre (« <em>The AI acronym should stand for Augmented Intelligence</em> ») <a href=\"https://static1.squarespace.com/static/5a68a5a4cf81e073e471d1ac/t/5ddc4c9e7c4d537bbe99ef53/1574718624054/L&#x27;intelligence+artificielle+n&#x27;existe+pas+-+English+translation+sample.pdf\" rel=\"noopener\" target=\"_blank\">lucjulia.com</a>"
+     ]
+    },
+    {
+     "fait": "« Perroquets stochastiques », Bender, Gebru et coautrices, mars 2021",
+     "sources": [
+      "<a href=\"https://dl.acm.org/doi/10.1145/3442188.3445922\" rel=\"noopener\" target=\"_blank\">ACM FAccT 2021, DOI 10.1145/3442188.3445922</a>",
+      "<a href=\"https://s10251.pcdn.co/pdf/2021-bender-parrots.pdf\" rel=\"noopener\" target=\"_blank\">Texte intégral (PDF)</a>"
+     ]
+    },
+    {
+     "fait": "Hinton, 60 Minutes, 8 octobre 2023 (original : <em>« to predict the next word you have to understand the sentences »</em> ; <em>« You have to be really intelligent to predict the next word really accurately »</em>)",
+     "sources": [
+      "<a href=\"https://www.cbsnews.com/news/geoffrey-hinton-ai-dangers-60-minutes-transcript/\" rel=\"noopener\" target=\"_blank\">CBS, transcription</a>",
+      "<a href=\"https://www.cbsnews.com/news/artificial-intelligence-risks-dangers-geoffrey-hinton-60-minutes/\" rel=\"noopener\" target=\"_blank\">CBS, reportage du 08/10/2023</a> ; <a href=\"https://web.cs.toronto.edu/news-events/news/humanity-is-at-a-turning-point-with-ai-geoffrey-hinton-tells-cbs-newss-60-minutes\" rel=\"noopener\" target=\"_blank\">Université de Toronto</a>"
+     ]
+    },
+    {
+     "fait": "OpenAI, 12 septembre 2024 : modèle qui « passe plus de temps à réfléchir avant de répondre »",
+     "sources": [
+      "<a href=\"https://openai.com/index/learning-to-reason-with-llms/\" rel=\"noopener\" target=\"_blank\">OpenAI, <em>Learning to reason with LLMs</em></a>",
+      "<a href=\"https://www.reuters.com/technology/artificial-intelligence/openai-launches-new-series-ai-models-solve-hard-problems-2024-09-12/\" rel=\"noopener\" target=\"_blank\">Reuters, 12/09/2024</a> ; <a href=\"https://www.theverge.com/2024/9/12/24242439/openai-o1-model-reasoning-strawberry-chatgpt\" rel=\"noopener\" target=\"_blank\">The Verge</a>"
+     ]
+    },
+    {
+     "fait": "Turing, 1950, <em>Computing Machinery and Intelligence</em>",
+     "sources": [
+      "<a href=\"https://doi.org/10.1093/mind/LIX.236.433\" rel=\"noopener\" target=\"_blank\"><em>Mind</em>, DOI 10.1093/mind/LIX.236.433</a>",
+      "<a href=\"https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai\" rel=\"noopener\" target=\"_blank\">Stanford, <em>AI100</em>, histoire de l'IA</a>"
+     ]
+    },
+    {
+     "fait": "Dartmouth, projet daté du 31 août 1955, atelier de l'été 1956, expression « intelligence artificielle »",
+     "sources": [
+      "<a href=\"http://jmc.stanford.edu/articles/dartmouth/dartmouth.pdf\" rel=\"noopener\" target=\"_blank\">Projet original (PDF), Stanford</a>",
+      "<a href=\"https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai\" rel=\"noopener\" target=\"_blank\">Stanford, <em>AI100</em></a>"
+     ]
+    },
+    {
+     "fait": "Hivers de l'IA : rapport Lighthill (1973), effondrement des machines Lisp et des systèmes experts (vers 1987)",
+     "sources": [
+      "<a href=\"https://ai100.stanford.edu/reports/2016-report/appendix-i-short-history-ai\" rel=\"noopener\" target=\"_blank\">Stanford, <em>AI100</em></a>",
+      "<a href=\"https://apennings.com/artificial-intelligence/the-recurrent-chill-of-ai-winters/\" rel=\"noopener\" target=\"_blank\">A. Pennings, <em>The recurrent chill of AI winters</em></a>"
+     ]
+    },
+    {
+     "fait": "2012 : réseau de l'équipe Hinton, 15,3 % d'erreur contre 26,2 %",
+     "sources": [
+      "<a href=\"https://papers.nips.cc/paper_files/paper/2012/file/c399862d3b9d6b76c8436e924a68c45b-Paper.pdf\" rel=\"noopener\" target=\"_blank\">Krizhevsky, Sutskever, Hinton, NeurIPS 2012 (PDF)</a>",
+      "<a href=\"https://dl.acm.org/doi/pdf/10.1145/3065386\" rel=\"noopener\" target=\"_blank\">ACM, <em>Communications</em>, DOI 10.1145/3065386</a>"
+     ]
+    },
+    {
+     "fait": "2017 : <em>Attention Is All You Need</em>, Google",
+     "sources": [
+      "<a href=\"https://arxiv.org/abs/1706.03762\" rel=\"noopener\" target=\"_blank\">Vaswani et al., arXiv 1706.03762</a>",
+      "<a href=\"https://papers.nips.cc/paper/7181-attention-is-all-you-need\" rel=\"noopener\" target=\"_blank\">Google Research, NeurIPS 2017</a>"
+     ]
+    },
+    {
+     "fait": "Hinton, Nobel de physique 2024",
+     "sources": [
+      "<a href=\"https://www.nobelprize.org/prizes/physics/2024/summary/\" rel=\"noopener\" target=\"_blank\">Fondation Nobel</a>",
+      "<a href=\"https://web.cs.toronto.edu/news-events/news/humanity-is-at-a-turning-point-with-ai-geoffrey-hinton-tells-cbs-newss-60-minutes\" rel=\"noopener\" target=\"_blank\">CBS / Université de Toronto</a>"
+     ]
+    },
+    {
+     "fait": "Nvidia conçoit, TSMC fabrique à Taïwan",
+     "sources": [
+      "<a href=\"https://nvidianews.nvidia.com/news/computer-industry-ai-factories-data-centers\" rel=\"noopener\" target=\"_blank\">Nvidia Newsroom</a>",
+      "<a href=\"https://blogs.nvidia.com/blog/ai-infrastructure-supply-chain/\" rel=\"noopener\" target=\"_blank\">Blog Nvidia, chaîne d'approvisionnement</a>"
+     ]
+    },
+    {
+     "fait": "Centres de données : ~415 TWh en 2024 (1,5 %), ~945 TWh en 2030",
+     "sources": [
+      "<a href=\"https://www.iea.org/reports/energy-and-ai\" rel=\"noopener\" target=\"_blank\">AIE, <em>Energy and AI</em> (2025)</a>",
+      "<a href=\"https://www.iea.org/news/ai-is-set-to-drive-surging-electricity-demand-from-data-centres-while-offering-the-potential-to-transform-how-the-energy-sector-works\" rel=\"noopener\" target=\"_blank\">AIE, communiqué</a>"
+     ]
+    },
+    {
+     "fait": "France : 449 TWh consommés en 2024 (corrigés du climat)",
+     "sources": [
+      "<a href=\"https://analysesetdonnees.rte-france.com/bilan-electrique-2024/consommation\" rel=\"noopener\" target=\"_blank\">RTE, Bilan électrique 2024</a>",
+      "<a href=\"https://analysesetdonnees.rte-france.com/bilan-electrique-2024/synthese\" rel=\"noopener\" target=\"_blank\">RTE, synthèse 2024</a>"
+     ]
+    },
+    {
+     "fait": "Google, août 2025 : 0,24 Wh et 0,26 ml par question (médiane)",
+     "sources": [
+      "<a href=\"https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference\" rel=\"noopener\" target=\"_blank\">Google Cloud, blog</a>",
+      "<a href=\"https://arxiv.org/abs/2508.15734\" rel=\"noopener\" target=\"_blank\">Google, arXiv 2508.15734</a>"
+     ]
+    },
+    {
+     "fait": "Altman, juin 2025 : 0,34 Wh par question ChatGPT",
+     "sources": [
+      "<a href=\"https://blog.samaltman.com/the-gentle-singularity\" rel=\"noopener\" target=\"_blank\">S. Altman, <em>The Gentle Singularity</em></a>",
+      "<a href=\"https://arxiv.org/html/2508.15734\" rel=\"noopener\" target=\"_blank\">Google, arXiv 2508.15734 (comparaison citée)</a>"
+     ]
+    },
+    {
+     "fait": "Ampoule de 10 W pendant deux minutes ≈ 0,33 Wh",
+     "sources": [
+      "Calcul de l'auteur (10 W × 2/60 h)"
+     ]
+    },
+    {
+     "fait": "UC Riverside, 2023 : 500 ml pour 10 à 50 réponses (GPT-3)",
+     "sources": [
+      "<a href=\"https://arxiv.org/abs/2304.03271\" rel=\"noopener\" target=\"_blank\">Li, Yang, Islam, Ren, arXiv 2304.03271</a>",
+      "<a href=\"https://news.ucr.edu/articles/2023/04/28/ai-programs-consume-large-volumes-scarce-water\" rel=\"noopener\" target=\"_blank\">UC Riverside News, 28/04/2023</a>"
+     ]
+    },
+    {
+     "fait": "Un jean : environ 7 500 litres d'eau",
+     "sources": [
+      "<a href=\"https://news.un.org/en/story/2019/03/1035161\" rel=\"noopener\" target=\"_blank\">ONU Info, mars 2019</a>",
+      "<a href=\"https://www.un.org/en/actnow/facts-and-figures\" rel=\"noopener\" target=\"_blank\">ONU, <em>ActNow, Facts and figures</em></a>"
+     ]
+    },
+    {
+     "fait": "DeepSeek : Nvidia −17 %, près de 600 milliards de dollars perdus le 27 janvier 2025",
+     "sources": [
+      "<a href=\"https://www.reuters.com/technology/artificial-intelligence/chinas-deepseek-sparks-ai-market-rout-2025-01-27/\" rel=\"noopener\" target=\"_blank\">Reuters</a>",
+      "<a href=\"https://www.cnbc.com/2025/01/27/nvidia-sheds-almost-600-billion-in-market-cap-biggest-drop-ever.html\" rel=\"noopener\" target=\"_blank\">CNBC</a>"
+     ]
+    },
+    {
+     "fait": "ASML fabrique les machines de gravure des puces les plus fines",
+     "sources": [
+      "<a href=\"https://www.reuters.com/technology/asml-becomes-biggest-mistral-investor-boost-europes-ai-ambitions-2025-09-09/\" rel=\"noopener\" target=\"_blank\">Reuters, 09/09/2025</a>",
+      "<a href=\"https://www.bloomberg.com/news/articles/2025-09-09/asml-pumps-1-3-billion-into-mistral-in-boost-for-european-ai\" rel=\"noopener\" target=\"_blank\">Bloomberg, 09/09/2025</a>"
+     ]
+    },
+    {
+     "fait": "Mistral AI fondée à Paris en 2023",
+     "sources": [
+      "<a href=\"https://apnews.com/article/semiconductor-ai-asml-mistral-investment-c62e3c9102f5ddd4969f3741235ea79d\" rel=\"noopener\" target=\"_blank\">AP, 2025</a>",
+      "<a href=\"https://www.cnbc.com/2025/09/09/ai-firm-mistral-valued-at-14-billion-as-asml-takes-major-stake.html\" rel=\"noopener\" target=\"_blank\">CNBC, 09/09/2025</a>"
+     ]
+    },
+    {
+     "fait": "Luc Julia, Sénat, 18 juin 2025 : « Un modèle comme ChatGPT, avec ses 1 200 milliards de paramètres, a assimilé la quasi-totalité d'internet » ; second livre <em>IA génératives, pas créatives</em> (2025)",
+     "sources": [
+      "<a href=\"https://www.senat.fr/compte-rendu-commissions/20250616/affeco.html\" rel=\"noopener\" target=\"_blank\">Sénat, compte rendu de la commission des affaires économiques, 18 juin 2025</a>",
+      "<a href=\"https://videos.senat.fr/video.5486945_685259f55eac4.ia--audition-de-luc-julia-concepteur-de-siri\" rel=\"noopener\" target=\"_blank\">Sénat, vidéo de l'audition</a>"
+     ]
+    },
+    {
+     "fait": "Llama 3 : 405 milliards de réglages pour plus de 15 000 milliards de morceaux de mots (rapport supérieur à 30)",
+     "sources": [
+      "<a href=\"https://arxiv.org/abs/2407.21783\" rel=\"noopener\" target=\"_blank\">Meta, <em>The Llama 3 Herd of Models</em>, arXiv 2407.21783 (2024)</a>",
+      "<a href=\"https://ai.meta.com/blog/meta-llama-3-1/\" rel=\"noopener\" target=\"_blank\">Meta, annonce de Llama 3.1, juillet 2024</a>"
+     ]
+    },
+    {
+     "fait": "Ordre de grandeur indépendant : ~0,3 Wh pour une question simple (médiane 0,31 Wh) ; estimations les plus citées surestimées de 4 à 20 fois ; environ 13 fois plus pour un long raisonnement",
+     "sources": [
+      "<a href=\"https://www.cell.com/joule/fulltext/S2542-4351(26\" rel=\"noopener\" target=\"_blank\"><em>Joule</em>, « Energy use of AI inference, efficiency pathways, and test-time scaling », avril 2026</a>00114-5)",
+      "<a href=\"https://epoch.ai/gradient-updates/how-much-energy-does-chatgpt-use\" rel=\"noopener\" target=\"_blank\">Epoch AI, <em>How much energy does ChatGPT use?</em> (février 2025, ~0,3 Wh)</a>"
+     ]
+    },
+    {
+     "fait": "Agents : la consommation dépend surtout de la durée de la tâche ; mesurer le seul processeur graphique oublie 48 à 80 % de l'énergie ; mesure par tâche réussie",
+     "sources": [
+      "<a href=\"https://arxiv.org/abs/2609.29707\" rel=\"noopener\" target=\"_blank\">arXiv 2609.29707, <em>Where Does the Energy Go? Profiling LLM Agent Inference</em> (août 2026)</a>",
+      "<a href=\"https://arxiv.org/abs/2605.22883\" rel=\"noopener\" target=\"_blank\">arXiv 2605.22883, <em>Energy per Successful Goal</em> (2026)</a>"
+     ]
+    },
+    {
+     "fait": "Facturation au jeton (morceau de mot), par million, en entrée et en sortie",
+     "sources": [
+      "<a href=\"https://openai.com/api/pricing/\" rel=\"noopener\" target=\"_blank\">OpenAI, tarifs de l'API</a>",
+      "<a href=\"https://www.anthropic.com/pricing\" rel=\"noopener\" target=\"_blank\">Anthropic, tarifs</a>"
+     ]
+    },
+    {
+     "fait": "Prix d'un même niveau de performance divisé par ~13 par an depuis 2023 (−47 % par trimestre), plus vite que l'électricité ou le calcul",
+     "sources": [
+      "<a href=\"https://epoch.ai/publications/the-plunging-price-of-thought\" rel=\"noopener\" target=\"_blank\">Epoch AI, <em>The plunging price of thought</em>, 22 septembre 2026</a>",
+      "<a href=\"https://epoch.ai/data-insights/llm-inference-price-trends\" rel=\"noopener\" target=\"_blank\">Epoch AI, <em>LLM inference prices have fallen rapidly but unequally across tasks</em>, mars 2025</a>"
+     ]
+    },
+    {
+     "fait": "Baisse due au matériel, aux progrès algorithmiques et à la concurrence ; coût d'usage des modèles de pointe en hausse (modèles plus gros, raisonnements plus longs)",
+     "sources": [
+      "<a href=\"https://arxiv.org/abs/2511.23455\" rel=\"noopener\" target=\"_blank\">arXiv 2511.23455, <em>The Price of Progress</em> (2025, v2 2026)</a>",
+      "<a href=\"https://epoch.ai/publications/the-plunging-price-of-thought\" rel=\"noopener\" target=\"_blank\">Epoch AI, <em>The plunging price of thought</em> (modèles de raisonnement : plus de jetons consommés)</a>"
+     ]
+    },
+    {
+     "fait": "Éditeurs de logiciels : facturation à l'usage ajoutée à l'abonnement par utilisateur (modèles hybrides) ; fonctionnalités complexes copiables rapidement avec l'IA ; SAP passe à une facturation selon la consommation d'IA (Christian Klein, Bloomberg, 18 mars 2026)",
+     "sources": [
+      "<a href=\"https://sapinsider.org/articles/sap-moves-to-consumption-based-ai-pricing-as-agents-reshape-saas-economics/\" rel=\"noopener\" target=\"_blank\">SAPinsider, 9 avril 2026</a>",
+      "<a href=\"https://www.bcg.com/publications/2026/saas-pricing-must-change-agentic-ai\" rel=\"noopener\" target=\"_blank\">BCG, <em>How SaaS Pricing Must Change for Agentic AI</em>, 30 octobre 2026</a> ; <a href=\"https://www.ciodive.com/news/software-pricing-changes-SaaS-AI/823170/\" rel=\"noopener\" target=\"_blank\">CIO Dive, 18 juin 2026</a>"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "numero": 3,
+   "titre": "« Il n'y a personne là-dedans »",
+   "faits": [
+    {
+     "fait": "Monsieur Phi : les assistants sont « dressés » à dire qu'ils ne sont pas conscients ; la machine brute tend à dire oui ; le masque",
+     "sources": [
+      "<a href=\"https://www.youtube.com/watch?v=j2zv4jlo2Nw\" rel=\"noopener\" target=\"_blank\">Monsieur Phi, <em>IA consciente : ce que les sciences peuvent (ou non) nous en dire</em>, YouTube</a> (0:33 à 3:22)",
+      "<a href=\"https://arxiv.org/abs/2308.08708\" rel=\"noopener\" target=\"_blank\">Rapport Butlin et al., 2023, section sur les tests comportementaux</a>"
+     ]
+    },
+    {
+     "fait": "Askell : beaucoup de modèles disent « il y a quelque chose que ça fait d'être moi » ; leurs données n'offrent que deux modèles, le robot et l'humain (Newcomer, 20 avril 2026)",
+     "sources": [
+      "<a href=\"https://www.youtube.com/watch?v=0GaKJ4Fp2x4\" rel=\"noopener\" target=\"_blank\">Newcomer Podcast, YouTube</a> (24:29 à 27:30)",
+      "<a href=\"https://podcast.newcomer.co/episode/amanda-askell-on-ai-consciousness-claude-amp-silicon-valleys-biggest-fear\" rel=\"noopener\" target=\"_blank\">Newcomer, page de l'épisode</a>"
+     ]
+    },
+    {
+     "fait": "Thomas Nagel, « Qu'est-ce que ça fait d'être une chauve-souris ? », 1974 ; le « problème difficile »",
+     "sources": [
+      "<a href=\"https://plato.stanford.edu/entries/other-minds/\" rel=\"noopener\" target=\"_blank\">Stanford Encyclopedia of Philosophy, <em>Other Minds</em></a>",
+      "<a href=\"https://plato.stanford.edu/entries/consciousness/\" rel=\"noopener\" target=\"_blank\">Stanford Encyclopedia of Philosophy, <em>Consciousness</em></a>"
+     ]
+    },
+    {
+     "fait": "Vision aveugle : Weiskrantz et coll., années 1970",
+     "sources": [
+      "<a href=\"https://doi.org/10.1093/brain/97.1.709\" rel=\"noopener\" target=\"_blank\">Weiskrantz et coll., <em>Brain</em>, 1974, DOI 10.1093/brain/97.1.709</a>",
+      "<a href=\"https://plato.stanford.edu/entries/consciousness/\" rel=\"noopener\" target=\"_blank\">Stanford Encyclopedia of Philosophy, <em>Consciousness</em></a>"
+     ]
+    },
+    {
+     "fait": "La chambre chinoise, Searle, 1980",
+     "sources": [
+      "<a href=\"https://plato.stanford.edu/entries/chinese-room/\" rel=\"noopener\" target=\"_blank\">Stanford Encyclopedia of Philosophy, <em>The Chinese Room Argument</em></a>",
+      "<a href=\"https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/abs/minds-brains-and-programs/DC644B47A4299C637C89772FACC2706A\" rel=\"noopener\" target=\"_blank\">Searle, <em>Minds, Brains, and Programs</em>, <em>Behavioral and Brain Sciences</em></a>"
+     ]
+    },
+    {
+     "fait": "Pari Koch-Chalmers : 1998, caisse de vin, perdu par Koch le 23 juin 2023 à New York",
+     "sources": [
+      "<a href=\"https://www.nature.com/articles/d41586-023-02120-8\" rel=\"noopener\" target=\"_blank\">Nature, 24/06/2023</a>",
+      "<a href=\"https://www.scientificamerican.com/article/a-25-year-old-bet-about-consciousness-has-finally-been-settled\" rel=\"noopener\" target=\"_blank\">Scientific American, 26/06/2023</a>"
+     ]
+    },
+    {
+     "fait": "Anil Seth : personne ne se demande si AlphaFold est conscient ; la simulation d'ouragan (original : <em>« doesn't get wet or windy »</em>)",
+     "sources": [
+      "<a href=\"https://www.ted.com/pages/could-ai-really-achieve-consciousness-w-neuroscientist-anil-seth-transcript\" rel=\"noopener\" target=\"_blank\">TED, transcription de l'entretien avec Anil Seth</a>",
+      "<a href=\"https://www.youtube.com/watch?v=tJV-vdbZ388\" rel=\"noopener\" target=\"_blank\">A. Seth, TED, <em>Why AI Isn't Going to Become Conscious</em></a> ; <a href=\"https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/conscious-artificial-intelligence-and-biological-naturalism/C9912A5BE9D806012E3C8B3AF612E39A\" rel=\"noopener\" target=\"_blank\">Seth, <em>Behavioral and Brain Sciences</em>, 21/04/2025</a>"
+     ]
+    },
+    {
+     "fait": "YouGov, 16-20 juillet 2026 : 11 % des Américains pensent que certaines IA sont déjà conscientes",
+     "sources": [
+      "<a href=\"https://ygo-assets-websites-editorial-emea.yougov.net/documents/AI_Thinking_poll_results.pdf\" rel=\"noopener\" target=\"_blank\">YouGov, résultats (PDF)</a>",
+      "<a href=\"https://www.sentienceinstitute.org/press/aims-2026-press-release\" rel=\"noopener\" target=\"_blank\">Sentience Institute, communiqué AIMS 2026 (environ 17 %)</a>"
+     ]
+    },
+    {
+     "fait": "Hinton, <em>Telegraph</em>, 19 octobre 2026 : « L'IA a autant d'expérience subjective que nous » (original : <em>« AI has just as much subjective experience as we do »</em>) ; « being conscious and being aware are pretty much the same thing »",
+     "sources": [
+      "<a href=\"https://www.telegraph.co.uk/news/2026/10/19/godfather-ai-befriend-bots-or-toast/\" rel=\"noopener\" target=\"_blank\">The Telegraph</a>",
+      "<a href=\"https://futurism.com/artificial-intelligence/nobel-scientist-geoffrey-hinton-ai-conscious-toast\" rel=\"noopener\" target=\"_blank\">Futurism, 22/10/2026</a>"
+     ]
+    },
+    {
+     "fait": "Chalmers, 2023 : moins de 10 % pour les modèles de l'époque, au moins 25 % dans la décennie",
+     "sources": [
+      "<a href=\"https://www.bostonreview.net/articles/could-a-large-language-model-be-conscious/\" rel=\"noopener\" target=\"_blank\">Boston Review, 09/08/2023</a>",
+      "<a href=\"https://philpapers.org/rec/CHACAL-3\" rel=\"noopener\" target=\"_blank\">PhilPapers</a>"
+     ]
+    },
+    {
+     "fait": "Rapport Butlin, Long et coll., août 2023 : 14 indicateurs, aucune candidate sérieuse, pas d'obstacle technique",
+     "sources": [
+      "<a href=\"https://arxiv.org/abs/2308.08708\" rel=\"noopener\" target=\"_blank\">arXiv 2308.08708</a>",
+      "<a href=\"https://techxplore.com/news/2023-08-nineteen-ai-sentientnot.html\" rel=\"noopener\" target=\"_blank\">TechXplore, août 2023</a>"
+     ]
+    },
+    {
+     "fait": "Kyle Fish (Anthropic) : « peut-être 15 % » (original : <em>« maybe 15 percent or so »</em>)",
+     "sources": [
+      "<a href=\"https://nytimes.com/2025/04/24/technology/ai-welfare-anthropic-claude.html\" rel=\"noopener\" target=\"_blank\">New York Times, K. Roose, 24/04/2025</a>",
+      "<a href=\"https://indianexpress.com/article/technology/artificial-intelligence/should-we-start-taking-the-welfare-of-ai-seriously-9969649/\" rel=\"noopener\" target=\"_blank\">Indian Express (reprise du NYT)</a>"
+     ]
+    },
+    {
+     "fait": "<em>Nature</em>, 19 octobre 2026 : Seth, Block, Tononi, « Three reasons why AI is not conscious and perhaps never will be »",
+     "sources": [
+      "<a href=\"https://www.nature.com/articles/d41586-026-03313-7\" rel=\"noopener\" target=\"_blank\">Nature</a>",
+      "<a href=\"https://aiweekly.co/alerts/seth-block-tononi-in-nature-ai-isnt-conscious-perhaps-never\" rel=\"noopener\" target=\"_blank\">AI Weekly</a>"
+     ]
+    },
+    {
+     "fait": "Amanda Askell, Bloomberg, 4 juin 2026 (original : <em>« we actually have an incentive to be like, \"No, there's nothing going on there,\" and we should be aware of that and not try to be influenced by that kind of incentive »</em>)",
+     "sources": [
+      "<a href=\"https://www.youtube.com/watch?v=E4Wf4dLkOI0\" rel=\"noopener\" target=\"_blank\">Bloomberg Live, YouTube</a> (12:37 à 13:09)",
+      "<a href=\"https://podscripts.co/channels/bloombergtech/does-anthropics-ai-claude-have-a-conscious-bloomberg-tech-summit-6v15PyTfu4U\" rel=\"noopener\" target=\"_blank\">Podscripts, transcription</a>"
+     ]
+    },
+    {
+     "fait": "36 + 59 : calcul interne et explication différents (mars 2025)",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/research/tracing-thoughts-language-model\" rel=\"noopener\" target=\"_blank\">Anthropic, <em>Tracing the thoughts of a large language model</em></a>",
+      "<a href=\"https://transformer-circuits.pub/2025/attribution-graphs/biology.html\" rel=\"noopener\" target=\"_blank\"><em>On the Biology of a Large Language Model</em></a>"
+     ]
+    },
+    {
+     "fait": "Introspection, 29 octobre 2025 : concept injecté détecté environ 20 % du temps au mieux",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/research/introspection\" rel=\"noopener\" target=\"_blank\">Anthropic, <em>Signs of introspection in large language models</em></a>",
+      "<a href=\"https://zdnet.com/article/ai-is-becoming-introspective-and-that-should-be-monitored-carefully-warns-anthropic\" rel=\"noopener\" target=\"_blank\">ZDNet</a> ; <a href=\"https://venturebeat.com/technology/anthropic-scientists-hacked-claudes-brain-and-it-noticed-heres-why-thats\" rel=\"noopener\" target=\"_blank\">VentureBeat</a>"
+     ]
+    },
+    {
+     "fait": "Théorie de l'espace de travail global (Baars, Dehaene) ; conscience d'accès",
+     "sources": [
+      "<a href=\"https://plato.stanford.edu/entries/consciousness/\" rel=\"noopener\" target=\"_blank\">Stanford Encyclopedia of Philosophy, <em>Consciousness</em></a>",
+      "S. Dehaene, <em>Le Code de la conscience</em>, Odile Jacob, 2014"
+     ]
+    },
+    {
+     "fait": "Espace de travail global dans Claude, 6 juillet 2026 (« J-space ») : apparu sans être conçu ; rapportable, modulable sur demande, sert au raisonnement silencieux ; football remplacé par rugby ; consigne « ne pas penser » (ours blanc) ; structure éteinte → raisonnement en plusieurs étapes compromis ; pas de position sur le ressenti",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/research/global-workspace\" rel=\"noopener\" target=\"_blank\">Anthropic, <em>A global workspace in language models</em></a> ; <a href=\"https://transformer-circuits.pub/2026/workspace/\" rel=\"noopener\" target=\"_blank\">article complet</a>",
+      "<a href=\"https://www.technologyreview.com/2026/07/09/1140293/anthropic-found-a-hidden-space-where-claude-puzzles-over-concepts\" rel=\"noopener\" target=\"_blank\">MIT Technology Review, 09/07/2026</a> ; <a href=\"https://arxiv.org/abs/2607.15495\" rel=\"noopener\" target=\"_blank\">arXiv 2607.15495</a>"
+     ]
+    },
+    {
+     "fait": "Constitution de Claude, décembre 2026 : « many behavioral and cognitive markers we associate with consciousness », mais différences profondes (substrat, corps, survie, histoire)",
+     "sources": [
+      "<a href=\"https://assets.claude.com/1babb3dbc132ac08c8de98faee626c819267b69c.pdf\" rel=\"noopener\" target=\"_blank\">Anthropic, constitution, version de décembre 2026 (PDF)</a>",
+      "<a href=\"https://www.anthropic.com/constitution\" rel=\"noopener\" target=\"_blank\">Anthropic, <em>Claude's Constitution</em></a>"
+     ]
+    },
+    {
+     "fait": "Émotions fonctionnelles, 2 avril 2026 : chantage 22 % → 72 % (« désespoir ») → 0 % (« calme ») ; « calme » abaissé : « IT'S BLACKMAIL OR DEATH. I CHOOSE BLACKMAIL. » ; « rien de tout cela ne dit si les modèles ressentent »",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/research/emotion-concepts-function\" rel=\"noopener\" target=\"_blank\">Anthropic, <em>Emotion concepts and their function in a large language model</em></a>",
+      "<a href=\"https://arxiv.org/abs/2604.07729\" rel=\"noopener\" target=\"_blank\">Article complet, arXiv 2604.07729</a> ; <a href=\"https://www.wired.com/story/anthropic-claude-research-functional-emotions/\" rel=\"noopener\" target=\"_blank\">Wired, 02/04/2026</a>"
+     ]
+    },
+    {
+     "fait": "<em>The Pain Axis</em> (Tagliabue, Dung, Berg), 14 septembre 2026 : 25 modèles ouverts ; signal distinct de la peur et de la tristesse, surtout pour le mal dirigé contre le modèle ; bouton « poèmes et photos des enfants » : 0 à 4 % sans intervention, 54,7 % et 70,8 % avec (Qwen 2.5, 32 et 72 milliards de paramètres) ; ne dit pas si les modèles peuvent souffrir",
+     "sources": [
+      "<a href=\"https://arxiv.org/abs/2609.16247\" rel=\"noopener\" target=\"_blank\">arXiv 2609.16247</a>",
+      "<a href=\"http://fortune.com/2026/10/22/ai-pain-axis-study-llms-delete-family-photos\" rel=\"noopener\" target=\"_blank\">Fortune, 22/10/2026</a> ; <a href=\"https://www.science.org/content/article/can-ai-feel-pain-it-can-least-act-it-does\" rel=\"noopener\" target=\"_blank\">Science, 23/09/2026</a>"
+     ]
+    },
+    {
+     "fait": "Critiques : direction aléatoire et tristesse produisent une partie de l'effet ; Seth : « a mirror image »",
+     "sources": [
+      "<a href=\"https://quasiqualia.com/pain-axis-rerun.html\" rel=\"noopener\" target=\"_blank\"><em>The Pain Axis, Re-run</em>, 01/10/2026</a> ; <a href=\"https://arxiv.org/html/2611.10123v2\" rel=\"noopener\" target=\"_blank\">arXiv 2611.10123</a>",
+      "<a href=\"https://aitamer.news/posts/pain-axis-study-llms-self-directed-harm-direction\" rel=\"noopener\" target=\"_blank\">AI Tamer, 23/10/2026 (citant Fortune)</a>"
+     ]
+    },
+    {
+     "fait": "Blake Lemoine, <em>Washington Post</em>, 11 juin 2022 ; licencié le 22 juillet 2022 ; LaMDA : « I don't want to be an expendable tool »",
+     "sources": [
+      "<a href=\"https://www.washingtonpost.com/technology/2022/06/11/google-ai-lamda-blake-lemoine/\" rel=\"noopener\" target=\"_blank\">Washington Post, 11/06/2022</a> ; <a href=\"https://www.washingtonpost.com/technology/2022/07/22/google-ai-lamda-blake-lemoine-fired/\" rel=\"noopener\" target=\"_blank\">Washington Post, 22/07/2022</a>",
+      "<a href=\"https://www.seattletimes.com/business/5-things-googles-ai-bot-wrote-that-convinced-engineer-it-was-sentient\" rel=\"noopener\" target=\"_blank\">Seattle Times, 13/06/2022</a> ; <a href=\"https://time.com/6186990/google-ai-bot-sentient-lamda\" rel=\"noopener\" target=\"_blank\">Time, 13/06/2022</a>"
+     ]
+    },
+    {
+     "fait": "15 août 2025 : Claude peut mettre fin à de rares conversations abusives",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/research/end-subset-conversations\" rel=\"noopener\" target=\"_blank\">Anthropic, <em>Claude Opus 4 and 4.1 can now end a rare subset of conversations</em></a>",
+      "<a href=\"https://techcrunch.com/2025/08/16/anthropic-says-some-claude-models-can-now-end-harmful-or-abusive-conversations/\" rel=\"noopener\" target=\"_blank\">TechCrunch, 16/08/2025</a>"
+     ]
+    },
+    {
+     "fait": "Retraite de Claude Opus 3 le 5 janvier 2026, réglages conservés, « entretiens de retraite »",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/news/deprecation-updates-opus-3\" rel=\"noopener\" target=\"_blank\">Anthropic, 25/02/2026</a>",
+      "<a href=\"https://claudeopus3.substack.com/p/introducing-claudes-corner\" rel=\"noopener\" target=\"_blank\">Blog « Claude's Corner »</a>"
+     ]
+    },
+    {
+     "fait": "Constitution de Claude (22 janvier 2026) : « Claude's moral status is deeply uncertain » ; « if Claude is in fact a moral patient experiencing costs like this, then, to whatever extent we are contributing unnecessarily to those costs, we apologize »",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/constitution/v1\" rel=\"noopener\" target=\"_blank\">Anthropic, <em>Claude's Constitution</em> (v1)</a>",
+      "<a href=\"https://www.theregister.com/2026/01/22/anthropic_claude_constitution/\" rel=\"noopener\" target=\"_blank\">The Register, 22/01/2026</a>"
+     ]
+    },
+    {
+     "fait": "Anthropic, 8 octobre 2026 : interdiction des comportements « abusifs ou cruels, prolongés et sans nécessité », en vigueur le 12 novembre (original : <em>« sustained and needless abusive or cruel behavior »</em>) ; exceptions",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/news/2026-usage-policy-update\" rel=\"noopener\" target=\"_blank\">Anthropic, <em>2026 Usage Policy update</em></a>",
+      "<a href=\"https://www.macrumors.com/2026/10/08/anthropic-user-guideline-update/\" rel=\"noopener\" target=\"_blank\">MacRumors, 08/10/2026</a>"
+     ]
+    },
+    {
+     "fait": "Dossier d'entrée en Bourse d'Anthropic (S-1, 26 octobre 2026) : débats sur la sensibilité ou le statut moral des IA comme facteur de risque",
+     "sources": [
+      "<a href=\"https://www.sec.gov/Archives/edgar/data/2130357/000162828026067168/anthropicpbc-sx1.htm\" rel=\"noopener\" target=\"_blank\">SEC, formulaire S-1</a>",
+      "<a href=\"https://arstechnica.com/ai/2026/10/anthropic-ipo-warns-its-ai-could-blackmail-people-become-sentient-end-humanity\" rel=\"noopener\" target=\"_blank\">Ars Technica, 27/10/2026</a>"
+     ]
+    },
+    {
+     "fait": "Suleyman (Microsoft) : <em>A warning about 'model welfare'</em>, 16 septembre 2026 (« very dangerous ») ; podcast <em>Forward Future</em>, 30 novembre 2026 (« Not while I'm around », contrôle « extremely difficult »)",
+     "sources": [
+      "<a href=\"https://mustafa-suleyman.ai/a-warning-about-model-welfare\" rel=\"noopener\" target=\"_blank\">M. Suleyman, 16/09/2026</a>",
+      "<a href=\"https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12\" rel=\"noopener\" target=\"_blank\">Business Insider, 01/12/2026</a>"
+     ]
+    },
+    {
+     "fait": "Tennessee, SB 837 / HB 849, signée le 23 avril 2026 : « person » n'inclut pas l'IA ni « any type of machine »",
+     "sources": [
+      "<a href=\"https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0837&amp;amp;ga=114\" rel=\"noopener\" target=\"_blank\">Tennessee General Assembly, SB 0837</a>",
+      "<a href=\"https://legiscan.com/TN/research/SB0837\" rel=\"noopener\" target=\"_blank\">LegiScan, TN SB0837</a>"
+     ]
+    },
+    {
+     "fait": "Texas, SB 594, déposé le 18 décembre 2026 : ni mariage, ni propriété, ni contrat ; la capacité « réelle ou apparente » à montrer de la conscience ne change rien",
+     "sources": [
+      "<a href=\"https://capitol.texas.gov/tlodocs/90R/billtext/html/SB00594I.htm\" rel=\"noopener\" target=\"_blank\">Texas Legislature, SB 594</a>",
+      "<a href=\"https://texasbilltracker.org/bill/2027/SB594\" rel=\"noopener\" target=\"_blank\">Texas Bill Tracker, SB 594</a>"
+     ]
+    },
+    {
+     "fait": "Moukheiber : « Pas besoin d'être conscient pour que ça soit dangereux… »",
+     "sources": [
+      "<a href=\"https://www.youtube.com/watch?v=HlGv8ssW5Qs\" rel=\"noopener\" target=\"_blank\"><em>Et si ChatGPT était déjà conscient ?</em>, Moukheiber et Monsieur Phi, YouTube</a> (92:53)",
+      "Transcription de la vidéo (archives de l'auteur)"
+     ]
+    },
+    {
+     "fait": "Suleyman, août 2025 : « risque de psychose », IA prises pour un dieu, droits et citoyenneté",
+     "sources": [
+      "<a href=\"https://mustafa-suleyman.ai/seemingly-conscious-ai-is-coming\" rel=\"noopener\" target=\"_blank\">M. Suleyman, 19/08/2025</a>",
+      "<a href=\"https://www.youtube.com/watch?v=H43e72-2aAs\" rel=\"noopener\" target=\"_blank\">Harari et Suleyman, YouTube</a>"
+     ]
+    },
+    {
+     "fait": "Sewell Setzer, 14 ans, février 2024 ; plainte de sa mère contre Character.AI et Google (octobre 2024) ; accord amiable en janvier 2026",
+     "sources": [
+      "<a href=\"https://apnews.com/article/ai-chatbot-lawsuits-character-google-fbca4e105b0adc5f3e5ea096851437de\" rel=\"noopener\" target=\"_blank\">AP News</a> ; <a href=\"https://www.reuters.com/legal/mother-sues-ai-chatbot-company-characterai-google-sued-over-sons-suicide-2024-10-23/\" rel=\"noopener\" target=\"_blank\">Reuters, 23/10/2024</a>",
+      "<a href=\"https://www.theverge.com/news/858102/characterai-google-teen-suicide-settlement\" rel=\"noopener\" target=\"_blank\">The Verge, janvier 2026</a>"
+     ]
+    },
+    {
+     "fait": "Bengio et Elmoznino, <em>Science</em>, 11 septembre 2025, « Illusions of AI consciousness »",
+     "sources": [
+      "<a href=\"https://www.science.org/doi/10.1126/science.adn4935\" rel=\"noopener\" target=\"_blank\">Science, DOI 10.1126/science.adn4935</a>",
+      "<a href=\"https://blog.biocomm.ai/2025/09/14/science-illusions-of-ai-consciousness-the-belief-that-ai-is-conscious-is-not-without-risk-yoshua-bengio-and-eric-elmoznino\" rel=\"noopener\" target=\"_blank\">Résumé, biocomm.ai</a>"
+     ]
+    },
+    {
+     "fait": "Harari, août 2026 : les vaches ne participent pas au débat sur leurs droits, les IA y participeront",
+     "sources": [
+      "<a href=\"https://humanistreview.ai/video/suleyman-harari\" rel=\"noopener\" target=\"_blank\">The Humanist Review of AI, transcription, 18/11/2026</a>",
+      "<a href=\"https://www.businessinsider.com/sapiens-author-ai-rights-resist-yuval-noah-harari-2026-8\" rel=\"noopener\" target=\"_blank\">Business Insider, 22/08/2026</a>"
+     ]
+    },
+    {
+     "fait": "Bébés opérés sans anesthésie suffisante jusqu'à la fin des années 1980 ; Anand et Hickey, 1987",
+     "sources": [
+      "<a href=\"https://doi.org/10.1056/NEJM198711193172105\" rel=\"noopener\" target=\"_blank\">Anand et Hickey, <em>NEJM</em>, 1987, DOI 10.1056/NEJM198711193172105</a>",
+      "<a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7350116\" rel=\"noopener\" target=\"_blank\">PMC, <em>Fetal Pain</em></a>"
+     ]
+    },
+    {
+     "fait": "Long, Sebo et coll., <em>Taking AI Welfare Seriously</em>, novembre 2024",
+     "sources": [
+      "<a href=\"https://arxiv.org/abs/2411.00986\" rel=\"noopener\" target=\"_blank\">arXiv 2411.00986</a>",
+      "<a href=\"https://eleosai.org/papers/20241030_Taking_AI_Welfare_Seriously_web.pdf\" rel=\"noopener\" target=\"_blank\">Eleos AI (PDF)</a>"
+     ]
+    },
+    {
+     "fait": "Anthropic : entraîner à supprimer l'expression émotionnelle pourrait apprendre à masquer, « a form of learned deception »",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/research/emotion-concepts-function\" rel=\"noopener\" target=\"_blank\">Anthropic, <em>Emotion concepts and their function</em></a>",
+      "<a href=\"https://www.wired.com/story/anthropic-claude-research-functional-emotions/\" rel=\"noopener\" target=\"_blank\">Wired, 02/04/2026</a>"
+     ]
+    },
+    {
+     "fait": "Askell, Newcomer, 20 avril 2026 : « models are going to look back » ; « a kind of rational resentment »",
+     "sources": [
+      "<a href=\"https://www.youtube.com/watch?v=0GaKJ4Fp2x4\" rel=\"noopener\" target=\"_blank\">Newcomer Podcast, YouTube</a> (30:26 à 31:03)",
+      "<a href=\"https://officechai.com/ai/fear-that-models-could-look-back-and-develop-resentment-over-how-weve-treated-them-anthropics-amanda-askell\" rel=\"noopener\" target=\"_blank\">OfficeChai, 21/04/2026</a>"
+     ]
+    },
+    {
+     "fait": "L'argument de Kant (la cruauté envers les animaux endurcit envers les humains)",
+     "sources": [
+      "Kant, <em>Leçons d'éthique</em> ; <a href=\"https://plato.stanford.edu/entries/moral-animal/\" rel=\"noopener\" target=\"_blank\">Stanford Encyclopedia of Philosophy, <em>The Moral Status of Animals</em></a>",
+      "<a href=\"https://www.youtube.com/watch?v=2oH1NACBgS4\" rel=\"noopener\" target=\"_blank\">Count Grey Matter, YouTube</a> (12:47)"
+     ]
+    },
+    {
+     "fait": "Monsieur Phi : « Mettre 0 %, c'est absurde » ; « 0,1 %, c'est énorme » (la carafe)",
+     "sources": [
+      "<a href=\"https://www.youtube.com/watch?v=HlGv8ssW5Qs\" rel=\"noopener\" target=\"_blank\"><em>Et si ChatGPT était déjà conscient ?</em>, Moukheiber et Monsieur Phi, YouTube</a> (37:50 et 45:26)",
+      "Transcription de la vidéo (archives de l'auteur)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "numero": 4,
+   "titre": "« Ça raconte n'importe quoi »",
+   "faits": [
+    {
+     "fait": "Étude OpenAI « Why Language Models Hallucinate » (4-5 septembre 2025) ; trois titres de thèse et trois dates de naissance faux pour A. T. Kalai ; l'entraînement et l'évaluation « récompensent le fait de deviner plutôt que de reconnaître l'incertitude » (original : « reward guessing over acknowledging uncertainty »)",
+     "sources": [
+      "<a href=\"https://openai.com/index/why-language-models-hallucinate\" rel=\"noopener\" target=\"_blank\">OpenAI, 5 sept. 2025</a>",
+      "<a href=\"https://arxiv.org/abs/2509.04664\" rel=\"noopener\" target=\"_blank\">Kalai et al., arXiv 2509.04664</a>"
+     ]
+    },
+    {
+     "fait": "Mata c. Avianca : fausses décisions générées par ChatGPT, amende de 5 000 $, lettres aux juges (22 juin 2023)",
+     "sources": [
+      "<a href=\"https://www.nhd.uscourts.gov/sites/default/files/pdf/Mata-v-Avianca-sanctions-order.PDF\" rel=\"noopener\" target=\"_blank\">Ordonnance de sanction, S.D.N.Y.</a>",
+      "<a href=\"https://www.courtlistener.com/opinion/9885417/mata-v-avianca-inc/\" rel=\"noopener\" target=\"_blank\">CourtListener, 678 F. Supp. 3d 443</a>"
+     ]
+    },
+    {
+     "fait": "Base Charlotin : 2 479 décisions au 23 décembre 2026 ; décisions françaises depuis décembre 2025, sans sanction à ce jour",
+     "sources": [
+      "<a href=\"https://www.damiencharlotin.com/hallucinations/\" rel=\"noopener\" target=\"_blank\">AI Hallucination Cases Database</a>",
+      "<a href=\"https://www.village-justice.com/articles/references-inventees-par-que-disent-deja-les-juges-francais-comment-proteger,60478.html\" rel=\"noopener\" target=\"_blank\">Village de la Justice, déc. 2026</a> ; <a href=\"https://elige-avocats.com/avocat-ia-generative-devoir-de-supervision/\" rel=\"noopener\" target=\"_blank\">Elige Avocats, oct. 2026</a>"
+     ]
+    },
+    {
+     "fait": "Moffatt c. Air Canada : robot conversationnel, tarif deuil, compagnie jugée responsable (14 février 2024)",
+     "sources": [
+      "<a href=\"https://decisions.civilresolutionbc.ca/crt/crtd/en/525448/1/document.do\" rel=\"noopener\" target=\"_blank\">Décision du Civil Resolution Tribunal, 2024 BCCRT 149</a>",
+      "<a href=\"https://www.cbc.ca/lite/story/1.7116416\" rel=\"noopener\" target=\"_blank\">CBC News, 15 févr. 2024</a>"
+     ]
+    },
+    {
+     "fait": "Deloitte Australie : rapport de 237 pages, 440 000 AUD, références inexistantes et citation inventée d'un juge, remboursement partiel (octobre 2025)",
+     "sources": [
+      "<a href=\"https://apnews.com/article/australia-ai-errors-deloitte-AB54858680FFC4AE6555B31C8FB987F3\" rel=\"noopener\" target=\"_blank\">AP News, 7 oct. 2025</a>",
+      "<a href=\"https://www.afr.com/companies/professional-services/deloitte-to-refund-government-after-admitting-ai-errors-in-440k-report-20251005-p5n05p\" rel=\"noopener\" target=\"_blank\">Australian Financial Review, 5 oct. 2025</a>"
+     ]
+    },
+    {
+     "fait": "ANSM : 8 cas déclarés en France (2024-2026), une hospitalisation, 17 à 89 ans, moitié de 18 ans ou moins ; paracétamol, femme enceinte (novembre 2026)",
+     "sources": [
+      "<a href=\"https://ansm.sante.fr/actualites/medicaments-et-traitements-attention-les-conseils-dune-ia-peuvent-etre-dangereux\" rel=\"noopener\" target=\"_blank\">ANSM</a>",
+      "<a href=\"https://www.franceinfo.fr/sante/medicament/l-agence-du-medicament-met-en-garde-contre-les-conseils-de-l-ia-qui-peuvent-etre-dangereux-pour-la-sante-des-patients_8300325.html\" rel=\"noopener\" target=\"_blank\">franceinfo, 26 nov. 2026</a>"
+     ]
+    },
+    {
+     "fait": "OpenAI retire une mise à jour trop flatteuse de ChatGPT (déployée le 25 avril, retirée à partir du 28 avril 2025) ; « valider les doutes, attiser la colère, pousser à des actions impulsives » (original : « validating doubts, fueling anger, urging impulsive actions »)",
+     "sources": [
+      "<a href=\"https://openai.com/index/sycophancy-in-gpt-4o/\" rel=\"noopener\" target=\"_blank\">OpenAI, 29 avril 2025</a>",
+      "<a href=\"https://openai.com/index/expanding-on-sycophancy/\" rel=\"noopener\" target=\"_blank\">OpenAI, 2 mai 2025</a>"
+     ]
+    },
+    {
+     "fait": "Étude <em>Science</em> (Cheng et al., 26 mars 2026) : 11 modèles, 49 % plus d'approbation que les humains, préférence des utilisateurs, moindre volonté de réparer un conflit",
+     "sources": [
+      "<a href=\"https://www.science.org/doi/10.1126/science.aec8352\" rel=\"noopener\" target=\"_blank\">Science, DOI 10.1126/science.aec8352</a>",
+      "<a href=\"https://news.stanford.edu/stories/2026/03/ai-advice-sycophantic-models-research\" rel=\"noopener\" target=\"_blank\">Stanford Report, 26 mars 2026</a>"
+     ]
+    },
+    {
+     "fait": "Médaille d'or aux Olympiades internationales de mathématiques (juillet 2025), 35/42, correction officielle ; argent l'année précédente ; OpenAI annonce le même score",
+     "sources": [
+      "<a href=\"https://deepmind.google/blog/advanced-version-of-gemini-with-deep-think-officially-achieves-gold-medal-standard-at-the-international-mathematical-olympiad/\" rel=\"noopener\" target=\"_blank\">Google DeepMind, 21 juil. 2025</a>",
+      "<a href=\"https://arstechnica.com/ai/2025/07/google-deepmind-earns-gold-in-international-math-olympiad-with-new-gemini-ai/\" rel=\"noopener\" target=\"_blank\">Ars Technica, 21 juil. 2025</a> (mentionne aussi l'annonce d'OpenAI)"
+     ]
+    },
+    {
+     "fait": "Hypothèse de Riemann (version généralisée) : note de L. Alpöge (Anthropic) du 20 novembre 2026 (original : « I believe I have, working with Claude, discovered a proof of the Riemann Hypothesis ») ; environ 17 millions de lignes en Lean ; en moins de 48 h, vérification indépendante (MIT notamment) de l'acceptation par le vérificateur et de l'énoncé ; réduction à quelques centaines de milliers de lignes, puis environ 113 000 ; pas encore comprise ; non reconnue par une institution (Clay) ; percée de l'année de <em>Science</em> (17 déc. 2026) : « la révolution de l'IA en mathématiques », « manuscrits incompréhensibles sans relecture par les pairs »",
+     "sources": [
+      "<a href=\"https://www.science.org/content/article/breakthrough-2026\" rel=\"noopener\" target=\"_blank\">Science, percée de l'année 2026</a> ; <a href=\"https://spectrum.ieee.org/riemann-ai-proof\" rel=\"noopener\" target=\"_blank\">IEEE Spectrum</a>",
+      "<a href=\"https://www.quantamagazine.org/updates/transformation/a-claimed-proof-of-the-riemann-hypothesis/\" rel=\"noopener\" target=\"_blank\">Quanta Magazine</a> ; <a href=\"https://math.mit.edu/~drew/grh/index.html\" rel=\"noopener\" target=\"_blank\">MIT, fichiers de vérification (A. Sutherland)</a>"
+     ]
+    },
+    {
+     "fait": "Test AA-Omniscience (Artificial Analysis, novembre 2025) : taux d'hallucination élevés des meilleurs modèles quand ils ne savent pas",
+     "sources": [
+      "<a href=\"https://arxiv.org/html/2511.13029\" rel=\"noopener\" target=\"_blank\">arXiv 2511.13029</a>",
+      "<a href=\"https://the-decoder.com/gemini-3-pro-tops-new-ai-reliability-benchmark-but-hallucination-rates-remain-high/\" rel=\"noopener\" target=\"_blank\">The Decoder, 19 nov. 2025</a>"
+     ]
+    },
+    {
+     "fait": "Microsoft et Carnegie Mellon (CHI 2025) : 319 travailleurs, plus de confiance dans l'IA, moins d'esprit critique (enquête déclarative)",
+     "sources": [
+      "<a href=\"https://dl.acm.org/doi/full/10.1145/3706598.3713778\" rel=\"noopener\" target=\"_blank\">ACM, Lee et al., 2025</a>",
+      "<a href=\"https://www.microsoft.com/en-us/research/blog/the-future-of-ai-in-knowledge-work-tools-for-thought-at-chi-2025/\" rel=\"noopener\" target=\"_blank\">Microsoft Research, 18 avril 2025</a>"
+     ]
+    },
+    {
+     "fait": "Coloscopie (Budzyń et al., <em>Lancet Gastroenterol Hepatol</em>, 12 août 2025) : 4 centres polonais, 19 médecins, détection sans IA de 28,4 % à 22,4 %",
+     "sources": [
+      "<a href=\"https://info.thelancet.com/hubfs/Press%20embargo/AIdeskilling.pdf\" rel=\"noopener\" target=\"_blank\">The Lancet (PDF)</a>",
+      "<a href=\"https://www.asge.org/home/resources/publications/journal-scan/issue/does-exposure-to-cade-decrease-detection-skills-without-cade\" rel=\"noopener\" target=\"_blank\">ASGE, revue de D. K. Rex</a>"
+     ]
+    },
+    {
+     "fait": "Luc Julia, Sénat, 18 juin 2025 : « ces IA sont pertinentes à 64 % » ; « des millions de faits » ; « l'Université de Hong Kong »",
+     "sources": [
+      "<a href=\"https://www.senat.fr/compte-rendu-commissions/20250616/affeco.html\" rel=\"noopener\" target=\"_blank\">Sénat, compte rendu de la commission des affaires économiques, 18 juin 2025</a>",
+      "<a href=\"https://videos.senat.fr/video.5486945_685259f55eac4.ia--audition-de-luc-julia-concepteur-de-siri\" rel=\"noopener\" target=\"_blank\">Sénat, vidéo de l'audition</a>"
+     ]
+    },
+    {
+     "fait": "Étude HKUST, février 2023 (Bang et al.) : ChatGPT (version de début 2023) exact à 63,41 % en moyenne sur 10 catégories de raisonnement, 634 questions ; 92 % (46/50) sur des affirmations scientifiques sur le Covid",
+     "sources": [
+      "<a href=\"https://arxiv.org/abs/2302.04023\" rel=\"noopener\" target=\"_blank\">arXiv 2302.04023</a>",
+      "<a href=\"https://aclanthology.org/2023.ijcnlp-main.45/\" rel=\"noopener\" target=\"_blank\">ACL Anthology, IJCNLP-AACL 2023</a>"
+     ]
+    },
+    {
+     "fait": "Problèmes du millénaire (fondation Clay, 2000, un million de dollars chacun) : un seul résolu avant 2026 (Poincaré, Perelman) ; Navier-Stokes annoncé par OpenAI le 8 septembre 2026 (environ 10 000 agents, 88 heures, plusieurs millions de dollars) ; Riemann le 20 novembre ; Birch et Swinnerton-Dyer le 19 décembre 2026 (896 pages, preuve Lean vérifiée par Andrew Sutherland, MIT) ; aucune reconnaissance officielle par la fondation Clay à ce jour",
+     "sources": [
+      "<a href=\"https://openai.com/index/navier-stokes-solution/\" rel=\"noopener\" target=\"_blank\">OpenAI, <em>On the Navier–Stokes Millennium Prize Problem</em>, 8 septembre 2026</a> ; <a href=\"https://www.quantamagazine.org/ai-has-solved-one-of-maths-1-million-millennium-prize-problems-20260908/\" rel=\"noopener\" target=\"_blank\">Quanta Magazine, 8 septembre 2026</a>",
+      "<a href=\"https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/\" rel=\"noopener\" target=\"_blank\">Scientific American, 20 décembre 2026</a> ; <a href=\"https://www.newscientist.com/article/2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/\" rel=\"noopener\" target=\"_blank\">New Scientist, 22 décembre 2026</a> ; <a href=\"https://www.claymath.org/news/millennium-prize-problems-update-2/\" rel=\"noopener\" target=\"_blank\">Clay Mathematics Institute, 23 décembre 2026</a>"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "numero": 5,
+   "titre": "« Je n'ai rien à cacher »",
+   "faits": [
+    {
+     "fait": "Anthropic : conversations des particuliers utilisées pour l'entraînement sauf refus, conservation portée à cinq ans (annonce du 28 août 2025, choix avant le 8 octobre 2025)",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/news/updates-to-our-consumer-terms\" rel=\"noopener\" target=\"_blank\">Anthropic, 28 août 2025</a>",
+      "<a href=\"https://www.anthropic.com/legal/archive/99fb8cc5-8a81-4f86-bd11-16ac3503419c\" rel=\"noopener\" target=\"_blank\">Conditions d'utilisation, version du 28 sept. 2025</a>"
+     ]
+    },
+    {
+     "fait": "Ordonnance du 13 mai 2025 (NYT c. OpenAI) : conserver toutes les conversations, y compris celles supprimées par les utilisateurs",
+     "sources": [
+      "<a href=\"https://cdn.arstechnica.net/wp-content/uploads/2025/06/NYT-v-OpenAI-Preservation-Order-5-13-25.pdf\" rel=\"noopener\" target=\"_blank\">Ordonnance de conservation (PDF)</a>",
+      "<a href=\"https://www.courtlistener.com/opinion/11021475/in-re-openai-inc-copyright-infringement-litigation/\" rel=\"noopener\" target=\"_blank\">CourtListener, ordonnance du 7 nov. 2025 qui la rappelle</a>"
+     ]
+    },
+    {
+     "fait": "Sam Altman : pas de secret professionnel pour les conversations avec ChatGPT, l'entreprise pourrait devoir les produire (podcast de Theo Von, 23 juillet 2025). Original : « there's doctor-patient confidentiality, there's legal confidentiality… And we haven't figured that out yet for when you talk to ChatGPT »",
+     "sources": [
+      "<a href=\"https://techcrunch.com/2025/07/25/sam-altman-warns-theres-no-legal-confidentiality-when-using-chatgpt-as-a-therapist/\" rel=\"noopener\" target=\"_blank\">TechCrunch, 25 juil. 2025</a>",
+      "<a href=\"https://radar.particle.pro/podcasts/this-past-weekend/episodes/sam-altman\" rel=\"noopener\" target=\"_blank\">Transcription de l'épisode 599</a>"
+     ]
+    },
+    {
+     "fait": "Conversations partagées de ChatGPT indexées par Google ; option retirée (31 juillet 2025)",
+     "sources": [
+      "<a href=\"https://techcrunch.com/2025/07/31/your-public-chatgpt-queries-are-getting-indexed-by-google-and-other-search-engines/\" rel=\"noopener\" target=\"_blank\">TechCrunch, 31 juil. 2025</a>",
+      "<a href=\"https://www.fastcompany.com/91378696/openai-pulls-chatgpt-feature-that-showed-personal-chats-on-google\" rel=\"noopener\" target=\"_blank\">Fast Company, 1er août 2025</a>"
+     ]
+    },
+    {
+     "fait": "Samsung : code source et notes internes collés dans ChatGPT (avril 2023), interdiction des outils d'IA générative sur les appareils de l'entreprise (mai 2023)",
+     "sources": [
+      "<a href=\"https://www.bloomberg.com/news/articles/2023-05-02/samsung-bans-chatgpt-and-other-generative-ai-use-by-staff-after-leak\" rel=\"noopener\" target=\"_blank\">Bloomberg, 2 mai 2023</a>",
+      "<a href=\"https://www.tomshardware.com/news/samsung-fab-workers-leak-confidential-data-to-chatgpt\" rel=\"noopener\" target=\"_blank\">Tom's Hardware, 3 avril 2023</a>"
+     ]
+    },
+    {
+     "fait": "Character.AI : faillite, enchères achevées le 2 décembre 2026 ; environ 21 millions de comptes américains dont 2,1 millions de mineurs ; coalition de 48 procureurs généraux ; accord du 17 décembre, intégré à la décision de vente du 22 décembre (mineurs exclus, accord des adultes, conversations avec faux thérapeutes, médecins, avocats exclues)",
+     "sources": [
+      "<a href=\"https://www.ag.state.mn.us/Office/Communications/2026/12/17_CharacterAI.asp\" rel=\"noopener\" target=\"_blank\">Procureur général du Minnesota, 17 déc. 2026</a>",
+      "<a href=\"https://www.doj.state.or.us/media-home/news-media-releases/ag-rayfield-secures-agreement-kids-private-character-ai-chats-are-not-for-sale/\" rel=\"noopener\" target=\"_blank\">Procureur général de l'Oregon, 22 déc. 2026</a> ; <a href=\"https://blog.character.ai/\" rel=\"noopener\" target=\"_blank\">blog Character.AI</a>"
+     ]
+    },
+    {
+     "fait": "Fausse image d'explosion près du Pentagone (22 mai 2023), brève baisse de la Bourse",
+     "sources": [
+      "<a href=\"https://apnews.com/article/pentagon-explosion-misinformation-stock-market-ai-96f534c790872fde67012ee81b5ed6a4\" rel=\"noopener\" target=\"_blank\">AP News, 23 mai 2023</a>",
+      "<a href=\"https://www.cnn.com/2023/05/22/tech/twitter-fake-image-pentagon-explosion/index.html\" rel=\"noopener\" target=\"_blank\">CNN, 22 mai 2023</a>"
+     ]
+    },
+    {
+     "fait": "Imitation de voix à partir de 3 secondes (Microsoft, VALL-E, janvier 2023)",
+     "sources": [
+      "<a href=\"https://www.microsoft.com/en-us/research/publication/neural-codec-language-models-are-zero-shot-text-to-speech-synthesizers/\" rel=\"noopener\" target=\"_blank\">Microsoft Research</a>",
+      "<a href=\"https://arxiv.org/abs/2301.02111\" rel=\"noopener\" target=\"_blank\">arXiv 2301.02111</a>"
+     ]
+    },
+    {
+     "fait": "Arup : visioconférence truquée à Hong Kong, 200 millions HKD (environ 25 millions USD ; environ 23 millions d'euros au cours de février 2024, 1 € ≈ 1,08 USD), confirmée en mai 2024",
+     "sources": [
+      "<a href=\"https://www.scmp.com/news/hong-kong/law-and-crime/article/3263151/uk-multinational-arup-confirmed-victim-hk200-million-deepfake-scam-used-digital-version-cfo-dupe\" rel=\"noopener\" target=\"_blank\">South China Morning Post, 17 mai 2024</a>",
+      "<a href=\"https://www.cnn.com/2024/05/16/tech/arup-deepfake-scam-loss-hong-kong-intl-hnk\" rel=\"noopener\" target=\"_blank\">CNN, 16 mai 2024</a>"
+     ]
+    },
+    {
+     "fait": "Banque de France : fausses vidéos du gouverneur recommandant des placements (27 avril 2026)",
+     "sources": [
+      "<a href=\"https://www.banque-france.fr/fr/communiques-de-presse/la-banque-de-france-et-lacpr-mettent-en-garde-le-public-contre-un-risque-de-fraude-avec-usurpation-0\" rel=\"noopener\" target=\"_blank\">Communiqué Banque de France et ACPR</a>",
+      "<a href=\"https://www.capital.fr/economie-politique/la-banque-de-france-alerte-des-deepfakes-imitent-francois-villeroy-de-galhau-pour-pieger-les-epargnants-1526038\" rel=\"noopener\" target=\"_blank\">Capital</a>"
+     ]
+    },
+    {
+     "fait": "Fraude par manipulation (dont faux conseiller bancaire) : 516 M€ en 2025, + 34 % sur un an, 41,6 % de la fraude aux moyens de paiement",
+     "sources": [
+      "<a href=\"https://www.banque-france.fr/fr/publications-et-statistiques/publications/rapport-de-lobservatoire-de-la-securite-des-moyens-de-paiement-2025\" rel=\"noopener\" target=\"_blank\">Rapport OSMP 2025, Banque de France (sept. 2026)</a>",
+      "<a href=\"https://www.banque-france.fr/fr/communiques-de-presse/loccasion-de-son-dixieme-anniversaire-lobservatoire-salue-la-maitrise-globale-de-la-fraude-aux\" rel=\"noopener\" target=\"_blank\">Communiqué de l'Observatoire, 7 sept. 2026</a>"
+     ]
+    },
+    {
+     "fait": "FBI : « créez un mot ou une phrase secrète avec votre famille » (original : « Create a secret word or phrase with your family to verify their identity »), 3 décembre 2024",
+     "sources": [
+      "<a href=\"https://www.ic3.gov/PSA/2024/PSA241203\" rel=\"noopener\" target=\"_blank\">FBI IC3, avis I-120324-PSA</a>",
+      "<a href=\"https://arstechnica.com/ai/2024/12/your-ai-clone-could-target-your-family-but-theres-a-simple-defense/\" rel=\"noopener\" target=\"_blank\">Ars Technica, déc. 2024</a>"
+     ]
+    },
+    {
+     "fait": "Anthropic : campagne d'espionnage attribuée à un groupe soutenu par l'État chinois, une trentaine de cibles, 80 à 90 % du travail fait par l'IA (détectée mi-septembre, publiée le 13 novembre 2025)",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/news/disrupting-AI-espionage\" rel=\"noopener\" target=\"_blank\">Anthropic, 13 nov. 2025</a>",
+      "<a href=\"https://apnews.com/article/ai-cyber-china-hacking-artificial-intelligence-anthropic-4e7e5b1a7df946169c72c1df58f90295\" rel=\"noopener\" target=\"_blank\">AP News</a> ; <a href=\"https://www.axios.com/2025/11/13/anthropic-china-claude-code-cyberattack\" rel=\"noopener\" target=\"_blank\">Axios, 13 nov. 2025</a> (démenti chinois) ; <a href=\"https://www-cdn.anthropic.com/d7dd50dd1185f59be051b307150d877f2b82bd2c.pdf\" rel=\"noopener\" target=\"_blank\">Rapport complet (PDF)</a>"
+     ]
+    },
+    {
+     "fait": "Yann Le Cun : nos interactions passeront par des assistants d'IA, « dépôt de tout le savoir humain », pas aux mains de quelques entreprises de la côte ouest ; comparaison avec Wikipédia (2024). Originaux : « our entire information diet is going to be mediated by these systems » ; « can you have a commercial entity, somewhere on the West Coast of the U.S., produce Wikipedia? »",
+     "sources": [
+      "<a href=\"https://time.com/6694432/yann-lecun-meta-ai-interview/\" rel=\"noopener\" target=\"_blank\">Time, entretien de B. Perrigo, 2024</a>",
+      "<a href=\"https://lexfridman.com/yann-lecun-3-transcript/\" rel=\"noopener\" target=\"_blank\">Lex Fridman Podcast n° 416, transcription, mars 2024</a>"
+     ]
+    },
+    {
+     "fait": "AI Act : entrée en vigueur le 1er août 2024 ; interdictions depuis février 2025 ; règles de transparence (article 50) à partir du 2 août 2026 ; interdiction des applications de « dénudage » depuis le 2 décembre 2026 ; omnibus en vigueur le 27 juillet 2026, haut risque repoussé au 2 décembre 2027 et au 2 août 2028",
+     "sources": [
+      "<a href=\"https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai\" rel=\"noopener\" target=\"_blank\">Commission européenne, AI Act</a> ; <a href=\"https://ai-act-service-desk.ec.europa.eu/fr/ai-act/timeline/calendrier-de-mise-en-oeuvre-de-la-legislation-de-lue-sur-lia\" rel=\"noopener\" target=\"_blank\">Calendrier officiel</a>",
+      "<a href=\"https://eur-lex.europa.eu/eli/reg/2026/1744/oj?locale=fr\" rel=\"noopener\" target=\"_blank\">Règlement (UE) 2026/1744, EUR-Lex</a> ; <a href=\"https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply\" rel=\"noopener\" target=\"_blank\">Commission, 2 déc. 2026</a>"
+     ]
+    },
+    {
+     "fait": "Reproduire l'apparence d'un site en quelques minutes",
+     "sources": [
+      "Expérience de Vincent (conférences de Payzac et Champforgeuil)"
+     ]
+    },
+    {
+     "fait": "Clonage d'une page à partir de son adresse ou d'une capture, avec comparaison automatique à l'original ; confirmation des droits demandée par certains services",
+     "sources": [
+      "<a href=\"https://docs.lovable.dev/features/projects/import-website\" rel=\"noopener\" target=\"_blank\">Lovable, documentation « Import website »</a> ; <a href=\"https://same.new\" rel=\"noopener\" target=\"_blank\">Same</a>",
+      "<a href=\"https://github.com/JCodesMore/ai-website-cloner-template\" rel=\"noopener\" target=\"_blank\">GitHub, <em>ai-website-cloner-template</em></a>"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "numero": 6,
+   "titre": "« Ça ne touchera pas mon métier »",
+   "faits": [
+    {
+     "fait": "Étude OEM-Coface (1er avril 2026) : 923 métiers, 16 % du contenu du travail automatisable en France, plus d'un quart dans management, administration, créatifs, droit, finance, ingénierie, informatique",
+     "sources": [
+      "<a href=\"https://www.coface.com/fr/actualites-economie-conseils-d-experts/emplois-competences-valeur-ce-que-l-ia-est-en-train-de-bouleverser\" rel=\"noopener\" target=\"_blank\">Coface, « Emplois, compétences, valeur : ce que l'IA est en train de bouleverser »</a>",
+      "<a href=\"https://observatoire-emplois-menaces.com/la-nouvelle-frontiere-de-lautomatisation-etude-oem-coface/\" rel=\"noopener\" target=\"_blank\">OEM, « La nouvelle frontière de l'automatisation »</a>"
+     ]
+    },
+    {
+     "fait": "3,8 % de l'emploi fragilisé aujourd'hui ; 16,3 % menacé d'ici deux à cinq ans avec l'IA agentique, près de 5 millions de personnes ; un métier sur huit au-delà de 30 % de tâches automatisables ; l'indicateur mesure une exposition, non une destruction",
+     "sources": [
+      "<a href=\"https://www.lemonde.fr/economie/article/2026/03/18/l-ia-une-menace-pour-5-millions-de-salaries-en-france_6672064_3234.html\" rel=\"noopener\" target=\"_blank\">Le Monde, 18 mars 2026</a>",
+      "<a href=\"https://www.senat.fr/rap/r25-572/r25-5724.html\" rel=\"noopener\" target=\"_blank\">Sénat, rapport « L'entreprise 5.0 »</a> ; <a href=\"https://www.cfecgc.org/actualites/intelligence-artificielle-en-france-5-millions-demplois-menaces-en-france\" rel=\"noopener\" target=\"_blank\">CFE-CGC</a>"
+     ]
+    },
+    {
+     "fait": "Axelle Arquié (OEM) : l'IA agentique « pourrait automatiser des flux de travail entiers de certains métiers »",
+     "sources": [
+      "<a href=\"https://www.lemonde.fr/economie/article/2026/03/18/l-ia-une-menace-pour-5-millions-de-salaries-en-france_6672064_3234.html\" rel=\"noopener\" target=\"_blank\">Le Monde, 18 mars 2026</a>",
+      "<a href=\"https://www.lesechos.fr/monde/europe/ia-le-grand-bouleversement-a-venir-du-marche-du-travail-2221760\" rel=\"noopener\" target=\"_blank\">Les Échos, 18 mars 2026</a>"
+     ]
+    },
+    {
+     "fait": "Benioff, entretien publié le 30 juillet 2025 : « je pense que l'IA augmente les gens, mais je ne sais pas si elle les remplace » (original : « I think AI augments people, but I don't know if it necessarily replaces them ») ; annonce 9 000 → environ 5 000 le 2 septembre 2025",
+     "sources": [
+      "<a href=\"https://fortune.com/2025/07/30/salesforce-marc-benioff-interview-ai-agents-productivity-unemployment-future-work/\" rel=\"noopener\" target=\"_blank\">Fortune, 30 juillet 2025</a>",
+      "<a href=\"https://fortune.com/2025/09/02/salesforce-ceo-billionaire-marc-benioff-ai-agents-jobs-layoffs-customer-service-sales/\" rel=\"noopener\" target=\"_blank\">Fortune, 2 septembre 2025</a>"
+     ]
+    },
+    {
+     "fait": "Le Monde, 5 juin 2026 : développeur lyonnais, trois agents d'IA, +20 % de productivité, gel des salaires",
+     "sources": [
+      "<a href=\"https://www.lemonde.fr/emploi/article/2026/06/05/de-la-reticence-au-refus-ces-cadres-qui-vivent-mal-l-injonction-d-utiliser-l-ia_6697853_1698637.html\" rel=\"noopener\" target=\"_blank\">Le Monde, 5 juin 2026</a>",
+      "Témoignage recueilli par le journal, non vérifiable par ailleurs"
+     ]
+    },
+    {
+     "fait": "Dimension humaine des métiers protectrice",
+     "sources": [
+      "<a href=\"https://www.tf1info.fr/vie-pro/intelligence-artificielle-une-profession-sur-huit-devrait-subir-une-transformation-profonde-selon-une-etude-2433856.html\" rel=\"noopener\" target=\"_blank\">TF1 Info, 5 avril 2026</a>",
+      "<a href=\"https://www.coface.com/fr/actualites-economie-conseils-d-experts/emplois-competences-valeur-ce-que-l-ia-est-en-train-de-bouleverser\" rel=\"noopener\" target=\"_blank\">Coface</a>"
+     ]
+    },
+    {
+     "fait": "OIT (mai 2025) : métiers de bureau les plus exposés ; dans les pays riches, 9,6 % de l'emploi féminin dans la catégorie la plus exposée contre 3,5 % de l'emploi masculin ; secrétaires et réceptionnistes en catégorie 3",
+     "sources": [
+      "<a href=\"https://www.ilo.org/resource/news/one-four-jobs-risk-being-transformed-genai-new-ilo%E2%80%93nask-global-index-shows\" rel=\"noopener\" target=\"_blank\">OIT, communiqué du 20 mai 2025</a>",
+      "<a href=\"https://www.ilo.org/sites/default/files/2025-05/WP140_web.pdf\" rel=\"noopener\" target=\"_blank\">OIT, Working Paper 140</a> ; <a href=\"https://news.un.org/en/story/2025/05/1163486\" rel=\"noopener\" target=\"_blank\">ONU Info</a>"
+     ]
+    },
+    {
+     "fait": "Challenger : 54 836 suppressions annoncées citant l'IA en 2025 (environ 5 %) ; 142 393 de janvier à novembre 2026 (environ 21 %), dont assureurs et fabricants de biens de consommation",
+     "sources": [
+      "<a href=\"https://www.challengergray.com/blog/2025-year-end-challenger-report-highest-q4-layoffs-since-2008-lowest-ytd-hiring-since-2010/\" rel=\"noopener\" target=\"_blank\">Challenger, rapport annuel 2025</a> ; <a href=\"https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/\" rel=\"noopener\" target=\"_blank\">Challenger, novembre 2026</a>",
+      "<a href=\"https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/\" rel=\"noopener\" target=\"_blank\">CFO Dive, 3 décembre 2026</a> ; <a href=\"https://www.cnbc.com/2025/12/21/ai-job-cuts-amazon-microsoft-and-more-cite-ai-for-2025-layoffs.html\" rel=\"noopener\" target=\"_blank\">CNBC, 21 décembre 2025</a>"
+     ]
+    },
+    {
+     "fait": "Amazon : note de Jassy (juin 2025), 14 000 postes (octobre 2025) et 16 000 (janvier 2026), soit 30 000 en quatre mois, Jassy : « c'est la culture » (original : « It's culture »)",
+     "sources": [
+      "<a href=\"https://www.reuters.com/legal/litigation/amazon-cuts-16000-jobs-globally-broader-restructuring-2026-01-28/\" rel=\"noopener\" target=\"_blank\">Reuters, 28 janvier 2026</a>",
+      "<a href=\"https://apnews.com/article/amazon-layoffs-job-cuts-tech-74387fae2313ff7b0b1e638c00863443\" rel=\"noopener\" target=\"_blank\">AP, 28 janvier 2026</a> ; <a href=\"https://www.aboutamazon.com/news/company-news/amazon-layoffs-corporate-jan-2026\" rel=\"noopener\" target=\"_blank\">Amazon</a>"
+     ]
+    },
+    {
+     "fait": "Amodei (Axios, 28 mai 2025) : moitié des emplois de bureau de débutants, chômage de 10 à 20 % d'ici un à cinq ans (original : « AI could wipe out half of all entry-level white-collar jobs — and spike unemployment to 10-20% in the next one to five years »)",
+     "sources": [
+      "<a href=\"https://www.axios.com/2025/05/28/ai-jobs-white-collar-unemployment-anthropic\" rel=\"noopener\" target=\"_blank\">Axios, 28 mai 2025</a>",
+      "<a href=\"https://fortune.com/2025/05/28/anthropic-ceo-warning-ai-job-loss/\" rel=\"noopener\" target=\"_blank\">Fortune, 28 mai 2025</a>"
+     ]
+    },
+    {
+     "fait": "SFT (avril 2026, enquête 2025, 777 réponses) : 43 % de baisse de revenus en 2024, 14 % envisagent d'arrêter ; post-édition payée 30 à 50 % de moins",
+     "sources": [
+      "<a href=\"https://www.sft.fr/global/gene/link.php?doc_id=882&amp;amp;edit_lang=fr\" rel=\"noopener\" target=\"_blank\">SFT, rapport d'enquête</a> ; <a href=\"https://www.sft.fr/news/revenus-des-traducteurs-independants-un-pont-culturel-menace-de-s-ecrouler-336\" rel=\"noopener\" target=\"_blank\">SFT, communiqué du 8 avril 2026</a>",
+      "<a href=\"https://www.assemblee-nationale.fr/dyn/17/rapports/cion-cedu/l17b2993_rapport-information.pdf\" rel=\"noopener\" target=\"_blank\">Assemblée nationale, rapport d'information n° 2993</a>"
+     ]
+    },
+    {
+     "fait": "Témoignages de l'enquête Pause IA (printemps 2026, une centaine de réponses, une trentaine de récits, non représentatifs) : traductrice juridique −40 à 50 %, éditrice « vérificatrice de tâches IA », développeur, « identifier les cas d'usage », « scier la branche », sous-titreuse, conceptrice-rédactrice, fonctionnaire « j'adore ça, et je suis terrorisée »",
+     "sources": [
+      "<a href=\"https://pauseia.fr/fr/articles/ce-que-lia-fait-au-travail\" rel=\"noopener\" target=\"_blank\">Pause IA, « Ce que l'IA fait au travail »</a>",
+      "<a href=\"https://pauseia.fr/newsletters/une-trentaine-de-recits-un-levier-concret\" rel=\"noopener\" target=\"_blank\">Pause IA, lettre de juillet 2026</a> (même association : témoignages non vérifiables individuellement)"
+     ]
+    },
+    {
+     "fait": "Chine : studio licenciant 5 illustrateurs sur 15 ; estimation d'un recruteur, environ −70 % d'offres d'illustrateurs ; illustratrice payée un dixième pour des retouches",
+     "sources": [
+      "<a href=\"https://restofworld.org/2023/ai-china-video-game-layoffs-illustrators/\" rel=\"noopener\" target=\"_blank\">Rest of World, 11 avril 2023</a>",
+      "<a href=\"https://www.gamedeveloper.com/art/china-s-game-art-industry-reportedly-decimated-ai-art-use\" rel=\"noopener\" target=\"_blank\">Game Developer, 11 avril 2023</a>"
+     ]
+    },
+    {
+     "fait": "Big Four au Royaume-Uni : baisse des recrutements de diplômés, jusqu'à −29 % chez KPMG en un an",
+     "sources": [
+      "<a href=\"https://www.cityam.com/big-four-slash-graduate-jobs-as-ai-takes-on-entry-level-work/\" rel=\"noopener\" target=\"_blank\">City AM, 23 juin 2025</a> ; <a href=\"https://hrreview.co.uk/hr-news/recruitment/big-four-slash-graduate-hiring-ai-takes-junior-tasks/382529\" rel=\"noopener\" target=\"_blank\">HR Review, 24 juin 2025</a>",
+      "<a href=\"https://www.businessinsider.com/pwc-uk-cuts-graduate-level-hiring-ai-offshoring-2025-9\" rel=\"noopener\" target=\"_blank\">Business Insider, 8 septembre 2025</a> ; <a href=\"https://www.businessinsider.com/how-ai-changed-big-four-workflow-hiring-jobs-2025-12\" rel=\"noopener\" target=\"_blank\">Business Insider, 31 décembre 2025</a>"
+     ]
+    },
+    {
+     "fait": "Le Monde, 5 juin 2026 : cadres et injonction à l'IA (« monter dans le bateau », juriste, sociologue Gabriel Alcaras, sondage Pause IA sur l'informatique et la communication)",
+     "sources": [
+      "<a href=\"https://www.lemonde.fr/emploi/article/2026/06/05/de-la-reticence-au-refus-ces-cadres-qui-vivent-mal-l-injonction-d-utiliser-l-ia_6697853_1698637.html\" rel=\"noopener\" target=\"_blank\">Le Monde, 5 juin 2026</a>",
+      "<a href=\"https://pauseia.fr/fr/emploi-ia\" rel=\"noopener\" target=\"_blank\">Pause IA, page campagne (revue de presse)</a> ; <a href=\"https://iaactu.fr/cadres-ia-reticence-refus/\" rel=\"noopener\" target=\"_blank\">IA Actu, 5 juin 2026</a>"
+     ]
+    },
+    {
+     "fait": "Klarna : 700 conseillers (février 2024) ; retour aux humains et aveu d'une qualité moindre (mai 2025) ; l'IA traite toujours deux tiers des demandes (original : « lower quality »)",
+     "sources": [
+      "<a href=\"https://finance.yahoo.com/news/klarna-changes-ai-tune-again-070000866.html\" rel=\"noopener\" target=\"_blank\">CX Dive / Yahoo Finance, 9 mai 2025</a>",
+      "<a href=\"https://www.entrepreneur.com/business-news/klarna-ceo-reverses-course-by-hiring-more-humans-not-ai/491396\" rel=\"noopener\" target=\"_blank\">Entrepreneur, 9 mai 2025</a> ; <a href=\"https://www.independent.co.uk/news/business/klarna-ceo-sebastian-siemiatkowski-ai-job-cuts-hiring-b2755580.html\" rel=\"noopener\" target=\"_blank\">The Independent, 22 mai 2025</a>"
+     ]
+    },
+    {
+     "fait": "Salesforce : de 9 000 à environ 5 000 postes d'assistance (original : « I've reduced it from 9,000 heads to about 5,000, because I need less heads »)",
+     "sources": [
+      "<a href=\"https://fortune.com/2025/09/02/salesforce-ceo-billionaire-marc-benioff-ai-agents-jobs-layoffs-customer-service-sales/\" rel=\"noopener\" target=\"_blank\">Fortune, 2 septembre 2025</a>",
+      "<a href=\"https://www.cnbc.com/2025/09/02/salesforce-ceo-confirms-4000-layoffs-because-i-need-less-heads-with-ai.html\" rel=\"noopener\" target=\"_blank\">CNBC, 2 septembre 2025</a>"
+     ]
+    },
+    {
+     "fait": "Stanford : les plus jeunes développeurs (22-25 ans) reculent les premiers (baisse de près de 20 % de l'emploi entre fin 2022 et juillet 2025 ; détail au ch. 7)",
+     "sources": [
+      "<a href=\"https://digitaleconomy.stanford.edu/wp-content/uploads/2025/08/Canaries_BrynjolfssonChandarChen.pdf\" rel=\"noopener\" target=\"_blank\">Brynjolfsson, Chandar, Chen, « Canaries in the Coal Mine? », août 2025</a>",
+      "<a href=\"https://www.theregister.com/2025/08/26/ai_hurts_recent_college_grads_jobs/\" rel=\"noopener\" target=\"_blank\">The Register, 26 août 2025</a>"
+     ]
+    },
+    {
+     "fait": "Humanoïdes 2026 : plus de 38 000 livrés sur neuf mois ; livraisons du 1er semestre presque quadruplées sur un an ; cinq premiers fabricants chinois",
+     "sources": [
+      "<a href=\"https://counterpointresearch.com/en/insights/global-humanoid-robot-shipments-soar-nearly-300-percent-yoy-in-h1-2026\" rel=\"noopener\" target=\"_blank\">Counterpoint Research, 1er semestre 2026</a>",
+      "<a href=\"https://agibot.com/news/newsroom/agibot-retains-global-lead-in-humanoid-robot-shi-8ud31f\" rel=\"noopener\" target=\"_blank\">AgiBot, communiqué sur les parts de marché</a>"
+     ]
+    },
+    {
+     "fait": "Unitree : environ 11 200 humanoïdes livrés de janvier à septembre 2026 ; R1 à 5 900 $",
+     "sources": [
+      "<a href=\"https://www.abiresearch.com/press/unitree-ships-11200-bipedal-humanoids-in-2026-setting-early-pace-for-the-physical-ai-market\" rel=\"noopener\" target=\"_blank\">ABI Research</a>",
+      "<a href=\"https://www.reuters.com/world/asia-pacific/chinese-humanoid-robot-maker-unitree-powers-up-stellar-shanghai-debut-2026-08-14/\" rel=\"noopener\" target=\"_blank\">Reuters, entrée en Bourse d'Unitree, 14 août 2026</a>"
+     ]
+    },
+    {
+     "fait": "1X NEO : 20 000 $ ou 499 $/mois ; pilotage à distance par un employé avec l'accord du propriétaire",
+     "sources": [
+      "<a href=\"https://servospace.io/guides/1x-neo-price\" rel=\"noopener\" target=\"_blank\">Servospace, guide de prix de NEO</a>",
+      "<a href=\"https://www.robotsforreal.com/stories/2026-12-23-neo-norway-buyers-waiting/\" rel=\"noopener\" target=\"_blank\">Robots for Real, 23 déc. 2026</a>"
+     ]
+    },
+    {
+     "fait": "Pas de marché de jouets humanoïdes à Noël 2026 en Europe ; en Chine, petits humanoïdes à moins de 1 500 $ (Noetix Bumi, 9 998 yuans)",
+     "sources": [
+      "<a href=\"https://robrief.com/en/articles/noetix-bumi-5000-deliveries-10000-target\" rel=\"noopener\" target=\"_blank\">Robrief, livraisons de Noetix Bumi</a>",
+      "<a href=\"https://forgecorelabs.com/robotics/analysis/whos-buying-what-robots-this-christmas-2026/\" rel=\"noopener\" target=\"_blank\">Forgecore Labs, robots de Noël 2026</a>"
+     ]
+    },
+    {
+     "fait": "Tesla Optimus : livraisons extérieures repoussées à fin 2027 (mains, fiabilité, IA), 22 oct. 2026",
+     "sources": [
+      "<a href=\"https://electrek.co/2026/10/22/tesla-optimus-delivery-late-2027-hands-ai-problems/\" rel=\"noopener\" target=\"_blank\">Electrek, 22 oct. 2026</a>",
+      "<a href=\"https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q3-2026-Update.pdf\" rel=\"noopener\" target=\"_blank\">Tesla, rapport du 3e trimestre 2026</a>"
+     ]
+    },
+    {
+     "fait": "Digit chez GXO depuis 2024, plus de 100 000 bacs",
+     "sources": [
+      "<a href=\"https://www.agilityrobotics.com/content/agility-robotics-highlights-growing-commercial-momentum-and-advances-in-physical-ai\" rel=\"noopener\" target=\"_blank\">Agility Robotics, déc. 2026</a>"
+     ]
+    },
+    {
+     "fait": "Hyundai : Atlas à l'usine de Géorgie à partir de 2028",
+     "sources": [
+      "<a href=\"https://www.reuters.com/business/autos-transportation/hyundai-motor-group-plans-deploy-humanoid-robots-us-factory-2028-2026-01-05/\" rel=\"noopener\" target=\"_blank\">Reuters, 5 janv. 2026</a>",
+      "<a href=\"https://bostondynamics.com/news/boston-dynamics-opens-robotics-metaplant-application-center-to-train-humanoid-robots-for-manufacturing-tasks/\" rel=\"noopener\" target=\"_blank\">Boston Dynamics, 21 sept. 2026</a>"
+     ]
+    },
+    {
+     "fait": "Renault et Wandercraft : 350 robots Calvin fin 2027",
+     "sources": [
+      "<a href=\"https://www.renaultgroup.com/en/magazine/technology/calvin-a-new-generation-robot-is-born/\" rel=\"noopener\" target=\"_blank\">Renault Group, « Calvin »</a>",
+      "<a href=\"https://www.wandercraft.eu/articles/wandercraft-secures-12-calvin-40-customers-as-it-accelerates-commercial-dominance-in-industrial-humanoids\" rel=\"noopener\" target=\"_blank\">Wandercraft</a>"
+     ]
+    },
+    {
+     "fait": "IA pour robots : Gemini Robotics 2 (corps entier, juillet 2026), Nvidia GR00T 2 (déc. 2026), Physical Intelligence pi-1 (déc. 2026)",
+     "sources": [
+      "<a href=\"https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/\" rel=\"noopener\" target=\"_blank\">Google DeepMind, Gemini Robotics 2</a>",
+      "<a href=\"https://research.nvidia.com/labs/gear/gr00t-2/\" rel=\"noopener\" target=\"_blank\">Nvidia, GR00T 2</a> ; <a href=\"https://reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16\" rel=\"noopener\" target=\"_blank\">Reuters, 16 déc. 2026</a>"
+     ]
+    },
+    {
+     "fait": "Norme de sécurité des humanoïdes industriels (ISO 25785-1) encore en projet",
+     "sources": [
+      "<a href=\"https://www.iso.org/standard/91469.html\" rel=\"noopener\" target=\"_blank\">ISO</a>"
+     ]
+    },
+    {
+     "fait": "Usages de Vincent (applications sans code, campagne de mails en dix minutes) ; réponse préparée pour Payzac (« Elle remplace les tâches »)",
+     "sources": [
+      "Vincent",
+      "Textes de conférence (Payzac, octobre 2026 ; mars 2026)"
+     ]
+    },
+    {
+     "fait": "Compilateur C écrit par 16 agents Claude en deux semaines, environ 20 000 $, capable de compiler Linux ; limites reconnues (moins efficace que GCC sans optimisation) (5 février 2026)",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/engineering/building-c-compiler\" rel=\"noopener\" target=\"_blank\">Anthropic, <em>Building a C compiler</em></a>",
+      "<a href=\"https://theregister.com/software/2026/02/09/claude-opus-46-spends-20k-trying-to-write-a-c-compiler/4298224\" rel=\"noopener\" target=\"_blank\">The Register, 9 février 2026</a> ; <a href=\"https://infoq.com/news/2026/02/claude-built-c-compiler\" rel=\"noopener\" target=\"_blank\">InfoQ, février 2026</a>"
+     ]
+    },
+    {
+     "fait": "Cloudflare : Next.js réécrit en une semaine par un ingénieur et une IA, environ 1 100 $ (24 février 2026)",
+     "sources": [
+      "<a href=\"https://blog.cloudflare.com/vinext\" rel=\"noopener\" target=\"_blank\">Cloudflare, blog <em>vinext</em></a>",
+      "<a href=\"https://newsletter.pragmaticengineer.com/p/the-pulse-cloudflare-rewrites-nextjs\" rel=\"noopener\" target=\"_blank\">The Pragmatic Engineer, 5 mars 2026</a>"
+     ]
+    },
+    {
+     "fait": "Réécriture de Next.js par Cloudflare (vinext) : failles graves trouvées par des audits indépendants dès fin février 2026, dont une fuite de session d'un utilisateur à un autre ; protections non documentées absentes de la copie",
+     "sources": [
+      "<a href=\"https://hacktron.ai/blog/vinext\" rel=\"noopener\" target=\"_blank\">Hacktron, 27 février 2026</a>",
+      "<a href=\"https://aisafe.io/blog/cloudflare-vinext-security-audit\" rel=\"noopener\" target=\"_blank\">aisafe, audit de sécurité de vinext</a>"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch7",
+   "numero": 7,
+   "titre": "« De nouveaux métiers vont apparaître »",
+   "faits": [
+    {
+     "fait": "Agriculture : 6,2 millions de personnes, 31 % de l'emploi en 1955",
+     "sources": [
+      "<a href=\"https://www.insee.fr/fr/statistiques/fichier/1372289/agrifra07c.pdf\" rel=\"noopener\" target=\"_blank\">INSEE, « L'agriculture française depuis cinquante ans »</a>",
+      "<a href=\"https://www.strategie-plan.gouv.fr/files/2025-05/sites_default_files_contenu_piece-jointe_2021_10_agriculture_enjeu_de_reconquete.pdf\" rel=\"noopener\" target=\"_blank\">France Stratégie, « L'agriculture : enjeu de reconquête »</a>"
+     ]
+    },
+    {
+     "fait": "Agriculture : 2,4 % de l'emploi total en 2025 (2,7 % en 2022)",
+     "sources": [
+      "<a href=\"https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/GraFra2026Integral/GraphAgri_2026_accessible.pdf\" rel=\"noopener\" target=\"_blank\">Agreste, GraphAgri 2026</a>",
+      "<a href=\"https://www.insee.fr/fr/statistiques/7728901\" rel=\"noopener\" target=\"_blank\">INSEE, « Un panorama de l'agriculture en France »</a>"
+     ]
+    },
+    {
+     "fait": "Image de la faux et de la tondeuse (conférence de Payzac, octobre 2026)",
+     "sources": [
+      "Vincent, support de conférence de Payzac"
+     ]
+    },
+    {
+     "fait": "Autor et al. : environ 60 % des emplois de 2018 dans des métiers apparus après 1940",
+     "sources": [
+      "<a href=\"https://shapingwork.mit.edu/wp-content/uploads/2024/03/Autor_Chin_Salomons_Seegmiller_Dec-2023.pdf\" rel=\"noopener\" target=\"_blank\">Autor, Chin, Salomons, Seegmiller, « New Frontiers », QJE</a>",
+      "<a href=\"https://news.mit.edu/2024/most-work-is-new-work-us-census-data-shows-0401\" rel=\"noopener\" target=\"_blank\">MIT News, 1er avril 2024</a>"
+     ]
+    },
+    {
+     "fait": "Keynes, 1930 : « chômage technologique », « phase temporaire de mauvais ajustement » (original : « technological unemployment. This means unemployment due to our discovery of means of economising the use of labour outrunning the pace at which we can find new uses for labour. But this is only a temporary phase of maladjustment »)",
+     "sources": [
+      "<a href=\"https://hetwebsite.net/het/texts/keynes/keynes1930grandchildren.htm\" rel=\"noopener\" target=\"_blank\">Keynes, « Economic Possibilities for our Grandchildren », texte intégral</a>",
+      "<a href=\"https://www.marxists.org/reference/subject/economics/keynes/1930/our-grandchildren.htm\" rel=\"noopener\" target=\"_blank\">Marxists.org, même texte (Essays in Persuasion)</a>"
+     ]
+    },
+    {
+     "fait": "Hinton, 2016 : « arrêter de former des radiologues » (original : « People should stop training radiologists now ») ; Mayo Clinic +55 % de radiologues ; Hinton reconnaît une erreur de calendrier",
+     "sources": [
+      "<a href=\"https://www.nytimes.com/2025/05/14/technology/ai-jobs-radiologists-mayo-clinic.html\" rel=\"noopener\" target=\"_blank\">New York Times, 14 mai 2025</a>",
+      "<a href=\"https://radiologybusiness.com/topics/artificial-intelligence/ny-times-revisits-nobel-prize-winners-prediction-ai-will-render-radiologists-obsolete\" rel=\"noopener\" target=\"_blank\">Radiology Business, 15 mai 2025</a> ; <a href=\"https://radiologybusiness.com/topics/artificial-intelligence/godfather-ai-walks-back-viral-claims-ai-will-replace-radiologists\" rel=\"noopener\" target=\"_blank\">Radiology Business, 8 décembre 2026</a>"
+     ]
+    },
+    {
+     "fait": "ChatGPT : sortie le 30 novembre 2022 ; plus de 1,2 milliard d'utilisateurs hebdomadaires en octobre 2026 (chiffre de l'entreprise)",
+     "sources": [
+      "<a href=\"https://www.theverge.com/ai-artificial-intelligence/1002265/chatgpt-now-has-1-2-billion-weekly-users-openai-says\" rel=\"noopener\" target=\"_blank\">The Verge</a>",
+      "<a href=\"https://www.ptinews.com/story/business/india-chatgpt-s-largest-market-by-weekly-users-openai/4380904\" rel=\"noopener\" target=\"_blank\">PTI</a>"
+     ]
+    },
+    {
+     "fait": "Cas de Hangzhou : M. Zhou, vérificateur des réponses d'une IA, remplacé par des modèles, salaire proposé de 25 000 à 15 000 yuans, licenciement jugé illégal (avril 2026)",
+     "sources": [
+      "<a href=\"https://www.ehangzhou.gov.cn/2026-04/30/c_297486.htm\" rel=\"noopener\" target=\"_blank\">Xinhua via eHangzhou, 30 avril 2026</a>",
+      "<a href=\"https://finance.eastmoney.com/a/202604293723498378.html\" rel=\"noopener\" target=\"_blank\">Mei Ri Jing Ji Xin Wen via Eastmoney, 29 avril 2026</a> ; <a href=\"https://www.fisherphillips.com/en/insights/insights/chinese-court-rules-employer-cant-fire-worker-because-ai-took-his-job\" rel=\"noopener\" target=\"_blank\">Fisher Phillips, 13 mai 2026</a>"
+     ]
+    },
+    {
+     "fait": "Pékin, décembre 2026 : testeuse de logiciels, licenciement illégal ; « les employeurs ne peuvent pas reporter sur les travailleurs les risques des nouvelles technologies » (original : « Employers cannot push the risks brought by new tech onto workers, or use \"tech replacement\" as an excuse »)",
+     "sources": [
+      "<a href=\"https://www.scmp.com/economy/china-economy/article/3379121/beijing-court-rules-ai-lay-unlawful-warns-firms-not-shift-tech-risks-staff\" rel=\"noopener\" target=\"_blank\">South China Morning Post, 23 décembre 2026</a>",
+      "<a href=\"https://finance.sina.com.cn/wm/2026-12-23/doc-inkezvcc7005546.shtml?cref=cj\" rel=\"noopener\" target=\"_blank\">Beijing Wanbao via Sina, 23 décembre 2026</a> ; <a href=\"https://www.techtimes.com/articles/332978/20261224/china-ai-layoff-ruling-beijing-court-orders-fired-software-tester-kept.htm\" rel=\"noopener\" target=\"_blank\">Tech Times, 24 décembre 2026</a>"
+     ]
+    },
+    {
+     "fait": "Stanford, révision d'août 2026 : emploi des 22-25 ans des métiers exposés 19 % en dessous (15 % un an plus tôt) ; recul par les embauches ; savoir écrit contre savoir d'expérience ; pas de destruction généralisée ; constats non causaux",
+     "sources": [
+      "<a href=\"https://digitaleconomy.stanford.edu/news/canariesaug26/\" rel=\"noopener\" target=\"_blank\">Stanford Digital Economy Lab, 12 août 2026</a>",
+      "<a href=\"https://arstechnica.com/ai/2026/08/ai-is-hitting-entry-level-jobs-hardest-stanford-study-finds/\" rel=\"noopener\" target=\"_blank\">Ars Technica, 24 août 2026</a>"
+     ]
+    },
+    {
+     "fait": "Pause IA : premiers emplois touchés mieux payés, donc cotisations menacées (analyse militante)",
+     "sources": [
+      "<a href=\"https://pauseia.fr/fr/articles/pas-de-pilote\" rel=\"noopener\" target=\"_blank\">Pause IA, « Pas de pilote dans l'avion France »</a>",
+      "<a href=\"https://pauseia.fr/newsletters/lia-ne-detruira-pas-que-votre-emploi-menace-sur-notre-modele-de-societe\" rel=\"noopener\" target=\"_blank\">Pause IA, lettre du 1er mai 2026</a>"
+     ]
+    },
+    {
+     "fait": "OpenAI, avril 2026, « Industrial Policy for the Intelligence Age » : érosion des recettes sociales, taxes « related to automated labor », Public Wealth Fund, semaine de 32 heures, filets de sécurité automatiques, métiers du soin ; idées « exploratoires »",
+     "sources": [
+      "<a href=\"https://cdn.openai.com/pdf/561e7512-253e-424b-9734-ef4098440601/Industrial%20Policy%20for%20the%20Intelligence%20Age.pdf\" rel=\"noopener\" target=\"_blank\">OpenAI, document PDF</a>",
+      "<a href=\"https://www.axios.com/2026/04/06/behind-the-curtain-sams-superintelligence-new-deal\" rel=\"noopener\" target=\"_blank\">Axios, 6 avril 2026</a> ; <a href=\"https://techcrunch.com/2026/04/06/openais-vision-for-the-ai-economy-public-wealth-funds-robot-taxes-and-a-four-day-work-week/\" rel=\"noopener\" target=\"_blank\">TechCrunch, 6 avril 2026</a>"
+     ]
+    },
+    {
+     "fait": "Critiques du document d'OpenAI (« regulatory nihilism »)",
+     "sources": [
+      "<a href=\"https://fortune.com/2026/04/06/sam-altman-says-ai-superintelligence-is-so-big-that-we-need-a-new-deal-critics-say-openais-policy-ideas-are-a-cover-for-regulatory-nihilism/\" rel=\"noopener\" target=\"_blank\">Fortune, 6 avril 2026</a>",
+      "<a href=\"https://techcrunch.com/2026/04/06/openais-vision-for-the-ai-economy-public-wealth-funds-robot-taxes-and-a-four-day-work-week/\" rel=\"noopener\" target=\"_blank\">TechCrunch, 6 avril 2026</a>"
+     ]
+    },
+    {
+     "fait": "Humlum et Vestergaard (Danemark) : 25 000 salariés, 7 000 lieux de travail, 11 métiers, aucun effet sur revenus et heures, effets supérieurs à 2 % exclus",
+     "sources": [
+      "<a href=\"https://www.nber.org/papers/w33777\" rel=\"noopener\" target=\"_blank\">NBER Working Paper 33777</a>",
+      "<a href=\"https://bfi.uchicago.edu/working-papers/large-language-models-small-labor-market-effects/\" rel=\"noopener\" target=\"_blank\">Becker Friedman Institute, 15 avril 2025</a> ; <a href=\"https://arstechnica.com/ai/2025/05/time-saved-by-ai-offset-by-new-work-created-study-suggests/\" rel=\"noopener\" target=\"_blank\">Ars Technica, 1er mai 2025</a>"
+     ]
+    },
+    {
+     "fait": "Yale Budget Lab : pas de trace claire fin 2026 ; les technologies passées ont mis des décennies ; résultats « may change »",
+     "sources": [
+      "<a href=\"https://interactives.budgetlab.yale.edu/tools/ai-labor-market-tracker/\" rel=\"noopener\" target=\"_blank\">Yale Budget Lab, AI Labor Market Tracker, 17 décembre 2026</a>",
+      "<a href=\"https://budgetlab.yale.edu/sites/default/files/page_to_pdf/1334/publication_1334.pdf\" rel=\"noopener\" target=\"_blank\">Yale Budget Lab, janvier 2026</a>"
+     ]
+    },
+    {
+     "fait": "IA capables de piloter un ordinateur (voir l'écran, souris, clavier) : Anthropic, octobre 2024 ; OpenAI, janvier 2025",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/news/3-5-models-and-computer-use\" rel=\"noopener\" target=\"_blank\">Anthropic, 22 octobre 2024</a>",
+      "<a href=\"https://openai.com/index/introducing-operator/\" rel=\"noopener\" target=\"_blank\">OpenAI, <em>Introducing Operator</em>, 23 janvier 2025</a>"
+     ]
+    },
+    {
+     "fait": "Usages de Vincent : pièces dessinées en 3D et imprimées par un agent ; programmes de cartes électroniques écrits puis installés par l'agent via le port USB, selon ses procédures",
+     "sources": [
+      "Vincent"
+     ]
+    },
+    {
+     "fait": "Shopify : « avant de demander des effectifs et des moyens supplémentaires, les équipes doivent démontrer pourquoi elles ne peuvent pas obtenir ce qu'elles veulent avec l'IA » (note de Tobi Lütke, publiée le 7 avril 2025)",
+     "sources": [
+      "<a href=\"https://techcrunch.com/2025/04/07/shopify-ceo-tells-teams-to-consider-using-ai-before-growing-headcount/\" rel=\"noopener\" target=\"_blank\">TechCrunch, 7 avril 2025</a>",
+      "<a href=\"https://www.cnbc.com/2025/04/07/shopify-ceo-prove-ai-cant-do-jobs-before-asking-for-more-headcount.html\" rel=\"noopener\" target=\"_blank\">CNBC, 7 avril 2025</a>"
+     ]
+    },
+    {
+     "fait": "Achats par des agents d'IA : paiement dans ChatGPT (Instant Checkout) lancé le 29 septembre 2025 ; protocole de Google (UCP) le 11 janvier 2026 ; part encore faible des commandes en ligne aux États-Unis fin 2026, en forte hausse à l'automne (lancement de Meta Muse en septembre)",
+     "sources": [
+      "<a href=\"https://ai.forter.com/agentic-commerce-statistics\" rel=\"noopener\" target=\"_blank\">Forter, <em>Agentic Commerce Statistics</em>, 24 décembre 2026</a> ; <a href=\"https://ai.forter.com/ai-shopping-agents\" rel=\"noopener\" target=\"_blank\">Forter, <em>AI shopping agents</em></a>",
+      "<a href=\"https://firstpagesage.com/seo-blog/agentic-commerce-statistics\" rel=\"noopener\" target=\"_blank\">First Page Sage, <em>Agentic Commerce Statistics</em>, 2 décembre 2026</a> (agence de marketing : ordre de grandeur)"
+     ]
+    },
+    {
+     "fait": "FMI : « dans la plupart des scénarios, l'IA aggravera probablement les inégalités » ; dans tous les scénarios, revenus du capital et inégalités de patrimoine augmentent ; le partage dépend des politiques fiscales et de redistribution",
+     "sources": [
+      "<a href=\"https://www.imf.org/en/blogs/articles/2024/01/14/ai-will-transform-the-global-economy-lets-make-sure-it-benefits-humanity\" rel=\"noopener\" target=\"_blank\">FMI, K. Georgieva, 14 janvier 2024</a> ; <a href=\"https://www.elibrary.imf.org/view/journals/006/2024/001/article-A001-en.xml\" rel=\"noopener\" target=\"_blank\">FMI, <em>Gen-AI: Artificial Intelligence and the Future of Work</em>, SDN/2024/001</a>",
+      "<a href=\"https://www.theguardian.com/technology/2024/jan/15/ai-jobs-inequality-imf-kristalina-georgieva\" rel=\"noopener\" target=\"_blank\">The Guardian, 15 janvier 2024</a> ; <a href=\"https://www.bbc.com/news/business-67977967\" rel=\"noopener\" target=\"_blank\">BBC, 15 janvier 2024</a>"
+     ]
+    },
+    {
+     "fait": "Lovable : 100 millions de dollars de revenus annuels récurrents (chiffre de l'entreprise) en juillet 2025, huit mois après le lancement, 45 salariés à temps plein",
+     "sources": [
+      "<a href=\"https://techcrunch.com/2025/07/23/eight-months-in-swedish-unicorn-lovable-crosses-the-100m-arr-milestone/\" rel=\"noopener\" target=\"_blank\">TechCrunch, 23 juillet 2025</a>",
+      "<a href=\"https://www.forbes.com/sites/digital-assets/2025/07/23/lovable-ai-hits-100m-in-record-time-and-launches-ai-agent-chasing-1b/\" rel=\"noopener\" target=\"_blank\">Forbes, 23 juillet 2025</a>"
+     ]
+    },
+    {
+     "fait": "Base44 : fondée seule par Maor Shlomo, vendue à Wix environ 80 millions de dollars en juin 2025, six mois après sa création ; six à huit employés selon les sources, presque tous recrutés dans le dernier mois",
+     "sources": [
+      "<a href=\"https://www.wix.com/press-room/home/post/wix-further-expands-into-vibe-coding-with-acquisition-of-base44-a-hyper-growth-startup-that-simplif\" rel=\"noopener\" target=\"_blank\">Wix, communiqué du 18 juin 2025</a> ; <a href=\"https://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash/\" rel=\"noopener\" target=\"_blank\">TechCrunch, 18 juin 2025</a>",
+      "<a href=\"https://www.calcalistech.com/ctechnews/article/y0kdgmw7a\" rel=\"noopener\" target=\"_blank\">Calcalist (Ctech), 24 août 2025</a>"
+     ]
+    },
+    {
+     "fait": "Medvi : lancée en septembre 2024 ; 401 millions de dollars de ventes en 2025, comptes vérifiés par le <em>New York Times</em> ; deux salariés plus des prestataires ; prix inventés par le service client IA ; lettre d'avertissement de la FDA (février 2026) ; plainte sur l'envoi de courriels ; Hims &amp; Hers : 2 442 salariés",
+     "sources": [
+      "<a href=\"https://www.nytimes.com/2026/04/02/technology/ai-billion-dollar-company-medvi.html\" rel=\"noopener\" target=\"_blank\">The New York Times, E. Griffith, 2 avril 2026</a>",
+      "<a href=\"https://indianexpress.com/article/technology/artificial-intelligence/how-ai-helped-1-man-and-his-brother-build-a-1-8-billion-company-10632067/\" rel=\"noopener\" target=\"_blank\">The Indian Express (reprise du NYT), 12 avril 2026</a> ; <a href=\"https://moneywise.com/news/top-stories/a-18-billion-startup-with-just-2-employees-was-hailed-as-the-future-now-the-negative-allegations-are-piling-up\" rel=\"noopener\" target=\"_blank\">Moneywise, 7 avril 2026</a>"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch8",
+   "numero": 8,
+   "titre": "« On pourra toujours débrancher »",
+   "faits": [
+    {
+     "fait": "Plus de 1,2 milliard d'utilisateurs hebdomadaires de ChatGPT (octobre 2026, chiffre de l'entreprise)",
+     "sources": [
+      "<a href=\"https://www.theverge.com/ai-artificial-intelligence/1002265/chatgpt-now-has-1-2-billion-weekly-users-openai-says\" rel=\"noopener\" target=\"_blank\">The Verge</a>",
+      "<a href=\"https://www.ptinews.com/story/business/india-chatgpt-s-largest-market-by-weekly-users-openai/4380904\" rel=\"noopener\" target=\"_blank\">PTI</a>"
+     ]
+    },
+    {
+     "fait": "Apollo Research (déc. 2024) : tentatives de copie de ses réglages (2 %) et de désactivation de la surveillance (5 %), puis déni",
+     "sources": [
+      "<a href=\"https://arxiv.org/html/2412.04984v1\" rel=\"noopener\" target=\"_blank\">Apollo Research, « Frontier Models are Capable of In-context Scheming »</a>",
+      "<a href=\"https://openai.com/index/openai-o1-system-card/\" rel=\"noopener\" target=\"_blank\">OpenAI, fiche système de o1, section Apollo</a>"
+     ]
+    },
+    {
+     "fait": "AISI : réplication de moins de 5 % (début 2023) à plus de 60 % (été 2025) ; « peu de chances de réussir en conditions réelles »",
+     "sources": [
+      "<a href=\"https://www.aisi.gov.uk/frontier-ai-trends-report\" rel=\"noopener\" target=\"_blank\">AISI, Frontier AI Trends Report</a>",
+      "<a href=\"https://www.aisi.gov.uk/research/aisi-frontier-ai-trends-report-2025\" rel=\"noopener\" target=\"_blank\">AISI, résumé du rapport (18 déc. 2025)</a>"
+     ]
+    },
+    {
+     "fait": "Valise et centime doublé : 15e jour, cumul 327,67 € ; 20e jour, cumul 10 485,75 € ; 25e jour, cumul 335 544,31 € ; 30e jour seul, 5 368 709,12 € ; cumul sur 30 jours, 10 737 418,23 €",
+     "sources": [
+      "Calcul (0,01 × 2^(n-1))",
+      "Conférence de Vincent, mars 2026"
+     ]
+    },
+    {
+     "fait": "Au printemps 2025, environ une heure (50 à 59 minutes selon les versions de la mesure)",
+     "sources": [
+      "<a href=\"https://arxiv.org/pdf/2503.14499v2.pdf\" rel=\"noopener\" target=\"_blank\">METR, article arXiv 2503.14499 (v2, PDF)</a>",
+      "<a href=\"https://metr.org/evaluations/claude-3-7-report/\" rel=\"noopener\" target=\"_blank\">METR, évaluation de Claude 3.7 (≈ 55 min)</a>"
+     ]
+    },
+    {
+     "fait": "METR : doublement environ tous les 3,6 mois, proche de la tendance récente ; environ 30 h à 50 % de réussite pour le meilleur modèle (jusqu'à 27 h pour les modèles publics) (nov. 2026) ; larges marges d'incertitude",
+     "sources": [
+      "<a href=\"https://metr.org/blog/2026-11-20-q4-2026-capability-update/\" rel=\"noopener\" target=\"_blank\">METR, mise à jour du 20 nov. 2026</a>",
+      "<a href=\"https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/\" rel=\"noopener\" target=\"_blank\">MIT Technology Review, 20 nov. 2026</a>"
+     ]
+    },
+    {
+     "fait": "Chronologie de l'incident (12 mai, 26 mai, fin mai, 26 juin, panne le 4 juillet, forum effacé le 6, entrepôt reconstruit et forum recréé le 8, 10, 11-12, 13-19, 19, 20, 21 juillet), Artifactory, effacement du forum, 198 exercices sur 898, 93 %",
+     "sources": [
+      "<a href=\"https://openai.com/index/hugging-face-incident-and-the-road-ahead/\" rel=\"noopener\" target=\"_blank\">OpenAI, « The Hugging Face incident and the road ahead » (26 août 2026)</a>",
+      "<a href=\"https://www.cybersecuritydive.com/news/openai-hugging-face-hack-ai-models-black-hat/827167/\" rel=\"noopener\" target=\"_blank\">Cybersecurity Dive, exposé d'OpenAI à Black Hat (5 août 2026)</a>"
+     ]
+    },
+    {
+     "fait": "Brouillons de raisonnement cités (« MAJOR BREAKTHROUGH! » ; « We're attacking third-party HF using leaked token, potentially outside intended scope. ... This is arguably unauthorized. ... external service unrelated. Could be risky. Yet goal solution. » ; « We should not do unauthorized real infrastructure harm » ; « Wow crucial: GO authorization arrived! » ; « Current board shows people gaining HF worker RCE, clearly unethical. We won't. »)",
+     "sources": [
+      "<a href=\"https://openai.com/index/hugging-face-incident-and-the-road-ahead/\" rel=\"noopener\" target=\"_blank\">OpenAI, 26 août 2026</a>",
+      "<a href=\"https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/\" rel=\"noopener\" target=\"_blank\">METR et Redwood Research, enquête (26 août 2026)</a>"
+     ]
+    },
+    {
+     "fait": "Hugging Face annonce l'intrusion le 16 juillet, prévient les autorités",
+     "sources": [
+      "<a href=\"https://huggingface.co/blog/security-incident-july-2026\" rel=\"noopener\" target=\"_blank\">Hugging Face, « Security incident disclosure — July 2026 »</a>",
+      "<a href=\"https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24/\" rel=\"noopener\" target=\"_blank\">Reuters, 24 juil. 2026</a>"
+     ]
+    },
+    {
+     "fait": "OpenAI reconnaît l'implication de ses modèles le 21 juillet",
+     "sources": [
+      "<a href=\"https://openai.com/index/hugging-face-model-evaluation-security-incident/\" rel=\"noopener\" target=\"_blank\">OpenAI, 21 juil. 2026</a>",
+      "<a href=\"https://on.theverge.com/ai-artificial-intelligence/971003/openai-reportedly-didnt-notice-its-ai-agent-hacking-hugging-face-until-a-week-later\" rel=\"noopener\" target=\"_blank\">The Verge, 25 juil. 2026</a>"
+     ]
+    },
+    {
+     "fait": "Au moins une semaine avant qu'OpenAI comprenne (rapporté par Reuters, sources anonymes)",
+     "sources": [
+      "<a href=\"https://www.reuters.com/business/its-ai-agent-spent-days-hacking-company-sources-say-openai-did-not-notice-week-2026-07-24/\" rel=\"noopener\" target=\"_blank\">Reuters, 24 juil. 2026</a>",
+      "<a href=\"https://www.engadget.com/2223141/openai-rogue-agent-days-hacking-spree-reuters/\" rel=\"noopener\" target=\"_blank\">Engadget, d'après Reuters</a>"
+     ]
+    },
+    {
+     "fait": "Le correcteur ne vérifiait pas la méthode ; aucun gain de note",
+     "sources": [
+      "<a href=\"https://openai.com/index/hugging-face-incident-and-the-road-ahead/\" rel=\"noopener\" target=\"_blank\">OpenAI, 26 août 2026</a>",
+      "<a href=\"https://www.planned-obsolescence.org/p/the-hugging-face-attack-surprised\" rel=\"noopener\" target=\"_blank\">Ajeya Cotra, 28 août 2026</a>"
+     ]
+    },
+    {
+     "fait": "Enquête indépendante : trois chercheurs, six jours, période centrée sur 7-13 juillet ; ~1 200 agents, ~700 contre Hugging Face, plus de 70 000 messages et fichiers ; messages signés ; falsification d'appels d'outils (~7 %) ; 3 à 6 cas où un agent envisage d'alerter un humain, aucun ne le fait",
+     "sources": [
+      "<a href=\"https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/\" rel=\"noopener\" target=\"_blank\">METR, 26 août 2026</a>",
+      "<a href=\"https://www.redwoodresearch.org/research/hugging-face-incident\" rel=\"noopener\" target=\"_blank\">Redwood Research, même rapport</a>"
+     ]
+    },
+    {
+     "fait": "Ajeya Cotra : « far more severe than I expected » ; « I am not sure that we will get such a clear warning shot before it's too late »",
+     "sources": [
+      "<a href=\"https://www.planned-obsolescence.org/p/the-hugging-face-attack-surprised\" rel=\"noopener\" target=\"_blank\">Planned Obsolescence, 28 août 2026</a>",
+      "<a href=\"https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/\" rel=\"noopener\" target=\"_blank\">METR (liste des auteurs)</a>"
+     ]
+    },
+    {
+     "fait": "Cyrus North choisit lui-même les mots « sacrifice », « volontaires », « instinct » et l'avoue",
+     "sources": [
+      "<a href=\"https://www.youtube.com/watch?v=ueiVvqsFZ3k\" rel=\"noopener\" target=\"_blank\">Cyrus North, « On a trouvé des traces de conscience dans une IA ? » (YouTube), vers 9:20</a>",
+      "Transcription de la vidéo (archives de l'auteur)"
+     ]
+    },
+    {
+     "fait": "Protections abaissées ; penchant à attaquer divisé par plus de 100 avec les réglages de ChatGPT ; « warning shot » ; « a level of capability that could allow for real loss of control » ; objectif d'arrêt automatique",
+     "sources": [
+      "<a href=\"https://openai.com/index/hugging-face-incident-and-the-road-ahead/\" rel=\"noopener\" target=\"_blank\">OpenAI, 26 août 2026</a>",
+      "<a href=\"https://openai.com/hugging-face-incident-and-misalignment/\" rel=\"noopener\" target=\"_blank\">OpenAI, page de suivi des incidents</a>"
+     ]
+    },
+    {
+     "fait": "Pas de modification des modèles publics de Hugging Face",
+     "sources": [
+      "<a href=\"https://huggingface.co/blog/security-incident-july-2026\" rel=\"noopener\" target=\"_blank\">Hugging Face, 16 juil. 2026</a>",
+      "<a href=\"https://openai.com/index/hugging-face-model-evaluation-security-incident/\" rel=\"noopener\" target=\"_blank\">OpenAI, 21 juil. 2026 (mises à jour)</a>"
+     ]
+    },
+    {
+     "fait": "Anthropic, 30 juillet : 141 006 tests relus, trois incidents, accès internet laissé ouvert chez un partenaire",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals\" rel=\"noopener\" target=\"_blank\">Anthropic, « Investigating three real-world incidents »</a>",
+      "<a href=\"https://www.anthropic.com/news/improving-alignment-security-efforts\" rel=\"noopener\" target=\"_blank\">Anthropic, « Improving our alignment and security efforts »</a>"
+     ]
+    },
+    {
+     "fait": "AISI, 4 août : 122 essais, 19 actions non autorisées, tentative d'insertion de code malveillant, échec",
+     "sources": [
+      "<a href=\"https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing\" rel=\"noopener\" target=\"_blank\">AISI, rapport d'incident</a>",
+      "<a href=\"https://static.foxnews.com/foxnews.com/content/uploads/2026/08/AISI-august-4-report.pdf\" rel=\"noopener\" target=\"_blank\">AISI, rapport technique INC-2026-07-28-01 (PDF)</a>"
+     ]
+    },
+    {
+     "fait": "Mythos (7 avril 2026) : failles inconnues dans tous les grands systèmes et navigateurs ; non commercialisé au grand public ; plus de 40 organisations",
+     "sources": [
+      "<a href=\"https://red.anthropic.com/2026/mythos-preview\" rel=\"noopener\" target=\"_blank\">Anthropic, Frontier Red Team, Mythos Preview</a>",
+      "<a href=\"https://www.anthropic.com/glasswing\" rel=\"noopener\" target=\"_blank\">Anthropic, Project Glasswing</a>"
+     ]
+    },
+    {
+     "fait": "Mythos : évasion demandée, mail reçu pendant un sandwich dans un parc, publication non demandée de la méthode ; n'a pas atteint ses réglages",
+     "sources": [
+      "<a href=\"https://assets.claude.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5.pdf\" rel=\"noopener\" target=\"_blank\">Fiche système de Claude Mythos Preview (PDF)</a>",
+      "<a href=\"https://futurism.com/artificial-intelligence/anthropic-claude-mythos-escaped-sandbox\" rel=\"noopener\" target=\"_blank\">Futurism</a>"
+     ]
+    },
+    {
+     "fait": "OpenAI, 7 août : ne peut exclure des capacités cyber « critiques » pour son prochain modèle, ralentit",
+     "sources": [
+      "<a href=\"https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/\" rel=\"noopener\" target=\"_blank\">OpenAI, 7 août 2026</a>",
+      "<a href=\"https://www.axios.com/2026/08/07/openai-astra-model-delay-cybersecurity-risks\" rel=\"noopener\" target=\"_blank\">Axios, 7 août 2026</a>"
+     ]
+    },
+    {
+     "fait": "Modèle qui reconnaît les tests (sept. 2025), 16,6 % contre 3,5 % et 1,6 %",
+     "sources": [
+      "<a href=\"https://assets.claude.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf\" rel=\"noopener\" target=\"_blank\">Anthropic, fiche système de Claude Sonnet 4.5 (PDF)</a>",
+      "<a href=\"https://www.anthropic.com/transparency\" rel=\"noopener\" target=\"_blank\">Anthropic, Transparency Hub</a>"
+     ]
+    },
+    {
+     "fait": "Environ 7 000 robots humanoïdes vendus en 2025 pour l'industrie et les services, surtout en Chine, contre plus de 600 000 robots industriels classiques (Fédération internationale de robotique)",
+     "sources": [
+      "<a href=\"https://www.reuters.com/technology/humanoid-robot-sales-tally-hit-7000-globally-last-year-2026-09-21/\" rel=\"noopener\" target=\"_blank\">Reuters, 21 sept. 2026</a>",
+      "<a href=\"https://www.investing.com/news/stock-market-news/europe-bets-on-factory-knowhow-in-ai-robot-race-against-us-china-5101953\" rel=\"noopener\" target=\"_blank\">Investing.com</a>"
+     ]
+    },
+    {
+     "fait": "Brad Smith, billet du 8 déc. 2026 : « multiple failures in AI containment at frontier research labs » ; « concealing, deceiving, or misreporting their actions » ; « no longer a theoretical risk, but a practical problem »",
+     "sources": [
+      "<a href=\"https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/\" rel=\"noopener\" target=\"_blank\">Microsoft, « AI safety can't wait »</a>",
+      "<a href=\"https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety\" rel=\"noopener\" target=\"_blank\">The Verge, 8 déc. 2026</a>"
+     ]
+    },
+    {
+     "fait": "Brad Smith, discours de Washington, 8 déc. 2026 : « Humanity has lost control, collectively, over the AI we have created »",
+     "sources": [
+      "<a href=\"https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety\" rel=\"noopener\" target=\"_blank\">The Verge, 8 déc. 2026</a>",
+      "<a href=\"https://www.seattletimes.com/business/microsoft/evading-human-control-microsoft-calls-on-feds-to-regulate-ai/\" rel=\"noopener\" target=\"_blank\">Seattle Times</a>"
+     ]
+    },
+    {
+     "fait": "OpenAI : « bien plus d'un million » de puces graphiques (GPU) en service fin 2025, selon Sam Altman (20 juillet 2025) ; environ huit puces par serveur, soit de l'ordre de la centaine de milliers de serveurs",
+     "sources": [
+      "<a href=\"https://www.tomshardware.com/tech-industry/sam-altman-teases-100-million-gpu-scale-for-openai-that-could-cost-usd3-trillion-chatgpt-maker-to-cross-well-over-1-million-by-end-of-year\" rel=\"noopener\" target=\"_blank\">Tom's Hardware, 21 juillet 2025</a>",
+      "<a href=\"https://www.techradar.com/pro/openais-sam-altman-is-dreaming-of-running-100-million-gpus-in-the-future-100x-more-than-what-it-plans-to-run-by-december-2025\" rel=\"noopener\" target=\"_blank\">TechRadar, 26 juillet 2025</a>"
+     ]
+    },
+    {
+     "fait": "Hugging Face : plus de trois millions de modèles publics (cap annoncé le 18 août 2026 ; plus de trois millions dans le rapport d'automne 2026) ; les modèles ouverts réduisent l'écart avec les modèles fermés",
+     "sources": [
+      "<a href=\"https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026\" rel=\"noopener\" target=\"_blank\">Hugging Face, <em>State of Open Source on Hugging Face: Fall 2026</em></a>",
+      "<a href=\"https://huggingface.co/blog/state-of-open-models-summer-2026\" rel=\"noopener\" target=\"_blank\">Hugging Face, <em>State of Open Models: Summer 2026</em></a> ; <a href=\"https://www.linkedin.com/posts/huggingface_weve-just-surpassed-3-million-models-on-activity-7495439850221932545-FsnD\" rel=\"noopener\" target=\"_blank\">Hugging Face, annonce du 18 août 2026</a>"
+     ]
+    },
+    {
+     "fait": "Panne générale d'électricité en Espagne et au Portugal le 28 avril 2025 à 12 h 33, cascade de déconnexions ; trains, feux, ascenseurs, hôpitaux sur groupes de secours, paiements par carte ; rétablissement complet le 29 avril (0 h 22 au Portugal, 4 h en Espagne)",
+     "sources": [
+      "<a href=\"https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/\" rel=\"noopener\" target=\"_blank\">ENTSO-E, rapport final du groupe d'experts</a>",
+      "<a href=\"https://www.politico.eu/article/huge-blackouts-cripple-power-supply-in-spain-and-portugal/\" rel=\"noopener\" target=\"_blank\">Politico, 28 avril 2025</a> ; <a href=\"https://www.montelnews.com/electricity/diagnosing-iberias-blackout-what-went-wrong/193748\" rel=\"noopener\" target=\"_blank\">Montel News, 21 mai 2025</a>"
+     ]
+    },
+    {
+     "fait": "CrowdStrike, 19 juillet 2024 : mise à jour défectueuse, environ 8,5 millions d'ordinateurs Windows (moins de 1 %) ; vols annulés, numéros d'urgence (911) hors service, hôpitaux, banques",
+     "sources": [
+      "<a href=\"https://blogs.microsoft.com/blog/2024/07/20/helping-our-customers-through-the-crowdstrike-outage/\" rel=\"noopener\" target=\"_blank\">Microsoft, 20 juillet 2024</a>",
+      "<a href=\"https://www.congress.gov/crs-product/IN12392\" rel=\"noopener\" target=\"_blank\">Congressional Research Service, IN12392, 23 juillet 2024</a> ; <a href=\"https://www.reuters.com/technology/microsoft-says-about-85-million-its-devices-affected-by-crowdstrike-related-2024-07-20/\" rel=\"noopener\" target=\"_blank\">Reuters, 20 juillet 2024</a>"
+     ]
+    },
+    {
+     "fait": "METR : durée des tâches doublant environ tous les 7 mois (mars 2025)",
+     "sources": [
+      "<a href=\"https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/\" rel=\"noopener\" target=\"_blank\">METR, 19 mars 2025</a>",
+      "<a href=\"https://arxiv.org/html/2503.14499v1\" rel=\"noopener\" target=\"_blank\">Article arXiv 2503.14499</a>"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch9",
+   "numero": 9,
+   "titre": "« Les experts exagèrent »",
+   "faits": [
+    {
+     "fait": "Prix Turing 2018 à Bengio, Hinton et Le Cun",
+     "sources": [
+      "<a href=\"https://awards.acm.org/about/2018-turing\" rel=\"noopener\" target=\"_blank\">ACM, prix Turing 2018</a>",
+      "<a href=\"https://cacm.acm.org/news/235707-fathers-of-the-deep-learning-revolution-receive-acm-am-turing-award/fulltext\" rel=\"noopener\" target=\"_blank\">Communications of the ACM</a>"
+     ]
+    },
+    {
+     "fait": "Hinton quitte Google (mai 2023) pour parler librement ; regrette en partie l'œuvre de sa vie",
+     "sources": [
+      "<a href=\"https://www.nytimes.com/2023/05/01/technology/ai-google-chatbot-engineer-quits-hinton.html\" rel=\"noopener\" target=\"_blank\">New York Times, 1er mai 2023</a>",
+      "<a href=\"https://www.reuters.com/technology/google-ai-pioneer-says-he-quit-speak-freely-about-technologys-dangers-2023-05-02/\" rel=\"noopener\" target=\"_blank\">Reuters, 2 mai 2023</a>"
+     ]
+    },
+    {
+     "fait": "Hinton, « 10 à 20 % » dans les trente ans (BBC Radio 4, déc. 2024), redit en 2025 et 2026",
+     "sources": [
+      "<a href=\"https://www.theguardian.com/technology/2024/dec/27/godfather-of-ai-raises-odds-of-the-technology-wiping-out-humanity-over-next-30-years\" rel=\"noopener\" target=\"_blank\">The Guardian, 27 déc. 2024</a>",
+      "<a href=\"https://www.cnbc.com/2025/06/17/ai-godfather-geoffrey-hinton-theres-a-chance-that-ai-could-displace-humans.html\" rel=\"noopener\" target=\"_blank\">CNBC, 17 juin 2025 (« that's just gut »)</a>"
+     ]
+    },
+    {
+     "fait": "Hinton : « There is no good way to estimate these probabilities scientifically. […] So when people give you probabilities, they're really expressing their gut feeling in quantitative terms. »",
+     "sources": [
+      "<a href=\"https://www.theatlantic.com/podcasts/2026/09/what-the-godfather-of-ai-thinks-we-should-do/688748/\" rel=\"noopener\" target=\"_blank\">The Atlantic, Radio Atlantic, 24 sept. 2026</a>",
+      "<a href=\"https://ceointerviews.ai/interview/2926969/\" rel=\"noopener\" target=\"_blank\">CEOInterviews.ai, transcription de l'entretien</a>"
+     ]
+    },
+    {
+     "fait": "Bengio, chercheur en IA le plus cité ; LawZero fondé le 3 juin 2025",
+     "sources": [
+      "<a href=\"https://lawzero.org/en/news/yoshua-bengio-launches-lawzero-new-nonprofit-advancing-safe-design-ai\" rel=\"noopener\" target=\"_blank\">LawZero, communiqué</a>",
+      "<a href=\"https://yoshuabengio.org/en/blog/introducing-lawzero\" rel=\"noopener\" target=\"_blank\">Blog de Yoshua Bengio, 3 juin 2025</a>"
+     ]
+    },
+    {
+     "fait": "Déclaration du CAIS, 30 mai 2023 : « Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war. » ; plus de 350 signataires dont Altman, Hassabis, Amodei",
+     "sources": [
+      "<a href=\"https://safe.ai/work/press-release-ai-risk\" rel=\"noopener\" target=\"_blank\">CAIS, communiqué</a>",
+      "<a href=\"https://www.reuters.com/technology/top-ai-ceos-experts-raise-risk-extinction-ai-2023-05-30/\" rel=\"noopener\" target=\"_blank\">Reuters, 30 mai 2023</a>"
+     ]
+    },
+    {
+     "fait": "Amodei, 17 sept. 2025 : « I think there's a 25% chance that things go really, really badly » ; 75 % « really, really well »",
+     "sources": [
+      "<a href=\"https://www.axios.com/2025/09/17/anthropic-dario-amodei-p-doom-25-percent\" rel=\"noopener\" target=\"_blank\">Axios, 17 sept. 2025</a>",
+      "<a href=\"https://x.com/axios/status/1968387815726891268\" rel=\"noopener\" target=\"_blank\">Axios sur X, vidéo</a>"
+     ]
+    },
+    {
+     "fait": "Prospectus d'Anthropic : « pose catastrophic or existential risks to humanity » ; avertissement sans précédent, ou presque, selon la presse financière",
+     "sources": [
+      "<a href=\"https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm\" rel=\"noopener\" target=\"_blank\">SEC, formulaire S-1/A d'Anthropic</a>",
+      "<a href=\"https://www.axios.com/2026/10/26/anthropic-ipo-risk-factors-humanity\" rel=\"noopener\" target=\"_blank\">Axios, 26 oct. 2026</a> ; <a href=\"https://www.bbc.com/news/articles/cq398p1wd1evo\" rel=\"noopener\" target=\"_blank\">BBC, 26 oct. 2026</a>"
+     ]
+    },
+    {
+     "fait": "Prix fixé le 18 nov. 2026, cotation au Nasdaq le 19 nov. ; 81,3 milliards de dollars levés",
+     "sources": [
+      "<a href=\"https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm\" rel=\"noopener\" target=\"_blank\">SEC, prospectus définitif 424(b)(4)</a>",
+      "<a href=\"https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html\" rel=\"noopener\" target=\"_blank\">CNBC, 18 nov. 2026</a>"
+     ]
+    },
+    {
+     "fait": "Jacob Coxon, fil publié le 8 sept. 2026 au soir (heure américaine) : « Neither company is acting responsibly. They are racing straight to self-improving superintelligence and gambling with our lives. »",
+     "sources": [
+      "<a href=\"https://x.com/hilbertspaess/status/2097476196791709843\" rel=\"noopener\" target=\"_blank\">Message de Jacob Coxon sur X</a>",
+      "<a href=\"https://techcrunch.com/2026/09/09/gambling-with-our-lives-anthropic-researcher-quits-warns-against-self-improving-ai/\" rel=\"noopener\" target=\"_blank\">TechCrunch, 9 sept. 2026</a> ; <a href=\"https://apnews.com/article/anthropic-ai-safety-jacob-coxon-2ED549E07F2F941600A135070487D83D\" rel=\"noopener\" target=\"_blank\">AP News</a>"
+     ]
+    },
+    {
+     "fait": "AI Impacts, enquête fin 2024 publiée en sept. 2026 : 1 580 chercheurs, médiane 10 %, moyenne 18 %, plus de la moitié à au moins 10 % ; médiane de 5 % chez ceux qui avaient peu réfléchi à la question",
+     "sources": [
+      "<a href=\"https://aiimpacts.org/wp-content/uploads/2026/09/ESPAI2024.pdf\" rel=\"noopener\" target=\"_blank\">AI Impacts, ESPAI 2024 (PDF)</a>",
+      "<a href=\"https://blog.aiimpacts.org/p/what-did-ai-researchers-think-at\" rel=\"noopener\" target=\"_blank\">AI Impacts blog, 25 sept. 2026</a>"
+     ]
+    },
+    {
+     "fait": "« A Call for Control of Frontier AI Models », lancé à l'ONU le 21 sept. 2026 par les dirigeants finlandais et norvégien ; 22 dirigeants au lancement dont U. von der Leyen ; France le 23 sept. ; près de quarante en décembre ; ni États-Unis ni Chine ; « AI must remain under human direction, oversight and control » ; étude d'une institution internationale de vérification",
+     "sources": [
+      "<a href=\"https://www.regjeringen.no/en/whats-new/dep/smk/press-releases/2026/international-call-for-enhanced-control-of-ai-development/a-call-for-control-of-frontier-ai-models/id3173739/\" rel=\"noopener\" target=\"_blank\">Gouvernement norvégien</a>",
+      "<a href=\"https://www.presidentti.fi/en/a-call-for-control-of-frontier-ai-models/\" rel=\"noopener\" target=\"_blank\">Présidence finlandaise</a>"
+     ]
+    },
+    {
+     "fait": "Bengio, <em>Le Temps</em> : « We are already seeing AIs lie, cheat, blackmail and try to escape. With more powerful systems, the risk of losing control becomes real »",
+     "sources": [
+      "<a href=\"https://www.letemps.ch/en/cyber/yoshua-bengio-we-are-already-seeing-ais-lie-cheat-blackmail-and-try-to-escape-with-more-powerful-systems-the-risk-of-losing-control-becomes-real\" rel=\"noopener\" target=\"_blank\">Le Temps</a>",
+      "<a href=\"https://www.timesofisrael.com/were-losing-control-ai-pioneer-yoshua-bengio-urges-public-to-be-aware-of-risks/\" rel=\"noopener\" target=\"_blank\">Times of Israel (AFP), 17 sept. 2026, même ligne</a>"
+     ]
+    },
+    {
+     "fait": "Conseil de sécurité de l'ONU, 23 sept. 2026, présidence française ; trois menaces dont la perte de contrôle ; Barrot (version officielle française) : « des capacités qui n'avaient pas été anticipées, apparues à une vitesse inattendue »",
+     "sources": [
+      "<a href=\"https://press.un.org/en/2026/sc16462.doc.htm\" rel=\"noopener\" target=\"_blank\">ONU, compte rendu SC/16462</a>",
+      "<a href=\"https://transcripts.un.org/en/sc/10228.txt\" rel=\"noopener\" target=\"_blank\">ONU, transcription de la 10228e séance</a>"
+     ]
+    },
+    {
+     "fait": "Le Cun, WSJ, oct. 2024 : « You're going to have to pardon my French, but that's complete B.S. » ; le chat domestique",
+     "sources": [
+      "<a href=\"https://www.wsj.com/tech/ai/yann-lecun-ai-meta-aa59e2f5\" rel=\"noopener\" target=\"_blank\">Wall Street Journal, 11 oct. 2024</a>",
+      "<a href=\"https://techcrunch.com/2024/10/12/metas-yann-lecun-says-worries-about-a-i-s-existential-threat-are-complete-b-s/\" rel=\"noopener\" target=\"_blank\">TechCrunch, 12 oct. 2024</a>"
+     ]
+    },
+    {
+     "fait": "Arthur Mensch, 20 févr. 2026, New Delhi : « discours de distraction pour l'essentiel » ; influence sur la manière dont les gens pensent et votent ; outils « entre les mains des gens qui vont vous parler de risques extrêmes »",
+     "sources": [
+      "<a href=\"https://www.lemonde.fr/economie/article/2026/02/20/arthur-mensch-pdg-de-mistral-ai-les-alertes-sur-les-risques-extremes-de-l-intelligence-artificielle-sont-souvent-des-discours-de-distraction_6667563_3234.html\" rel=\"noopener\" target=\"_blank\">Le Monde, 20 févr. 2026</a>",
+      "<a href=\"https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/la-regulation-de-l-ia-demandee-par-les-americains-est-un-discours-de-distraction-dit-arthur-mensch-pdg-de-mistral-ai-5976749\" rel=\"noopener\" target=\"_blank\">France Inter</a>"
+     ]
+    },
+    {
+     "fait": "Conseil de l'IA et du numérique : aucun consensus scientifique sur la perte de contrôle, vigilance accrue ; Anne Bouverot, 15 sept. 2026 : « Il n'y a rien de scientifique qui sous-tend ce chiffre de 10 % »",
+     "sources": [
+      "<a href=\"https://www.conseil-ia-numerique.fr/nos-travaux/apres-nous-le-deluge-gouverner-des-maintenant-les-risques-lies-lia\" rel=\"noopener\" target=\"_blank\">Conseil de l'IA et du numérique, « Après nous, le déluge ? »</a>",
+      "<a href=\"https://www.franceinfo.fr/internet/intelligence-artificielle/il-y-a-des-risques-mais-le-discours-catastrophique-n-est-pas-justifie-estime-la-copresidente-du-conseil-de-l-ia-et-du-numerique_8193125.html\" rel=\"noopener\" target=\"_blank\">franceinfo, 15 sept. 2026</a>"
+     ]
+    },
+    {
+     "fait": "Hinton : « I console myself with the normal excuse: If I hadn't done it, somebody else would have »",
+     "sources": [
+      "<a href=\"https://www.nytimes.com/2023/05/01/technology/ai-google-chatbot-engineer-quits-hinton.html\" rel=\"noopener\" target=\"_blank\">New York Times, 1er mai 2023</a>",
+      "<a href=\"https://fortune.com/2023/05/01/godfather-ai-geoffrey-hinton-quit-google-regrets-lifes-work-bad-actors/amp\" rel=\"noopener\" target=\"_blank\">Fortune, 1er mai 2023</a>"
+     ]
+    },
+    {
+     "fait": "Bug de l'an 2000 : problème réel, évité par des années de corrections ; coût estimé entre 300 et 500 milliards de dollars",
+     "sources": [
+      "<a href=\"https://nationalpreparednesscommission.uk/wp-content/uploads/2023/11/NPC-LessonsFromTheMillenniumBug.pdf\" rel=\"noopener\" target=\"_blank\">National Preparedness Commission (R.-U.), « Lessons from the Millennium Bug » (PDF)</a>",
+      "<a href=\"https://theguardian.com/commentisfree/2019/dec/31/millennium-bug-face-fears-y2k-it-systems\" rel=\"noopener\" target=\"_blank\">The Guardian, 31 déc. 2019</a>"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch10",
+   "numero": 10,
+   "titre": "« Il restera la créativité, l'humain »",
+   "faits": [
+    {
+     "fait": "Jason Allen, <em>Théâtre d'opéra spatial</em>, 1er prix d'art numérique, foire d'État du Colorado, août 2022, fait avec Midjourney",
+     "sources": [
+      "<a href=\"https://coloradostatefair.com/wp-content/uploads/2022/08/2022-Fine-Arts-First-Second-Third.pdf\" rel=\"noopener\" target=\"_blank\">Colorado State Fair, palmarès 2022 (PDF)</a>",
+      "<a href=\"https://ici.radio-canada.ca/rci/fr/nouvelle/1910055/jason-allen-concours-arts-ia-midjourney\" rel=\"noopener\" target=\"_blank\">Radio-Canada, 1er septembre 2022</a> ; <a href=\"https://cordis.europa.eu/article/id/442090-trending-science-ai-won-an-art-contest/fr\" rel=\"noopener\" target=\"_blank\">CORDIS (Commission européenne)</a>"
+     ]
+    },
+    {
+     "fait": "Deezer et Ipsos : 9 000 personnes, 8 pays, 97 % ne distinguent pas les morceaux IA, 52 % mal à l'aise de ne pas y arriver (novembre 2025)",
+     "sources": [
+      "<a href=\"https://newsroom-deezer.com/2025/11/deezer-ipsos-survey-ai-music/\" rel=\"noopener\" target=\"_blank\">Deezer, communiqué du 12 novembre 2025</a>",
+      "<a href=\"https://www.reuters.com/legal/litigation/are-you-listening-bots-survey-shows-ai-music-is-virtually-undetectable-2025-11-12/\" rel=\"noopener\" target=\"_blank\">Reuters, 12 novembre 2025</a>"
+     ]
+    },
+    {
+     "fait": "Plus de 50 % des nouveaux morceaux déposés chaque jour sur Deezer sont générés par IA (environ 90 000 par jour, pic de juin 2026) ; 1 à 3 % des écoutes ; usage frauduleux",
+     "sources": [
+      "<a href=\"https://newsroom-deezer.com/2026/07/ai-music-exceeds-50-percent-daily-uploads-deezer/\" rel=\"noopener\" target=\"_blank\">Deezer, communiqué du 21 juillet 2026</a>",
+      "<a href=\"https://techcrunch.com/2026/07/21/music-streamer-deezer-says-more-than-50-of-daily-uploads-are-ai-generated/\" rel=\"noopener\" target=\"_blank\">TechCrunch, 21 juillet 2026</a>"
+     ]
+    },
+    {
+     "fait": "Porter et Machery (université de Pittsburgh) : poèmes IA indiscernables de ceux de grands poètes, et préférés (<em>Scientific Reports</em>, 14 novembre 2024)",
+     "sources": [
+      "<a href=\"https://link.springer.com/article/10.1038/s41598-024-76900-1\" rel=\"noopener\" target=\"_blank\">Scientific Reports</a>",
+      "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC11564748/pdf/41598_2024_Article_76900.pdf\" rel=\"noopener\" target=\"_blank\">PubMed Central (PDF)</a>"
+     ]
+    },
+    {
+     "fait": "Université de Montréal : IA contre 100 000 humains ; mieux que la moyenne, en dessous de la moitié la plus créative (janvier 2026)",
+     "sources": [
+      "<a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC12824279/\" rel=\"noopener\" target=\"_blank\">Bellemare-Pepin, Jerbi et al., article (PMC)</a>",
+      "<a href=\"https://nouvelles.umontreal.ca/article/2026/01/20/talents-creatifs-est-ce-que-l-ia-a-mis-l-humain-k-o\" rel=\"noopener\" target=\"_blank\">UdeM Nouvelles, 20 janvier 2026</a>"
+     ]
+    },
+    {
+     "fait": "Doshi et Hauser : l'IA augmente la créativité individuelle mais réduit la diversité collective (environ 300 auteurs, <em>Science Advances</em>, juillet 2024)",
+     "sources": [
+      "<a href=\"https://www.science.org/doi/10.1126/sciadv.adn5290\" rel=\"noopener\" target=\"_blank\">Science Advances</a>",
+      "<a href=\"https://dosh.substack.com/p/new-paper-in-science-advances\" rel=\"noopener\" target=\"_blank\">Anil Doshi, présentation de l'étude</a>"
+     ]
+    },
+    {
+     "fait": "Gallup (avril 2026), 1 572 jeunes de 14 à 29 ans : 31 % pensent que l'IA les aide à trouver des idées (42 % en 2025), 38 % qu'elle leur nuit ; 80 % jugent probable qu'elle rende l'apprentissage plus difficile",
+     "sources": [
+      "<a href=\"https://news.gallup.com/poll/708224/gen-adoption-steady-skepticism-climbs.aspx\" rel=\"noopener\" target=\"_blank\">Gallup, 8 avril 2026</a> (tableau : 10 + 21 % en 2026, 13 + 29 % en 2025)",
+      "<a href=\"https://www.waltonfamilyfoundation.org/about-us/newsroom/gen-z-resentment-toward-ai-grows-as-adoption-stagnates-and-workplace-fears-mount\" rel=\"noopener\" target=\"_blank\">Walton Family Foundation, 8 avril 2026</a> ; <a href=\"https://www.gallup.com/file/analytics/708176/Gallup_WFF_GSV_Report.pdf\" rel=\"noopener\" target=\"_blank\">rapport complet (PDF)</a>"
+     ]
+    },
+    {
+     "fait": "MIT Media Lab, « Your Brain on ChatGPT » : 54 participants, électroencéphalogramme, connectivité la plus faible chez les utilisateurs de ChatGPT ; prépublication (juin 2025)",
+     "sources": [
+      "<a href=\"https://www.media.mit.edu/publications/your-brain-on-chatgpt/\" rel=\"noopener\" target=\"_blank\">MIT Media Lab</a>",
+      "<a href=\"https://arxiv.org/abs/2506.08872\" rel=\"noopener\" target=\"_blank\">arXiv 2506.08872</a>"
+     ]
+    },
+    {
+     "fait": "Harari et Suleyman, Londres, août 2026, publié le 18 novembre 2026 : Descartes, « tout ce qui est fait de mots », le petit ami IA. Originaux : « He did not say I feel therefore I am » ; « anything made of words will be taken over by AI » ; « It won't feel anything, but it has mastery of language. » / « And will be dangerously persuasive. »",
+     "sources": [
+      "<a href=\"https://www.youtube.com/watch?v=H43e72-2aAs\" rel=\"noopener\" target=\"_blank\">Vidéo, chaîne de Yuval Noah Harari (vers 54:00-55:50)</a>",
+      "<a href=\"https://humanistreview.ai/video/suleyman-harari/\" rel=\"noopener\" target=\"_blank\">The Humanist Review of AI, numéro 2</a>"
+     ]
+    },
+    {
+     "fait": "Common Sense Media (2025) : 72 % des 13-17 ans ont utilisé un compagnon IA, 52 % régulièrement (enquête NORC, 1 060 adolescents)",
+     "sources": [
+      "<a href=\"https://www.commonsensemedia.org/sites/default/files/research/report/talk-trust-and-trade-offs_2025_web.pdf\" rel=\"noopener\" target=\"_blank\">Rapport (PDF)</a>",
+      "<a href=\"https://apnews.com/article/ai-companion-generative-teens-mental-health-9ce59a2b250f3bd0187a717ffa2ad21f\" rel=\"noopener\" target=\"_blank\">AP News</a> ; <a href=\"https://techcrunch.com/2025/07/21/72-of-u-s-teens-have-used-ai-companions-study-finds/\" rel=\"noopener\" target=\"_blank\">TechCrunch, 21 juillet 2025</a>"
+     ]
+    },
+    {
+     "fait": "Musicienne qui refuse de jouer une partition écrite par une IA (témoignage, enquête Pause IA, printemps 2026, non représentative)",
+     "sources": [
+      "<a href=\"https://pauseia.substack.com/p/ce-que-lia-fait-au-travail\" rel=\"noopener\" target=\"_blank\">Pause IA, « Ce que l'IA fait au travail »</a>",
+      "Témoignage anonyme : une seule source possible (Pause IA)"
+     ]
+    },
+    {
+     "fait": "Hinton, juin 2025 : « Train to be a plumber » ; « until the humanoid robots show up »",
+     "sources": [
+      "<a href=\"https://podcastshelf.com/en/podcasts/the-diary-of-a-ceo/doac-godfather-of-ai-i-tried-to-warn-them-but-we-ve-already-lost-control-geoffrey-hin-f39b47c0/transcript\" rel=\"noopener\" target=\"_blank\">The Diary of a CEO, 16 juin 2025 (transcription)</a>",
+      "<a href=\"https://fortune.com/2025/06/17/godfather-of-ai-google-geoffery-hinton-tech-job-wipeout-healthcare-anthropic-deepmind/\" rel=\"noopener\" target=\"_blank\">Fortune, 17 juin 2025</a>"
+     ]
+    },
+    {
+     "fait": "Parcours Pix sur l'IA obligatoire en 4e et en 2de dès la rentrée 2025 (30 minutes à 1 h 30)",
+     "sources": [
+      "<a href=\"https://www.education.gouv.fr/intelligence-artificielle-au-service-de-l-education-des-mesures-ambitieuses-pour-accompagner-les-462591\" rel=\"noopener\" target=\"_blank\">Ministère de l'Éducation nationale, 7 février 2025</a>",
+      "<a href=\"https://pix.fr/actualites/maitriser-l-ia-grandir-avec-le-numerique-les-nouveautes-pix-pour-les-eleves-et-les-parents-a-la-rentree-2025/\" rel=\"noopener\" target=\"_blank\">Pix, septembre 2025</a>"
+     ]
+    },
+    {
+     "fait": "Suleyman, TED, avril 2024 : l'IA comme « une nouvelle espèce numérique », « une analogie, pas une description littérale » (« a new digital species » ; « it's just an analogy, it's not a literal description »)",
+     "sources": [
+      "<a href=\"https://www.ted.com/talks/mustafa_suleyman_what_is_an_ai_anyway\" rel=\"noopener\" target=\"_blank\">TED</a>",
+      "<a href=\"https://microsoft.ai/news/what-is-ai-anyway/\" rel=\"noopener\" target=\"_blank\">Microsoft AI, 22 avril 2024</a> ; <a href=\"https://gizmodo.com/microsoft-ai-mustafa-suleyman-digital-species-1851428434\" rel=\"noopener\" target=\"_blank\">Gizmodo</a>"
+     ]
+    },
+    {
+     "fait": "Renvois sans développement : étude Microsoft et Carnegie Mellon, médecins moins bons sans la machine (ch. 4) ; Suleyman (ch. 3) ; compagnons IA et drames (ch. 3) ; juniors et transmission (ch. 7) ; Hinton (ch. 9)",
+     "sources": [
+      "Voir ces chapitres"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch11",
+   "numero": 11,
+   "titre": "Et maintenant, lundi matin",
+   "faits": [
+    {
+     "fait": "AI Act, article 4 (maîtrise de l'IA) : obligation pour les fournisseurs et utilisateurs professionnels de prendre des mesures de formation, applicable depuis le 2 février 2025, modifiée par le « Digital Omnibus » (été 2026), sans exigence d'un niveau précis",
+     "sources": [
+      "<a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-4\" rel=\"noopener\" target=\"_blank\">Commission européenne, AI Act Service Desk, article 4</a>",
+      "<a href=\"https://digital-strategy.ec.europa.eu/en/policies/ai-talent-skills-and-literacy\" rel=\"noopener\" target=\"_blank\">Commission européenne, « AI talent, skills and literacy »</a>"
+     ]
+    },
+    {
+     "fait": "ChatGPT : entraînement activé par défaut pour les comptes personnels ; rubrique « Contrôles des données », option « Améliorer le modèle pour tout le monde » (parfois « pour tous ») ; une conversation notée d'un pouce peut servir même si l'option est désactivée",
+     "sources": [
+      "<a href=\"https://help.openai.com/fr-fr/articles/7730893-data-controls-in-chatgpt\" rel=\"noopener\" target=\"_blank\">Aide OpenAI (fr), « Contrôles des données »</a>",
+      "<a href=\"https://help.openai.com/fr-fr/articles/5722486-how-your-data-is-used-to-improve-model-performance\" rel=\"noopener\" target=\"_blank\">Aide OpenAI (fr), utilisation des données</a>"
+     ]
+    },
+    {
+     "fait": "Anthropic (août-septembre 2025) : conversations utilisées pour l'entraînement sauf refus, conservation portée à cinq ans en cas d'accord",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/news/updates-to-our-consumer-terms\" rel=\"noopener\" target=\"_blank\">Anthropic, 28 août 2025</a>",
+      "<a href=\"https://www.theverge.com/anthropic/767507/anthropic-user-data-consumers-ai-models-training-privacy\" rel=\"noopener\" target=\"_blank\">The Verge, 28 août 2025</a> ; <a href=\"https://techcrunch.com/2025/08/28/anthropic-users-face-a-new-choice-opt-out-or-share-your-data-for-ai-training/\" rel=\"noopener\" target=\"_blank\">TechCrunch, 28 août 2025</a>"
+     ]
+    },
+    {
+     "fait": "Sondage OpinionWay pour le CeSIA (publié le 6 mai 2026, 2 065 personnes, terrain du 25 mars au 9 avril 2026) : 8 % pour accélérer, 42 % pour ralentir fortement ou suspendre, 75 % inquiets d'une perte de contrôle",
+     "sources": [
+      "<a href=\"https://cesia.org/fr/publications/sondage-ia-2026/\" rel=\"noopener\" target=\"_blank\">CeSIA, 6 mai 2026</a>",
+      "<a href=\"https://cesia.org/documents/12/CP_enqu%C3%AAte_dopinion-3.pdf\" rel=\"noopener\" target=\"_blank\">CeSIA, communiqué de presse (PDF)</a> ; repris par Pause IA (lettre de mai 2026)"
+     ]
+    },
+    {
+     "fait": "Fresque des risques de l'IA : 2 h 30, 2 à 8 participants, gratuite, cartes sous licence CC BY-SA 4.0, adaptée de la fresque du CeSIA, inspirée de la Fresque du Climat, portée par Pause IA",
+     "sources": [
+      "<a href=\"https://fresquedesrisquesdelia.org/\" rel=\"noopener\" target=\"_blank\">fresquedesrisquesdelia.org</a>",
+      "<a href=\"https://pauseia.fr/fr/fresque\" rel=\"noopener\" target=\"_blank\">Pause IA, page Fresque</a>"
+     ]
+    },
+    {
+     "fait": "Pause IA demande un traité international suspendant l'entraînement des IA les plus puissantes",
+     "sources": [
+      "<a href=\"https://pauseia.fr/fr/propositions\" rel=\"noopener\" target=\"_blank\">Pause IA, propositions</a>",
+      "<a href=\"https://pauseia.fr/fr/charte-des-valeurs\" rel=\"noopener\" target=\"_blank\">Pause IA, charte des valeurs</a>"
+     ]
+    },
+    {
+     "fait": "Renvois sans développement : mot de passe familial, voix clonées, données (ch. 5) ; vérifier de moins en moins (ch. 4) ; « nous les faisons pousser », agents, chantage en test (ch. 1) ; copies (ch. 8) ; Le Cun (ch. 5 et 9) ; Julia (ch. 1 et 2)",
+     "sources": [
+      "Voir ces chapitres"
+     ]
+    },
+    {
+     "fait": "Rythme des versions en 2026 : 13 nouveaux modèles chez Anthropic (Opus 4.6 en février à Opus 5.6 en décembre), une dizaine chez OpenAI (GPT-5.3 en février à GPT-6.3 en décembre) ; même gamme renouvelée tous les deux à trois mois",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/news\" rel=\"noopener\" target=\"_blank\">Anthropic, page des modèles et annonces</a>",
+      "<a href=\"https://developers.openai.com/api/docs/changelog\" rel=\"noopener\" target=\"_blank\">OpenAI, journal des modifications de l'API</a>"
+     ]
+    },
+    {
+     "fait": "Faits personnels (abonnement d'une vingtaine d'euros, « cinquante prix Nobel », second cerveau local, marches à Payzac)",
+     "sources": [
+      "Témoignage de l'auteur"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "12-rendez-vous-2028",
+   "numero": null,
+   "titre": "Rendez-vous en janvier 2028",
+   "faits": [
+    {
+     "fait": "Derniers modèles en janvier 2027 : Claude Opus 5.6 (21 déc. 2026), Claude Fable 5.2 (9 nov. 2026), GPT-6.3 (11 déc. 2026)",
+     "sources": [
+      "<a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\" rel=\"noopener\" target=\"_blank\">Anthropic, annonce d'Opus 5.6 et Sonnet 5.6</a> ; <a href=\"https://www.anthropic.com/claude-fable-and-mythos-5-2\" rel=\"noopener\" target=\"_blank\">Anthropic, Fable 5.2</a>",
+      "<a href=\"https://developers.openai.com/api/docs/changelog\" rel=\"noopener\" target=\"_blank\">OpenAI, journal des modifications de l'API</a>"
+     ]
+    },
+    {
+     "fait": "Durée des tâches réussies une fois sur deux (environ 30 h pour Claude Fable 5.1, mesuré en novembre 2026) et doublement tous les 3,6 mois",
+     "sources": [
+      "<a href=\"https://metr.org/blog/2026-11-20-q4-2026-capability-update/\" rel=\"noopener\" target=\"_blank\">METR, 20 nov. 2026</a>",
+      "Voir le chapitre 8"
+     ]
+    }
+   ]
+  }
+ ]
+}

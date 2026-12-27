@@ -1,0 +1,26 @@
+---
+// Liste des versions des sources du livre (la plus récente en premier).
+import Layout from '../../../layouts/Layout.astro';
+
+const fichiers = import.meta.glob('../../../data/livre-sources/*.json', { eager: true });
+const versions = Object.values(fichiers)
+  .map((m: any) => m.default ?? m)
+  .sort((a: any, b: any) => b.id.localeCompare(a.id));
+const titre = versions[0]?.titre ?? '';
+---
+
+<Layout nu title={`Sources du livre « ${titre} »`} description={`Les sources du livre « ${titre} », pour chaque version.`}>
+  <section class="section-hero">
+    <div class="wrap">
+      <h1 class="titre-page mb-6">Sources du livre <em>{titre}</em></h1>
+      <div class="mesure chapo text-texte/80 space-y-4">
+        <p>Le livre est mis à jour régulièrement. Chaque version a sa propre liste de sources : choisissez celle qui figure au début de votre exemplaire.</p>
+      </div>
+      <ul class="mesure mt-8 space-y-3">
+        {versions.map((v: any) => (
+          <li><a href={`/livre/sources/${v.id}`} class="text-sauge-fonce underline">{v.version}</a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+</Layout>

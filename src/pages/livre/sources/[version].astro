@@ -1,0 +1,67 @@
+---
+// Sources du livre, une page par édition : /livre/sources/2027-01, /livre/sources/2027-06…
+// Données générées par projets/Livre-IA-Grand-public/outils/sources2site.py → src/data/livre-sources/<id>.json.
+// Ne pas modifier le contenu ici : corriger les sources dans livre/*.md, puis relancer le script.
+import Layout from '../../../layouts/Layout.astro';
+
+export function getStaticPaths() {
+  const fichiers = import.meta.glob('../../../data/livre-sources/*.json', { eager: true });
+  return Object.values(fichiers).map((m: any) => {
+    const data = m.default ?? m;
+    return { params: { version: data.id }, props: { data } };
+  });
+}
+
+const { data } = Astro.props as { data: any };
+---
+
+<Layout
+  nu
+  title={`Sources du livre « ${data.titre} » (${data.version.toLowerCase()})`}
+  description={`Toutes les sources du livre « ${data.titre} », ${data.version.toLowerCase()}, chapitre par chapitre, avec les liens.`}
+>
+  <section class="section-hero">
+    <div class="wrap">
+      <p class="text-sm uppercase tracking-wide text-texte/70 mb-3">{data.version}</p>
+      <h1 class="titre-page mb-6">Sources du livre <em>{data.titre}</em></h1>
+      <div class="mesure chapo text-texte/80 space-y-4">
+        <p>
+          Chaque affirmation vérifiable du livre a été recoupée, dans la mesure du possible,
+          sur deux sources. Les voici, chapitre par chapitre, avec les liens.
+          Les citations en langue étrangère ont été traduites pour le livre.
+        </p>
+        <p class="texte-secondaire">
+          Cette page correspond à la {data.version.toLowerCase()} du livre. Chaque nouvelle version
+          a sa propre page : <a href="/livre/sources" class="text-sauge-fonce underline">toutes les versions</a>.
+        </p>
+      </div>
+      <nav class="mesure mt-8 flex flex-wrap gap-x-4 gap-y-2 text-sm">
+        {data.chapitres.map((c: any) => (
+          <a href={`#${c.id}`} class="text-sauge-fonce underline">
+            {c.numero ? `Ch. ${c.numero}` : 'Avant-propos'}
+          </a>
+        ))}
+      </nav>
+    </div>
+  </section>
+
+  {data.chapitres.map((c: any, i: number) => (
+    <section id={c.id} class={i % 2 === 0 ? 'section' : 'section bg-sauge-clair/50'}>
+      <div class="wrap">
+        <h2 class="titre-sous-section mb-6">
+          {c.numero ? `${c.numero}. ` : ''}{c.titre}
+        </h2>
+        <ol class="mesure space-y-5">
+          {c.faits.map((f: any) => (
+            <li>
+              <p class="text-texte" set:html={f.fait} />
+              <ul class="mt-1 texte-secondaire space-y-1 [&_a]:text-sauge-fonce [&_a]:underline [&_a]:break-words">
+                {f.sources.map((s: string) => <li set:html={s} />)}
+              </ul>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  ))}
+</Layout>

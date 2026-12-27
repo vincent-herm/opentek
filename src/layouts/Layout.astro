@@ -7,12 +7,15 @@ export interface Props {
   title: string;
   description?: string;
   noindex?: boolean;
+  /** Page dépouillée : ni en-tête ni pied de page du site (pages des sources du livre). */
+  nu?: boolean;
 }
 
 const {
   title,
   description = 'Formation IA, certification et prestations numériques — par Vincent Hermitant, Ardèche',
   noindex = false,
+  nu = false,
 } = Astro.props;
 ---
 
@@ -87,10 +90,10 @@ const {
     })} />
   </head>
   <body class="min-h-screen flex flex-col">
-    <Header />
+    {!nu && <Header />}
     <main class="flex-1">
       <slot />
     </main>
-    <Footer />
+    {!nu && <Footer />}
   </body>
 </html>
