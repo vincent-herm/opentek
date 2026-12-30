@@ -168,10 +168,13 @@ import '../styles/global.css';
       });
 
       // ---------- Rafraîchissement ----------
+      let generation = 0; // un enregistrement invalide les listes demandées avant lui
       async function charger() {
         if (document.hidden) return;
+        const g = generation;
         try {
           const d = await appeler({ action: 'liste' });
+          if (g !== generation) return;
           fiches = d.list || [];
           $('etat').textContent = fiches.length + ' fiche' + (fiches.length > 1 ? 's' : '');
           if (premierChargement) {
@@ -197,8 +200,10 @@ import '../styles/global.css';
         btn.disabled = true; btn.textContent = 'Envoi…';
         try {
           await appeler({ action: 'completer', id: ouverte.Id, texte });
+          generation++;
           ouverte['Complément'] = texte;
           montrerQR();
+          afficherListe();
           charger();
         } catch {
           $('f-erreur').textContent = 'Pas enregistré (connexion ?). Le texte est toujours là, réessayez.';
