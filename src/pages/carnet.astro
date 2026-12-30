@@ -94,14 +94,19 @@ import '../styles/global.css';
       if (cle && !params.get('k')) history.replaceState(null, '', location.pathname + '?k=' + encodeURIComponent(cle));
 
       type Fiche = { Id: number; 'Prénom': string; Nom?: string; Email?: string; 'Téléphone'?: string;
-        'Rencontré où'?: string; 'Rencontré le'?: string; 'Complément'?: string };
+        'Rencontré où'?: string; 'Rencontré le'?: string; 'Complément'?: string; CreatedAt?: string };
 
       let fiches: Fiche[] = [];
       let ouverte: Fiche | null = null;
-      // Les Id déjà vus : une fiche absente de cette liste est « nouvelle » et s'ouvre toute seule
+      // Une fiche s'ouvre toute seule si elle est arrivée il y a moins de 30 min, sans complément,
+      // et n'a pas déjà été ouverte sur ce téléphone (« Plus tard » la laisse ensuite tranquille).
       const vus = new Set<number>(JSON.parse(localStorage.getItem('carnet-vus') || '[]'));
-      let premierChargement = vus.size === 0;
       const memoriserVus = () => localStorage.setItem('carnet-vus', JSON.stringify([...vus]));
+      const FENETRE = 30 * 60 * 1000;
+      const aCompleter = (f: Fiche) => {
+        const t = Date.parse(String(f.CreatedAt || '').replace(' ', 'T'));
+        return !f['Complément'] && !vus.has(f.Id) && !isNaN(t) && Date.now() - t < FENETRE;
+      };
 
       const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
       const nomComplet = (f: Fiche) => [f['Prénom'], f.Nom].filter(Boolean).join(' ');
@@ -154,7 +159,7 @@ import '../styles/global.css';
         $('liste').innerHTML = fiches.length ? fiches.map(f => `
           <li>
             <button type="button" data-id="${f.Id}" class="w-full text-left rounded-xl bg-white border border-sauge-clair px-4 py-3">
-              ${vus.has(f.Id) ? '' : '<span class="block w-8 h-0.5 bg-dore mb-2"></span>'}
+              ${f['Complément'] ? '' : '<span class="block w-8 h-0.5 bg-dore mb-2"></span>'}
               <span class="titre-carte block">${esc(nomComplet(f))}</span>
               <span class="texte-secondaire block">${esc([f.Email, f['Téléphone']].filter(Boolean).join(' · '))}</span>
               <span class="legende block mt-1">${f['Complément'] ? esc(f['Complément'].slice(0, 90)) + (f['Complément'].length > 90 ? '…' : '') : 'Pas encore de complément'}</span>
@@ -177,11 +182,8 @@ import '../styles/global.css';
           if (g !== generation) return;
           fiches = d.list || [];
           $('etat').textContent = fiches.length + ' fiche' + (fiches.length > 1 ? 's' : '');
-          if (premierChargement) {
-            fiches.forEach(f => vus.add(f.Id)); memoriserVus();
-            premierChargement = false;
-          } else if (!ouverte) {
-            const nouvelle = fiches.find(f => !vus.has(f.Id));
+          if (!ouverte) {
+            const nouvelle = [...fiches].reverse().find(aCompleter); // la plus ancienne d'abord
             if (nouvelle) { navigator.vibrate?.(200); ouvrir(nouvelle); return; }
           }
           afficherListe();
