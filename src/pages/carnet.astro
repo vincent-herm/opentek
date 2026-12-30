@@ -87,11 +87,11 @@ import '../styles/global.css';
 
       // Clé : lue dans l'URL une fois, puis gardée sur le téléphone
       const params = new URLSearchParams(location.search);
-      if (params.get('k')) {
-        localStorage.setItem('carnet-cle', params.get('k')!);
-        history.replaceState(null, '', location.pathname);
-      }
+      if (params.get('k')) localStorage.setItem('carnet-cle', params.get('k')!);
       const cle = localStorage.getItem('carnet-cle');
+      // La clé reste dans l'adresse : une icône « Sur l'écran d'accueil » la garde ainsi,
+      // quel que soit le navigateur (Safari, Firefox), même si son stockage est séparé.
+      if (cle && !params.get('k')) history.replaceState(null, '', location.pathname + '?k=' + encodeURIComponent(cle));
 
       type Fiche = { Id: number; 'Prénom': string; Nom?: string; Email?: string; 'Téléphone'?: string;
         'Rencontré où'?: string; 'Rencontré le'?: string; 'Complément'?: string };
