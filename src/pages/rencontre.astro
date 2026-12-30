@@ -1,0 +1,130 @@
+---
+// Page autonome — formulaire « Restons en contact », ouvert en scannant le QR code
+// affiché par Vincent (page /carnet). Rencontres non professionnelles : table NocoDB « Relations ».
+import '../styles/global.css';
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Restons en contact — Vincent Hermitant</title>
+    <meta name="robots" content="noindex, nofollow" />
+  </head>
+  <body>
+
+    <section class="section-hero">
+      <div class="wrap" style="max-width: 36rem;">
+        <p class="legende uppercase tracking-wider mb-4">Vincent Hermitant</p>
+        <h1 class="titre-page">Restons en contact</h1>
+        <p class="chapo mt-4">Laissez-moi vos coordonnées, c'est tout. Ça prend trente secondes.</p>
+      </div>
+    </section>
+
+    <section class="section bg-sauge-clair/50">
+      <div class="wrap" style="max-width: 36rem;">
+
+        <form id="form" autocomplete="on" class="mesure">
+
+          <div class="mb-6 grid grid-cols-2 gap-4">
+            <div>
+              <label for="prenom" class="block font-semibold mb-1">Prénom</label>
+              <input type="text" id="prenom" name="given-name" autocomplete="given-name" required
+                class="w-full px-4 py-3 rounded-lg border-2 border-sauge-clair bg-white text-texte focus:border-sauge-fonce outline-none transition" />
+            </div>
+            <div>
+              <label for="nom" class="block font-semibold mb-1">Nom</label>
+              <input type="text" id="nom" name="family-name" autocomplete="family-name"
+                class="w-full px-4 py-3 rounded-lg border-2 border-sauge-clair bg-white text-texte focus:border-sauge-fonce outline-none transition" />
+            </div>
+          </div>
+
+          <div class="mb-6">
+            <label for="email" class="block font-semibold mb-1">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" inputmode="email"
+              class="w-full px-4 py-3 rounded-lg border-2 border-sauge-clair bg-white text-texte focus:border-sauge-fonce outline-none transition"
+              placeholder="vous@exemple.fr" />
+          </div>
+
+          <div class="mb-6">
+            <label for="telephone" class="block font-semibold mb-1">Téléphone</label>
+            <input type="tel" id="telephone" name="tel" autocomplete="tel" inputmode="tel"
+              class="w-full px-4 py-3 rounded-lg border-2 border-sauge-clair bg-white text-texte focus:border-sauge-fonce outline-none transition"
+              placeholder="06 …" />
+            <p class="texte-secondaire mt-2">L'email ou le téléphone suffit, les deux c'est encore mieux.</p>
+          </div>
+
+          <label class="flex items-start gap-3 cursor-pointer mb-8">
+            <input type="checkbox" id="accord" class="mt-1 accent-sauge-fonce w-4 h-4 shrink-0" />
+            <span>D'accord pour recevoir de temps en temps des nouvelles de mes ateliers et conférences. <span class="texte-secondaire">Facultatif.</span></span>
+          </label>
+
+          <!-- Piège anti-bot -->
+          <div style="position:absolute;left:-9999px;" aria-hidden="true">
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <button type="submit" id="btn-submit" class="btn btn-or w-full justify-center">
+            Envoyer
+          </button>
+
+          <p id="erreur" class="text-red-700 mt-3 hidden"></p>
+
+          <p class="legende mt-6">Vos coordonnées restent dans mon carnet personnel et ne sont jamais transmises à qui que ce soit. Pour les faire retirer : <a href="mailto:vincent@opentek.fr" class="underline text-sauge-fonce">vincent@opentek.fr</a>. <a href="/confidentialite/" class="underline text-sauge-fonce">Confidentialité</a></p>
+        </form>
+
+        <div id="merci" hidden class="text-center py-12">
+          <p class="titre-section text-sauge-fonce mb-3">Merci <span id="merci-prenom"></span></p>
+          <p class="chapo">C'est noté. Belle soirée !</p>
+        </div>
+
+      </div>
+    </section>
+
+    <script is:inline>
+      (function () {
+        var WEBHOOK = 'https://n8n.opentek.fr/webhook/relation-inscription';
+        var form = document.getElementById('form');
+        var erreur = document.getElementById('erreur');
+        var btn = document.getElementById('btn-submit');
+        var lieu = new URLSearchParams(window.location.search).get('lieu') || '';
+        function val(id) { return document.getElementById(id).value.trim(); }
+
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          erreur.classList.add('hidden');
+          var payload = {
+            prenom: val('prenom'), nom: val('nom'),
+            email: val('email').toLowerCase(), telephone: val('telephone'),
+            accord: document.getElementById('accord').checked,
+            lieu: lieu, website: document.getElementById('website').value
+          };
+          if (!payload.email && !payload.telephone) {
+            erreur.textContent = 'Indiquez au moins un email ou un téléphone.';
+            erreur.classList.remove('hidden');
+            return;
+          }
+          btn.disabled = true;
+          btn.textContent = 'Envoi…';
+          fetch(WEBHOOK, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) })
+            .then(function (r) { return r.json(); })
+            .then(function (rep) {
+              if (!rep || !rep.ok) throw new Error((rep && rep.message) || 'Erreur');
+              document.getElementById('merci-prenom').textContent = payload.prenom;
+              form.hidden = true;
+              document.getElementById('merci').hidden = false;
+            })
+            .catch(function (err) {
+              erreur.textContent = (err && err.message && err.message !== 'Erreur') ? err.message : 'L\'envoi n\'a pas marché. Vérifiez la connexion et réessayez.';
+              erreur.classList.remove('hidden');
+              btn.disabled = false;
+              btn.textContent = 'Envoyer';
+            });
+        });
+      })();
+    </script>
+
+  </body>
+</html>

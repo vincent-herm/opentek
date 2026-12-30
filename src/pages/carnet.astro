@@ -1,0 +1,256 @@
+---
+// Page autonome, privée (lien avec clé ?k=… gardé en favori par Vincent).
+// Affiche le QR code vers /rencontre, puis la liste des personnes inscrites :
+// dès qu'une nouvelle arrive, sa fiche s'ouvre pour que Vincent dicte un complément.
+import '../styles/global.css';
+---
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Mon carnet</title>
+    <meta name="robots" content="noindex, nofollow" />
+  </head>
+  <body>
+
+    <!-- Sans clé -->
+    <section id="sans-cle" class="section-hero" hidden>
+      <div class="wrap" style="max-width: 36rem;">
+        <h1 class="titre-page">Mon carnet</h1>
+        <p class="chapo mt-4">Ouvrez cette page avec votre lien personnel.</p>
+      </div>
+    </section>
+
+    <!-- Vue QR code -->
+    <section id="vue-qr" class="section-hero" hidden>
+      <div class="wrap" style="max-width: 36rem;">
+        <p class="titre-sous-section text-center">Scannez pour me laisser vos coordonnées</p>
+        <div class="mt-6 mx-auto rounded-2xl bg-white p-4 border border-sauge-clair" style="max-width: 20rem;">
+          <div id="qr" class="w-full" aria-label="QR code vers le formulaire"></div>
+        </div>
+        <p class="legende text-center mt-3">ou opentek.fr/rencontre</p>
+
+        <div class="mt-8">
+          <label for="lieu" class="block titre-mini mb-1">Rencontré où</label>
+          <input id="lieu" type="text"
+            class="w-full px-4 py-3 rounded-lg border-2 border-sauge-clair bg-white text-texte focus:border-sauge-fonce outline-none transition" />
+          <p class="legende mt-1">Enregistré avec chaque fiche. Le QR code se met à jour tout seul.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vue complément -->
+    <section id="vue-fiche" class="section-hero" hidden>
+      <div class="wrap" style="max-width: 36rem;">
+        <span class="block w-8 h-0.5 bg-dore mb-3"></span>
+        <h1 class="titre-page" id="f-nom"></h1>
+        <p class="chapo mt-2" id="f-coord"></p>
+        <p class="legende mt-1" id="f-lieu"></p>
+
+        <label for="complement" class="block titre-mini mt-8 mb-1">Complément</label>
+        <div class="relative">
+          <textarea id="complement" rows="6"
+            placeholder="Ce qu'il faut retenir : qui c'est, de quoi vous avez parlé, à recontacter pour…"
+            class="w-full rounded-lg border-2 border-sauge-clair bg-white px-3 py-2 pb-14 text-texte focus:border-sauge-fonce outline-none resize-none"></textarea>
+          <button id="btn-dicter" type="button" class="absolute bottom-3 right-3 btn btn-or">Dicter</button>
+        </div>
+        <p id="aide-micro" class="legende mt-1" hidden>Dictée de la page indisponible : utilisez le micro du clavier.</p>
+
+        <div class="mt-6 grid grid-cols-2 gap-4">
+          <button id="btn-annuler" type="button" class="btn btn-ligne justify-center">Plus tard</button>
+          <button id="btn-enregistrer" type="button" class="btn btn-or justify-center">Enregistrer</button>
+        </div>
+        <p id="f-erreur" class="text-red-700 mt-3" hidden></p>
+      </div>
+    </section>
+
+    <!-- Liste -->
+    <section id="vue-liste" class="section bg-sauge-clair/50" hidden>
+      <div class="wrap" style="max-width: 36rem;">
+        <div class="flex items-baseline justify-between">
+          <p class="titre-section">Rencontres</p>
+          <p class="legende" id="etat">…</p>
+        </div>
+        <ul id="liste" class="mt-6 space-y-3"></ul>
+      </div>
+    </section>
+
+    <script>
+      import QRCode from 'qrcode';
+
+      const API = 'https://n8n.opentek.fr/webhook/relation-carnet';
+      const SITE = 'https://opentek.fr/rencontre';
+      const $ = (id: string) => document.getElementById(id)!;
+
+      // Clé : lue dans l'URL une fois, puis gardée sur le téléphone
+      const params = new URLSearchParams(location.search);
+      if (params.get('k')) {
+        localStorage.setItem('carnet-cle', params.get('k')!);
+        history.replaceState(null, '', location.pathname);
+      }
+      const cle = localStorage.getItem('carnet-cle');
+
+      type Fiche = { Id: number; 'Prénom': string; Nom?: string; Email?: string; 'Téléphone'?: string;
+        'Rencontré où'?: string; 'Rencontré le'?: string; 'Complément'?: string };
+
+      let fiches: Fiche[] = [];
+      let ouverte: Fiche | null = null;
+      // Les Id déjà vus : une fiche absente de cette liste est « nouvelle » et s'ouvre toute seule
+      const vus = new Set<number>(JSON.parse(localStorage.getItem('carnet-vus') || '[]'));
+      let premierChargement = vus.size === 0;
+      const memoriserVus = () => localStorage.setItem('carnet-vus', JSON.stringify([...vus]));
+
+      const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+      const nomComplet = (f: Fiche) => [f['Prénom'], f.Nom].filter(Boolean).join(' ');
+
+      async function appeler(corps: object) {
+        const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ k: cle, ...corps }) });
+        const d = await r.json().catch(() => ({}));
+        if (!r.ok || !d.ok) throw new Error(d.message || 'Erreur ' + r.status);
+        return d;
+      }
+
+      // ---------- QR code ----------
+      const lieuInput = $('lieu') as HTMLInputElement;
+      lieuInput.value = localStorage.getItem('carnet-lieu') || 'Réveillon du Nouvel An';
+      async function dessinerQR() {
+        const lieu = lieuInput.value.trim();
+        localStorage.setItem('carnet-lieu', lieu);
+        const url = SITE + (lieu ? '?lieu=' + encodeURIComponent(lieu) : '');
+        $('qr').innerHTML = await QRCode.toString(url, { type: 'svg', margin: 1, errorCorrectionLevel: 'M' });
+      }
+      lieuInput.addEventListener('input', dessinerQR);
+
+      // ---------- Vues ----------
+      function montrerQR() {
+        ouverte = null;
+        $('vue-fiche').hidden = true;
+        $('vue-qr').hidden = false;
+        window.scrollTo(0, 0);
+      }
+      function ouvrir(f: Fiche) {
+        if (dicteeActive) recognition.stop();
+        ouverte = f;
+        vus.add(f.Id); memoriserVus();
+        $('f-nom').textContent = nomComplet(f);
+        $('f-coord').innerHTML = [
+          f.Email ? `<a class="underline text-sauge-fonce" href="mailto:${esc(f.Email)}">${esc(f.Email)}</a>` : '',
+          f['Téléphone'] ? `<a class="underline text-sauge-fonce" href="tel:${esc(f['Téléphone'])}">${esc(f['Téléphone'])}</a>` : '',
+        ].filter(Boolean).join(' · ');
+        $('f-lieu').textContent = [f['Rencontré où'], f['Rencontré le']].filter(Boolean).join(' · ');
+        ($('complement') as HTMLTextAreaElement).value = f['Complément'] || '';
+        $('f-erreur').hidden = true;
+        $('vue-qr').hidden = true;
+        $('vue-fiche').hidden = false;
+        window.scrollTo(0, 0);
+        afficherListe();
+      }
+
+      function afficherListe() {
+        $('liste').innerHTML = fiches.length ? fiches.map(f => `
+          <li>
+            <button type="button" data-id="${f.Id}" class="w-full text-left rounded-xl bg-white border border-sauge-clair px-4 py-3">
+              ${vus.has(f.Id) ? '' : '<span class="block w-8 h-0.5 bg-dore mb-2"></span>'}
+              <span class="titre-carte block">${esc(nomComplet(f))}</span>
+              <span class="texte-secondaire block">${esc([f.Email, f['Téléphone']].filter(Boolean).join(' · '))}</span>
+              <span class="legende block mt-1">${f['Complément'] ? esc(f['Complément'].slice(0, 90)) + (f['Complément'].length > 90 ? '…' : '') : 'Pas encore de complément'}</span>
+            </button>
+          </li>`).join('') : '<li class="texte-secondaire">Personne pour l\'instant.</li>';
+      }
+      $('liste').addEventListener('click', e => {
+        const b = (e.target as HTMLElement).closest('button[data-id]') as HTMLElement | null;
+        const f = b && fiches.find(x => x.Id === Number(b.dataset.id));
+        if (f) ouvrir(f);
+      });
+
+      // ---------- Rafraîchissement ----------
+      async function charger() {
+        if (document.hidden) return;
+        try {
+          const d = await appeler({ action: 'liste' });
+          fiches = d.list || [];
+          $('etat').textContent = fiches.length + ' fiche' + (fiches.length > 1 ? 's' : '');
+          if (premierChargement) {
+            fiches.forEach(f => vus.add(f.Id)); memoriserVus();
+            premierChargement = false;
+          } else if (!ouverte) {
+            const nouvelle = fiches.find(f => !vus.has(f.Id));
+            if (nouvelle) { navigator.vibrate?.(200); ouvrir(nouvelle); return; }
+          }
+          afficherListe();
+        } catch (err: any) {
+          $('etat').textContent = err.message === 'Clé invalide' ? 'Clé refusée' : 'Hors ligne, nouvel essai…';
+        }
+      }
+
+      // ---------- Enregistrer ----------
+      $('btn-annuler').addEventListener('click', () => { if (dicteeActive) recognition.stop(); montrerQR(); afficherListe(); });
+      $('btn-enregistrer').addEventListener('click', async () => {
+        if (!ouverte) return;
+        if (dicteeActive) recognition.stop();
+        const btn = $('btn-enregistrer') as HTMLButtonElement;
+        const texte = ($('complement') as HTMLTextAreaElement).value.trim();
+        btn.disabled = true; btn.textContent = 'Envoi…';
+        try {
+          await appeler({ action: 'completer', id: ouverte.Id, texte });
+          ouverte['Complément'] = texte;
+          montrerQR();
+          charger();
+        } catch {
+          $('f-erreur').textContent = 'Pas enregistré (connexion ?). Le texte est toujours là, réessayez.';
+          $('f-erreur').hidden = false;
+        } finally {
+          btn.disabled = false; btn.textContent = 'Enregistrer';
+        }
+      });
+
+      // ---------- Dictée ----------
+      const SR = (window as any).SpeechRecognition || (window as any).webkitSpeechRecognition;
+      let recognition: any = null;
+      let dicteeActive = false;
+      if (!SR) {
+        $('btn-dicter').hidden = true;
+        $('aide-micro').hidden = false;
+      } else {
+        recognition = new SR();
+        recognition.lang = 'fr-FR';
+        recognition.continuous = true;
+        recognition.interimResults = true;
+        const zone = $('complement') as HTMLTextAreaElement;
+        let base = '';
+        recognition.onstart = () => { dicteeActive = true; $('btn-dicter').textContent = 'Arrêter'; };
+        recognition.onend = () => { dicteeActive = false; $('btn-dicter').textContent = 'Dicter'; };
+        recognition.onresult = (e: any) => {
+          let interim = '';
+          for (let i = e.resultIndex; i < e.results.length; i++) {
+            if (e.results[i].isFinal) base += e.results[i][0].transcript.trim() + ' ';
+            else interim += e.results[i][0].transcript;
+          }
+          zone.value = base + interim;
+        };
+        $('btn-dicter').addEventListener('click', () => {
+          if (dicteeActive) { recognition.stop(); return; }
+          base = zone.value ? zone.value.replace(/\s*$/, ' ') : '';
+          recognition.start();
+        });
+      }
+
+      // ---------- Démarrage ----------
+      if (!cle) {
+        $('sans-cle').hidden = false;
+      } else {
+        $('vue-qr').hidden = false;
+        $('vue-liste').hidden = false;
+        dessinerQR();
+        charger();
+        setInterval(charger, 4000);
+        document.addEventListener('visibilitychange', charger);
+      }
+    </script>
+
+  </body>
+</html>
